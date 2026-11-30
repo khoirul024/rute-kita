@@ -1,0 +1,1204 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173f39"><title>Rute Kita · Survei LRT Jakarta</title><meta name="description" content="Kuesioner interaktif perjalanan dan pilihan layanan LRT Jakarta Fase 1B. Survei penelitian skripsi Teknik Sipil Universitas Mercu Buana."><style>@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--ink:#173f39;--soft:#f6f5ef;--green:#d8e9c7;--line:#dce0d5;--orange:#e4a168;--muted:#63706b;--white:#fff;--font:'DM Sans',system-ui,sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--soft);color:var(--ink);font-family:var(--font);font-size:16px}button,input,select,textarea{font:inherit}button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #9a590f;outline-offset:4px}header{height:96px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;margin:0 5vw;gap:20px}.brand{display:flex;align-items:center;text-decoration:none;color:var(--ink);font-size:28px;font-weight:800;letter-spacing:-1.4px}.serif{font-weight:400}.logo{display:grid;place-items:center;background:var(--ink);color:var(--green);width:35px;height:35px;border-radius:10px;margin-right:10px;font-size:30px}.study{font-size:10px;letter-spacing:2.5px;font-weight:700}.quiet{border:0;background:none;color:var(--ink);font-size:13px;padding:10px}.quiet:hover{text-decoration:underline}.hero{max-width:1340px;margin:auto;padding:65px 5vw 45px;display:grid;grid-template-columns:1fr 1fr;gap:58px;align-items:center}.eyebrow{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase}.dot{height:7px;width:7px;background:#578c69;border-radius:50%}h1{font-family:'Manrope',var(--font);font-size:clamp(44px,5.1vw,76px);font-weight:500;line-height:1.1;letter-spacing:-3.4px;margin:25px 0}h1 em{font-family:Georgia,serif;font-weight:400;color:#5b7c62}p{line-height:1.7}.lead{max-width:450px;color:var(--muted);font-size:17px;margin:0 0 27px}.primary,.secondary{border:1px solid var(--ink);border-radius:50px;padding:17px 28px;display:inline-flex;align-items:center;justify-content:center;gap:30px;font-weight:600;min-height:54px}.primary{background:var(--ink);color:white}.primary:hover{background:#28564a}.secondary{background:transparent;color:var(--ink)}.primary:disabled{opacity:.5;cursor:wait}.actions{display:flex;gap:12px;flex-wrap:wrap}.tiny{font-size:12px;color:var(--muted)}.visual{position:relative;background:#dfe8d4;border-radius:180px 180px 24px 24px;overflow:hidden;min-height:460px}.visual svg{display:block;width:100%;height:460px}.visual-label{position:absolute;top:26px;left:28px;font-size:11px;letter-spacing:1.4px}.float-card{position:absolute;bottom:24px;left:24px;right:24px;background:#fffef3ed;border-radius:14px;padding:17px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px}.float-card strong{font-size:16px}.smalltag{border:1px solid #c9d1bc;border-radius:25px;padding:6px 10px;font-size:10px;white-space:nowrap}.info-strip{max-width:1210px;margin:0 auto 40px;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.feature{padding:26px 22px;display:flex;gap:16px;align-items:flex-start}.feature+.feature{border-left:1px solid var(--line)}.feature b{font-size:14px;display:block;margin:3px 0 5px}.feature p{font-size:12px;color:var(--muted);margin:0;line-height:1.5}.feature-icon{font-size:25px}footer{margin:0 5vw;padding:20px 0;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:11px;color:var(--muted)}.draft{display:flex;align-items:center;gap:7px}.draft i{background:#cc8945;height:5px;width:5px;border-radius:50%}.train{animation:roll 6s ease-in-out infinite}.cloud{animation:drift 10s ease-in-out infinite alternate}@keyframes roll{0%,100%{transform:translateX(-8px)}50%{transform:translateX(8px)}}@keyframes drift{to{transform:translateX(20px)}}.reduced *{animation:none!important;transition:none!important}.workspace{max-width:1240px;margin:40px auto 60px;display:grid;grid-template-columns:290px 1fr;gap:60px;padding:0 5vw}.sidebar{align-self:start;position:sticky;top:28px}.sidebar h2{font-size:26px;letter-spacing:-1px;font-weight:500;line-height:1.25;margin:14px 0}.sidebar p{font-size:13px;color:var(--muted)}.journey{list-style:none;padding:0;margin:28px 0}.journey li{position:relative;padding:0 0 25px 30px;font-size:12px;color:var(--muted)}.journey li:before{content:'';position:absolute;width:9px;height:9px;border:1px solid #a9b5a1;background:var(--soft);border-radius:50%;left:2px;top:3px}.journey li:not(:last-child):after{content:'';position:absolute;width:1px;left:7px;top:13px;height:23px;background:#c4cebc}.journey li.active{font-weight:700;color:var(--ink)}.journey li.active:before{background:var(--ink);border-color:var(--ink)}.mini-scene{border-radius:20px;background:#dfe8d4;overflow:hidden}.mini-scene svg{width:100%;height:170px;display:block}.question-panel{min-width:0}.progress-meta{display:flex;justify-content:space-between;gap:12px;font-size:11px;color:var(--muted);margin:0 0 10px}.progress{height:4px;background:#dfe3d9;border-radius:4px;margin-bottom:30px;overflow:hidden}.progress i{display:block;height:100%;background:var(--ink);transition:width .3s}.qcard{background:white;border:1px solid #e0e4d9;border-radius:22px;padding:32px;min-height:370px;animation:enter .25s ease-out}@keyframes enter{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}.section-note{font-size:12px;color:#657567;background:#f2f5ee;border-radius:10px;padding:14px 16px;margin-bottom:22px;line-height:1.6}.qmeta{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700;color:#637768;margin-bottom:12px}h2.qtitle{font-family:'Manrope',var(--font);font-size:25px;line-height:1.4;letter-spacing:-.7px;font-weight:600;margin:0 0 12px}.qhelp{font-size:13px;line-height:1.65;color:var(--muted);margin:0 0 24px}.options{display:grid;gap:10px}.option{display:flex;align-items:center;gap:14px;border:1px solid #d9e0d5;background:#fff;border-radius:12px;padding:16px;cursor:pointer;min-height:57px;font-size:14px;line-height:1.5;transition:background .15s,border-color .15s}.option:hover{border-color:#65836e;background:#f7f9f4}.option:has(input:checked){background:#edf4e6;border-color:#537554;box-shadow:inset 0 0 0 1px #537554}.option input{accent-color:var(--ink);width:18px;height:18px;margin:0;flex-shrink:0}.choice-icon{font-size:25px;width:32px;text-align:center}.text-input{width:100%;padding:16px;border-radius:12px;border:1px solid #a8b6a5;background:#fcfdf9;min-height:56px;color:var(--ink)}textarea.text-input{min-height:130px;resize:vertical}.number-wrap{display:flex;align-items:center;gap:10px}.number-wrap input{max-width:280px;font-size:25px}.unit{font-size:13px;color:var(--muted)}.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:22px}.nav .secondary{padding:14px 24px;font-size:13px;border-color:#b7c2b2}.save-line{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;margin-top:18px;font-size:11px;color:var(--muted)}.save-line label{display:flex;gap:7px;align-items:center}.save-line input{accent-color:var(--ink)}.error{color:#9a321f;font-size:13px;margin:14px 0 0;min-height:18px}.station-search{margin-bottom:12px}.station-list{display:grid;gap:5px;max-height:270px;overflow:auto;padding:4px;border:1px solid var(--line);border-radius:12px}.station-list .option{border:0;border-radius:8px;padding:11px 14px;min-height:45px}.station-other{margin-top:12px}.scenario-stats{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:20px 0}.stat{padding:18px 12px;background:#f4f7ef;text-align:center}.stat+.stat{border-left:1px solid var(--line)}.stat span{display:block;font-size:11px;color:var(--muted)}.stat strong{display:block;font-size:25px;margin:7px 0 1px;font-weight:600;letter-spacing:-1px}.scenario-journey{display:flex;gap:8px;align-items:center;justify-content:space-between;font-size:11px;color:var(--muted);padding:10px 0}.scenario-journey span{white-space:nowrap}.scenario-journey i{border-top:2px dotted #b4c1a9;flex:1}.scenario-pills{display:flex;gap:7px;margin:0 0 20px}.scenario-pills span{width:22px;height:5px;border-radius:3px;background:#e2e7db}.scenario-pills .done{background:#8ca281}.scenario-pills .now{background:var(--ink)}.notice{font-size:12px;background:#fff5e7;border:1px solid #eed9bd;border-radius:12px;padding:12px 16px;line-height:1.6;color:#76502a}.end{max-width:820px;margin:60px auto;padding:0 24px}.end h1{font-size:46px;letter-spacing:-2px}.summary-list{margin:25px 0}.summary-list details{background:white;border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:15px}.summary-list summary{cursor:pointer;font-size:14px;font-weight:600}.answer-row{border-top:1px solid var(--line);padding:15px 0;font-size:13px}.answer-row:first-of-type{margin-top:15px}.answer-row p{margin:5px 0;color:var(--muted)}.answer-row button{font-size:11px}.resume{padding:14px;border:1px solid #b7c8a9;background:#ecf2e3;border-radius:12px;max-width:450px;margin:18px 0;font-size:13px}.hidden{display:none!important}dialog{max-width:580px;width:calc(100% - 32px);border:1px solid #b7c2b2;padding:34px;border-radius:22px;color:var(--ink);background:var(--soft)}dialog::backdrop{background:#173f3970;backdrop-filter:blur(4px)}dialog p{font-size:14px}.close{float:right}dialog a{color:var(--ink)}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media(min-width:1500px){.hero{padding-left:25px;padding-right:25px}}@media(max-width:900px){.hero{gap:28px;padding-top:42px}.visual,.visual svg{min-height:400px;height:400px}.workspace{grid-template-columns:210px 1fr;gap:25px}.qcard{padding:24px}.study{display:none}h1{font-size:51px}.feature{padding:22px 14px}}@media(max-width:650px){header{height:74px;margin:0 20px}.brand{font-size:25px}.hero{grid-template-columns:1fr;padding:35px 22px 28px;gap:28px}.hero h1{font-size:49px;letter-spacing:-2.4px;margin:19px 0}.lead{font-size:15px;margin-bottom:20px}.visual,.visual svg{height:330px;min-height:330px}.visual{border-radius:130px 130px 20px 20px}.float-card{bottom:16px;left:16px;right:16px;padding:14px;font-size:11px}.float-card strong{font-size:14px}.visual-label{font-size:9px;left:24px;top:23px}.info-strip{margin:0 22px 25px;grid-template-columns:1fr}.feature{padding:18px 0}.feature+.feature{border-left:0;border-top:1px solid var(--line)}.feature p{font-size:12px}.feature b{font-size:14px}footer{margin:0 22px;flex-wrap:wrap;font-size:10px}.draft{width:100%}.workspace{display:block;padding:0 16px;margin:25px auto}.sidebar{position:static}.sidebar h2{font-size:19px;margin:8px 0 15px}.sidebar>p,.journey,.mini-scene{display:none}.sidebar .eyebrow{font-size:9px}.qcard{padding:23px 18px;min-height:340px;border-radius:17px}h2.qtitle{font-size:22px}.qhelp{font-size:12px}.progress{margin-bottom:20px}.primary,.secondary{padding:15px 23px;min-height:52px}.nav .primary{flex:1}.save-line{font-size:10px}.option{padding:14px 12px;font-size:13px}.scenario-stats{margin:18px 0 10px}.stat{padding:14px 7px}.stat strong{font-size:22px}.stat span{font-size:10px}.scenario-journey{font-size:10px}.end{margin:35px auto}.end h1{font-size:37px}.section-note{font-size:11px}.number-wrap input{max-width:70%}}
+.group{display:grid;gap:12px}.group label{display:grid;gap:6px;font-size:14px}.group .row{display:flex;align-items:center;gap:10px}.group input{max-width:220px;font-size:20px}.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.side{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:#fbfcf8}.side h3{margin:0 0 8px;font-size:15px}.side.lrt{background:#f1f6ec;border-color:#bccfb1}.side p{margin:2px 0;font-size:14px;line-height:1.5}.side b{font-size:17px}.practice{font-size:12px;background:#fff5e7;border:1px solid #eed9bd;border-radius:10px;padding:10px 14px;margin:0 0 12px;color:#76502a}.hp{position:absolute;left:-5000px;width:1px;height:1px;overflow:hidden}.sent{padding:16px;border:1px solid #b7c8a9;background:#ecf2e3;border-radius:12px;margin:18px 0;font-size:14px}.code{font-family:ui-monospace,monospace;font-size:20px;letter-spacing:2px}@media(max-width:650px){.compare{grid-template-columns:1fr}.group input{max-width:60%}}</style></head><body><header><a class="brand" href="#" aria-label="Rute Kita, halaman awal"><span class="logo">↗</span>rute<span class="serif">kita.</span></a><span class="study">PENELITIAN PERJALANAN · UMB</span><button id="motion" class="quiet" aria-pressed="false">Animasi: aktif</button></header><main id="app"><p>Menyiapkan perjalanan Anda…</p></main><footer><span>Khoirul Anam · Teknik Sipil Universitas Mercu Buana</span><button class="quiet" id="privacy">Privasi & sumber</button><span class="draft" id="mode-badge"><i></i> Survei penelitian</span></footer><dialog id="info"><button class="close quiet" aria-label="Tutup">✕</button><h2>Anda memegang kendali.</h2><p>Keikutsertaan sukarela dan bisa dihentikan kapan saja. Nama, nomor telepon, email, dan alamat rumah lengkap tidak diminta.</p><p>Saat Anda menekan “Kirim jawaban”, jawaban dikirim ke lembar data milik peneliti dan hanya dipakai untuk skripsi. Hasil disajikan secara kelompok, tidak per orang. Setiap kiriman diberi kode acak, bukan identitas Anda.</p><p>Gambar bersifat ilustratif. Kondisi layanan pada kartu adalah skenario penelitian, bukan tarif atau jadwal resmi.</p><p class="tiny">Peneliti: Khoirul Anam, Program Studi Teknik Sipil, Universitas Mercu Buana. Pembimbing: Dr. Ir. Nunung Widyaningsih, Pg.Dipl.Eng., IPM.</p></dialog><script type="application/json" id="survey-data">{
+ "title": "Survei Perjalanan dan Pilihan LRT Jakarta Fase 1B Velodrome–Manggarai",
+ "description": "Saya Khoirul Anam, mahasiswa Teknik Sipil Universitas Mercu Buana. Survei ini bertujuan memahami perjalanan pengguna mobil dan sepeda motor serta pilihan terhadap skenario layanan LRT Jakarta Fase 1B koridor Velodrome–Manggarai.\n\nKeikutsertaan bersifat sukarela. Anda dapat berhenti mengisi kapan saja. Jawaban digunakan untuk penelitian skripsi dan disajikan secara kelompok. Nama, alamat rumah lengkap, nomor telepon dan alamat email tidak diminta.\n\nJawablah berdasarkan satu perjalanan rutin dengan asal dan tujuan yang sama. Bagian terakhir memuat sembilan kondisi layanan hipotetis, bukan pengumuman tarif atau jadwal resmi. Tidak ada jawaban benar atau salah.",
+ "status": "Versi web dengan pengiriman ke Google Sheets (27 Nov 2026)",
+ "sections": [
+  {
+   "id": "01",
+   "title": "Persetujuan mengikuti survei",
+   "description": "Saya Khoirul Anam, mahasiswa Teknik Sipil Universitas Mercu Buana. Survei ini bertujuan memahami perjalanan pengguna mobil dan sepeda motor serta pilihan terhadap skenario layanan LRT Jakarta Fase 1B koridor Velodrome–Manggarai.\n\nKeikutsertaan bersifat sukarela. Anda dapat berhenti mengisi kapan saja. Jawaban digunakan untuk penelitian skripsi dan disajikan secara kelompok. Nama, alamat rumah lengkap, nomor telepon dan alamat email tidak diminta.\n\nJawablah berdasarkan satu perjalanan rutin dengan asal dan tujuan yang sama. Bagian terakhir memuat sembilan kondisi layanan hipotetis, bukan pengumuman tarif atau jadwal resmi. Tidak ada jawaban benar atau salah.",
+   "next": "02",
+   "questions": [
+    {
+     "id": "A01",
+     "title": "Apakah Anda bersedia mengikuti survei ini?",
+     "type": "Pilihan ganda",
+     "options": [
+      "Saya bersedia",
+      "Saya tidak bersedia"
+     ],
+     "required": true,
+     "description": "",
+     "validation": "",
+     "routes": {
+      "Saya bersedia": "02",
+      "Saya tidak bersedia": "11"
+     },
+     "target": "4.2"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "title": "Kesesuaian perjalanan",
+   "description": "Koridor yang dimaksud adalah Velodrome–Manggarai beserta akses perjalanan yang berkaitan dengan stasiun di koridor tersebut.",
+   "next": "03",
+   "questions": [
+    {
+     "id": "A02",
+     "title": "Apakah Anda mempunyai perjalanan rutin yang asal, tujuan, atau aksesnya berkaitan dengan koridor Velodrome–Manggarai?",
+     "type": "Pilihan ganda",
+     "options": [
+      "Ya",
+      "Tidak",
+      "Saya belum yakin"
+     ],
+     "required": true,
+     "description": "",
+     "validation": "",
+     "routes": {
+      "Ya": "03",
+      "Tidak": "11",
+      "Saya belum yakin": "11"
+     },
+     "target": "4.2"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "title": "Penggunaan kendaraan pribadi",
+   "description": "Pertanyaan berikut mengacu pada perjalanan rutin yang sama.",
+   "next": "04",
+   "questions": [
+    {
+     "id": "A03",
+     "title": "Apakah Anda menggunakan mobil atau sepeda motor pada perjalanan tersebut, sekarang atau sebelum beralih ke LRT?",
+     "type": "Pilihan ganda",
+     "options": [
+      "Ya, masih menggunakan sekarang",
+      "Ya, dahulu menggunakan dan sekarang sebagian beralih ke LRT",
+      "Ya, dahulu menggunakan dan sekarang seluruhnya beralih ke LRT",
+      "Tidak pernah menggunakan mobil atau sepeda motor untuk perjalanan tersebut"
+     ],
+     "required": true,
+     "description": "",
+     "validation": "",
+     "routes": {
+      "Ya, masih menggunakan sekarang": "04",
+      "Ya, dahulu menggunakan dan sekarang sebagian beralih ke LRT": "04",
+      "Ya, dahulu menggunakan dan sekarang seluruhnya beralih ke LRT": "04",
+      "Tidak pernah menggunakan mobil atau sepeda motor untuk perjalanan tersebut": "11"
+     },
+     "target": "4.2 dan 4.4"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "title": "Perjalanan kendaraan pribadi pembanding",
+   "description": "Gunakan satu perjalanan rutin satu arah dari asal sampai tujuan. Jika sudah sepenuhnya beralih ke LRT, gunakan perjalanan kendaraan pribadi terakhir sebelum beralih pada asal dan tujuan yang sama.",
+   "next": "05",
+   "questions": [
+    {
+     "id": "R01",
+     "title": "Kendaraan pribadi mana yang menjadi pembanding Anda?",
+     "type": "Pilihan ganda",
+     "options": [
+      "Mobil",
+      "Sepeda motor"
+     ],
+     "required": true,
+     "description": "Jika menggunakan keduanya, pilih yang paling sering dipakai pada perjalanan ini. Jika sama sering, gunakan kendaraan pada perjalanan terakhir.",
+     "validation": "",
+     "routes": {},
+     "target": "4.3 dan model kelompok"
+    },
+    {
+     "id": "R03",
+     "title": "Di wilayah atau lokasi umum mana perjalanan tersebut dimulai?",
+     "type": "Jawaban singkat",
+     "options": [],
+     "required": true,
+     "description": "Tuliskan kecamatan dan nama kawasan atau lokasi umum. Tidak perlu alamat rumah lengkap.",
+     "validation": "",
+     "routes": {},
+     "target": "4.3"
+    },
+    {
+     "id": "R04",
+     "title": "Di wilayah atau lokasi umum mana perjalanan tersebut berakhir?",
+     "type": "Jawaban singkat",
+     "options": [],
+     "required": true,
+     "description": "Tuliskan kecamatan dan nama kawasan atau lokasi umum.",
+     "validation": "",
+     "routes": {},
+     "target": "4.3"
+    },
+    {
+     "id": "ST1",
+     "title": "Stasiun LRT Jakarta mana yang paling dekat dengan lokasi asal perjalanan tersebut?",
+     "type": "Pilihan ganda",
+     "options": [
+      "Kelapa Gading",
+      "Boulevard Utara Summarecon Mall",
+      "Boulevard Selatan",
+      "Pulomas",
+      "Equestrian",
+      "Velodrome",
+      "Rawamangun",
+      "Pramuka",
+      "Matraman",
+      "Proklamasi",
+      "Manggarai",
+      "Tidak ada stasiun LRT Jakarta yang dekat",
+      "Tidak tahu"
+     ],
+     "required": true,
+     "description": "Pilih satu stasiun yang paling dekat, walaupun Anda belum pernah naik LRT dari sana.",
+     "validation": "",
+     "routes": {},
+     "target": "4.3"
+    },
+    {
+     "id": "ST2",
+     "title": "Stasiun LRT Jakarta mana yang paling dekat dengan lokasi tujuan perjalanan tersebut?",
+     "type": "Pilihan ganda",
+     "options": [
+      "Kelapa Gading",
+      "Boulevard Utara Summarecon Mall",
+      "Boulevard Selatan",
+      "Pulomas",
+      "Equestrian",
+      "Velodrome",
+      "Rawamangun",
+      "Pramuka",
+      "Matraman",
+      "Proklamasi",
+      "Manggarai",
+      "Tidak ada stasiun LRT Jakarta yang dekat",
+      "Tidak tahu"
+     ],
+     "required": true,
+     "description": "Pilih satu stasiun yang paling dekat, walaupun Anda belum pernah naik LRT dari sana.",
+     "validation": "",
+     "routes": {},
+     "target": "4.3"
+    },
+    {
+     "id": "R05",
+     "title": "Apa tujuan utama perjalanan tersebut?",
+     "type": "Pilihan ganda",
+     "options": [
+      "Bekerja",
+      "Sekolah atau kuliah",
+      "Usaha atau urusan bisnis",
+      "Belanja",
+      "Mengantar atau menjemput",
+      "Lainnya"
+     ],
+     "required": true,
+     "description": "",
+     "validation": "",
+     "routes": {},
+     "target": "4.3"
+    },
+    {
+     "id": "R06",
+     "title": "Moda apa saja yang sekarang digunakan untuk perjalanan rutin tersebut?",
+     "type": "Kotak centang",
+     "options": [
+      "Mobil",
+      "Sepeda motor",
+      "LRT",
+      "KRL",
+      "MRT",
+      "Bus atau Transjakarta",
+      "Ojek atau taksi",
+      "Angkutan lainnya",
+      "Berjalan kaki"
+     ],
+     "required": true,
+     "description": "Boleh memilih lebih dari satu jika perjalanan menggunakan beberapa moda.",
+     "validation": "",
+     "routes": {},
+     "target": "4.3 dan 4.4"
+    },
+    {
+     "id": "R07",
+     "title": "Berapa hari dalam seminggu Anda biasanya melakukan perjalanan tersebut?",
+     "type": "Jawaban singkat",
+     "options": [],
+     "required": true,
+     "description": "Isi angka bulat 1 sampai 7 dalam satuan hari per minggu.",
+     "validation": "Angka bulat 1–7",
+     "routes": {},
+     "target": "4.3"
+    },
+    {
+     "id": "R08",
+     "title": "Berapa kali perjalanan satu arah pada asal–tujuan ini biasanya dilakukan dalam seminggu?",
+     "type": "Jawaban singkat",
+     "options": [],
+     "required": true,
+     "description": "Hitung arah dari lokasi asal menuju tujuan yang sudah Anda tuliskan. Jangan tambahkan perjalanan arah sebaliknya.",
+     "validation": "Angka bulat 0–50",
+     "routes": {},
+     "target": "4.3"
+    },
+    {
+     "id": "R09",
+     "title": "Kapan terakhir Anda memakai kendaraan pribadi tersebut pada asal–tujuan ini sebelum beralih ke LRT?",
+     "type": "Jawaban singkat",
+     "options": [],
+     "required": true,
+     "description": "Tuliskan tanggal jika ingat, atau bulan dan tahun. Tulis “Tidak ingat” jika tidak dapat memperkirakan.",
+     "validation": "",
+     "routes": {},
+     "target": "4.3 dan keterbatasan ingatan",
+     "showIf": {
+      "A03": [
+       "Ya, dahulu menggunakan dan sekarang seluruhnya beralih ke LRT"
+      ]
+     }
+    },
+    {
+     "id": "R10",
+     "title": "Berapa waktu perjalanan satu arah dengan kendaraan pribadi pembanding?",
+     "type": "Jawaban singkat",
+     "options": [],
+     "required": true,
+     "description": "Waktu dari titik asal sampai titik tujuan pada satu arah, dalam menit. Perkiraan juga boleh.",
+     "validation": "Angka 1–300",
+     "routes": {},
+     "target": "4.3"
+    },
+    {
+     "id": "RB",
+     "title": "Berapa biaya untuk satu perjalanan kendaraan pribadi tersebut?",
+     "type": "Grup angka",
+     "options": [],
+     "required": false,
+     "routes": {},
+     "validation": "",
+     "target": "4.3",
+     "description": "Isi angka rupiah tanpa titik, misalnya 15000. Tulis 0 jika memang tidak ada. Kosongkan jika tidak tahu.",
+     "fields": [
+      {
+       "id": "R11",
+       "label": "BBM",
+       "unit": "rupiah",
+       "kind": "money",
+       "max": 2000000
+      },
+      {
+       "id": "R12",
+       "label": "Tol",
+       "unit": "rupiah",
+       "kind": "money",
+       "max": 2000000
+      },
+      {
+       "id": "R13",
+       "label": "Parkir",
+       "unit": "rupiah",
+       "kind": "money",
+       "max": 2000000
+      },
+      {
+       "id": "R14",
+       "label": "Biaya lain",
+       "unit": "rupiah",
+       "kind": "money",
+       "max": 2000000
+      }
+     ]
+    },
+    {
+     "id": "R15",
+     "title": "Biaya kendaraan pribadi tadi menggambarkan biaya yang mana?",
+     "type": "Pilihan ganda",
+     "options": [
+      "Total biaya kendaraan untuk perjalanan tersebut",
+      "Bagian biaya yang saya bayar sendiri",
+      "Tidak tahu"
+     ],
+     "required": true,
+     "description": "",
+     "validation": "",
+     "routes": {},
+     "target": "4.3"
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "title": "Karakteristik responden",
+   "description": "Bagian ini digunakan untuk menggambarkan karakteristik sampel.",
+   "next": "06",
+   "questions": [
+    {
+     "id": "B01",
+     "title": "Berapa usia Anda?",
+     "type": "Jawaban singkat",
+     "options": [],
+     "required": true,
+     "description": "Usia dalam tahun.",
+     "validation": "Angka bulat 17–90",
+     "routes": {},
+     "target": "4.3"
+    },
+    {
+     "id": "B02",
+     "title": "Apa jenis kelamin Anda?",
+     "type": "Pilihan ganda",
+     "options": [
+      "Laki-laki",
+      "Perempuan",
+      "Tidak ingin menjawab"
+     ],
+     "required": true,
+     "description": "",
+     "validation": "",
+     "routes": {},
+     "target": "4.3"
+    },
+    {
+     "id": "B03",
+     "title": "Apa pendidikan terakhir yang telah Anda selesaikan?",
+     "type": "Pilihan ganda",
+     "options": [
+      "SD atau sederajat",
+      "SMP atau sederajat",
+      "SMA atau sederajat",
+      "Diploma",
+      "Sarjana",
+      "Pascasarjana",
+      "Lainnya",
+      "Tidak ingin menjawab"
+     ],
+     "required": true,
+     "description": "",
+     "validation": "",
+     "routes": {},
+     "target": "4.3"
+    },
+    {
+     "id": "B04",
+     "title": "Apa pekerjaan atau kegiatan utama Anda?",
+     "type": "Pilihan ganda",
+     "options": [
+      "Pelajar atau mahasiswa",
+      "Pegawai swasta",
+      "ASN atau pegawai BUMN/BUMD",
+      "Wiraswasta",
+      "Pekerja lepas",
+      "Mengurus rumah tangga",
+      "Belum bekerja",
+      "Lainnya"
+     ],
+     "required": true,
+     "description": "",
+     "validation": "",
+     "routes": {},
+     "target": "4.3"
+    },
+    {
+     "id": "B05",
+     "title": "Berapa rata-rata pendapatan pribadi Anda per bulan?",
+     "type": "Jawaban singkat",
+     "options": [],
+     "required": false,
+     "description": "Isi angka rupiah tanpa titik, misalnya 5000000. Boleh dikosongkan jika tidak ingin menjawab.",
+     "validation": "Angka 0–1000000000",
+     "routes": {},
+     "target": "4.3",
+     "kind": "money"
+    },
+    {
+     "id": "B06",
+     "title": "Di kota atau kabupaten dan kecamatan mana Anda tinggal?",
+     "type": "Jawaban singkat",
+     "options": [],
+     "required": false,
+     "description": "Tidak perlu alamat rumah lengkap.",
+     "validation": "",
+     "routes": {},
+     "target": "4.3"
+    },
+    {
+     "id": "B07",
+     "title": "Berapa mobil yang tersedia untuk digunakan dalam rumah tangga Anda?",
+     "type": "Jawaban singkat",
+     "options": [],
+     "required": false,
+     "description": "Isi angka dalam mobil. Tulis 0 hanya jika memang nol. Jika tidak tahu atau tidak berlaku, kosongkan.",
+     "validation": "Angka bulat 0–20",
+     "routes": {},
+     "target": "4.3"
+    },
+    {
+     "id": "B08",
+     "title": "Berapa sepeda motor yang tersedia untuk digunakan dalam rumah tangga Anda?",
+     "type": "Jawaban singkat",
+     "options": [],
+     "required": false,
+     "description": "Isi angka dalam sepeda motor. Tulis 0 hanya jika memang nol. Jika tidak tahu atau tidak berlaku, kosongkan.",
+     "validation": "Angka bulat 0–20",
+     "routes": {},
+     "target": "4.3"
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "title": "Pengalaman menggunakan LRT",
+   "description": "Yang ditanyakan adalah penggunaan LRT pada perjalanan asal–tujuan yang telah Anda jelaskan.",
+   "next": "07",
+   "questions": [
+    {
+     "id": "L01",
+     "title": "Apakah Anda pernah menggunakan LRT sebagai bagian dari perjalanan asal–tujuan tersebut?",
+     "type": "Pilihan ganda",
+     "options": [
+      "Pernah",
+      "Belum pernah"
+     ],
+     "required": true,
+     "description": "",
+     "validation": "",
+     "routes": {
+      "Pernah": "07",
+      "Belum pernah": "09"
+     },
+     "target": "4.4"
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "title": "Perjalanan aktual yang menggunakan LRT",
+   "description": "Gunakan perjalanan LRT terakhir yang mewakili kebiasaan Anda pada asal–tujuan tadi. Isilah waktu setiap tahap secara terpisah. Jika tidak tahu, kosongkan.",
+   "next": "09",
+   "questions": [
+    {
+     "id": "L02",
+     "title": "Layanan LRT apa yang digunakan?",
+     "type": "Pilihan ganda",
+     "options": [
+      "LRT Jakarta",
+      "LRT Jabodebek",
+      "Lainnya",
+      "Tidak tahu"
+     ],
+     "required": true,
+     "description": "",
+     "validation": "",
+     "routes": {},
+     "target": "4.4"
+    },
+    {
+     "id": "L03",
+     "title": "Apa nama stasiun naik LRT?",
+     "type": "Jawaban singkat",
+     "options": [],
+     "required": true,
+     "description": "",
+     "validation": "",
+     "routes": {},
+     "target": "4.4"
+    },
+    {
+     "id": "L04",
+     "title": "Apa nama stasiun turun LRT?",
+     "type": "Jawaban singkat",
+     "options": [],
+     "required": true,
+     "description": "",
+     "validation": "",
+     "routes": {},
+     "target": "4.4"
+    },
+    {
+     "id": "LW",
+     "title": "Berapa lama setiap bagian perjalanan LRT tersebut?",
+     "type": "Grup angka",
+     "options": [],
+     "required": false,
+     "routes": {},
+     "validation": "",
+     "target": "4.3",
+     "description": "Isi dalam menit. Perkiraan boleh. Kosongkan bagian yang tidak Anda ingat.",
+     "fields": [
+      {
+       "id": "L07",
+       "label": "Dari asal ke stasiun naik",
+       "unit": "menit",
+       "kind": "num",
+       "max": 180
+      },
+      {
+       "id": "L08",
+       "label": "Menunggu kereta",
+       "unit": "menit",
+       "kind": "num",
+       "max": 120
+      },
+      {
+       "id": "L09",
+       "label": "Di dalam kereta",
+       "unit": "menit",
+       "kind": "num",
+       "max": 180
+      }
+     ]
+    },
+    {
+     "id": "L18",
+     "title": "Bagaimana penggunaan LRT memengaruhi perjalanan rutin kendaraan pribadi Anda pada asal–tujuan ini?",
+     "type": "Pilihan ganda",
+     "options": [
+      "Hanya mencoba LRT, perjalanan rutin kendaraan pribadi tidak berubah",
+      "Menggunakan LRT, tetapi tidak menggantikan perjalanan rutin kendaraan pribadi",
+      "Mengganti sebagian perjalanan rutin kendaraan pribadi dengan LRT",
+      "Mengganti seluruh perjalanan rutin kendaraan pribadi dengan LRT",
+      "Belum dapat memastikan perubahan"
+     ],
+     "required": true,
+     "description": "",
+     "validation": "",
+     "routes": {
+      "Hanya mencoba LRT, perjalanan rutin kendaraan pribadi tidak berubah": "09",
+      "Menggunakan LRT, tetapi tidak menggantikan perjalanan rutin kendaraan pribadi": "09",
+      "Mengganti sebagian perjalanan rutin kendaraan pribadi dengan LRT": "08",
+      "Mengganti seluruh perjalanan rutin kendaraan pribadi dengan LRT": "08",
+      "Belum dapat memastikan perubahan": "09"
+     },
+     "target": "4.4"
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "title": "Perubahan perjalanan rutin",
+   "description": "Gunakan satuan perjalanan satu arah dengan arah dari asal ke tujuan yang sudah Anda jelaskan. Bandingkan kebiasaan sebelum mulai beralih dengan kondisi sekarang. Jika tidak ingat, kosongkan.",
+   "next": "09",
+   "questions": [
+    {
+     "id": "PW",
+     "title": "Berapa perjalanan satu arah per minggu pada asal–tujuan ini?",
+     "type": "Grup angka",
+     "options": [],
+     "required": false,
+     "routes": {},
+     "validation": "",
+     "target": "4.4",
+     "description": "Hitung satu arah saja. Kosongkan jika tidak ingat.",
+     "fields": [
+      {
+       "id": "P01",
+       "label": "Sebelum beralih, dengan kendaraan pribadi",
+       "unit": "perjalanan",
+       "kind": "int",
+       "max": 50
+      },
+      {
+       "id": "P02",
+       "label": "Sekarang, masih dengan kendaraan pribadi",
+       "unit": "perjalanan",
+       "kind": "int",
+       "max": 50
+      },
+      {
+       "id": "P03",
+       "label": "Sekarang, dengan LRT",
+       "unit": "perjalanan",
+       "kind": "int",
+       "max": 50
+      }
+     ]
+    },
+    {
+     "id": "P04",
+     "title": "Sejak kapan Anda mulai mengganti perjalanan kendaraan pribadi dengan LRT?",
+     "type": "Jawaban singkat",
+     "options": [],
+     "required": false,
+     "description": "Bulan dan tahun. Jika tidak ingat, tulis “Tidak ingat”.",
+     "validation": "",
+     "routes": {},
+     "target": "4.4"
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "title": "Sembilan pilihan layanan LRT",
+   "description": "Bayangkan LRT untuk perjalanan yang sudah Anda ceritakan. Setiap kartu membandingkan perjalanan kendaraan pribadi Anda dengan satu kondisi layanan LRT. Kondisi ini hipotetis, bukan tarif atau jadwal resmi. Kartu pertama hanya latihan dan tidak dihitung.",
+   "next": "10",
+   "questions": [
+    {
+     "id": "SP0",
+     "title": "Kartu latihan",
+     "type": "Pilihan ganda",
+     "options": [
+      "1 — Pasti memilih kendaraan pribadi",
+      "2 — Cenderung memilih kendaraan pribadi",
+      "3 — Ragu-ragu atau seimbang",
+      "4 — Cenderung memilih LRT",
+      "5 — Pasti memilih LRT"
+     ],
+     "required": true,
+     "description": "Dengan kondisi tersebut, mana yang Anda cenderung pilih untuk perjalanan tadi? Jarak keberangkatan antarkereta tetap 15 menit.",
+     "validation": "",
+     "routes": {},
+     "target": "4.5–4.8"
+    },
+    {
+     "id": "S1",
+     "title": "Skenario 1 — Waktu dalam LRT 10 menit, tarif Rp5.000, waktu akses 5 menit",
+     "type": "Pilihan ganda",
+     "options": [
+      "1 — Pasti memilih kendaraan pribadi",
+      "2 — Cenderung memilih kendaraan pribadi",
+      "3 — Ragu-ragu atau seimbang",
+      "4 — Cenderung memilih LRT",
+      "5 — Pasti memilih LRT"
+     ],
+     "required": true,
+     "description": "Dengan kondisi tersebut, mana yang Anda cenderung pilih untuk perjalanan tadi? Jarak keberangkatan antarkereta tetap 15 menit.",
+     "validation": "",
+     "routes": {},
+     "target": "4.5–4.8"
+    },
+    {
+     "id": "S2",
+     "title": "Skenario 2 — Waktu dalam LRT 10 menit, tarif Rp7.500, waktu akses 10 menit",
+     "type": "Pilihan ganda",
+     "options": [
+      "1 — Pasti memilih kendaraan pribadi",
+      "2 — Cenderung memilih kendaraan pribadi",
+      "3 — Ragu-ragu atau seimbang",
+      "4 — Cenderung memilih LRT",
+      "5 — Pasti memilih LRT"
+     ],
+     "required": true,
+     "description": "Dengan kondisi tersebut, mana yang Anda cenderung pilih untuk perjalanan tadi? Jarak keberangkatan antarkereta tetap 15 menit.",
+     "validation": "",
+     "routes": {},
+     "target": "4.5–4.8"
+    },
+    {
+     "id": "S3",
+     "title": "Skenario 3 — Waktu dalam LRT 10 menit, tarif Rp10.000, waktu akses 15 menit",
+     "type": "Pilihan ganda",
+     "options": [
+      "1 — Pasti memilih kendaraan pribadi",
+      "2 — Cenderung memilih kendaraan pribadi",
+      "3 — Ragu-ragu atau seimbang",
+      "4 — Cenderung memilih LRT",
+      "5 — Pasti memilih LRT"
+     ],
+     "required": true,
+     "description": "Dengan kondisi tersebut, mana yang Anda cenderung pilih untuk perjalanan tadi? Jarak keberangkatan antarkereta tetap 15 menit.",
+     "validation": "",
+     "routes": {},
+     "target": "4.5–4.8"
+    },
+    {
+     "id": "S4",
+     "title": "Skenario 4 — Waktu dalam LRT 15 menit, tarif Rp5.000, waktu akses 10 menit",
+     "type": "Pilihan ganda",
+     "options": [
+      "1 — Pasti memilih kendaraan pribadi",
+      "2 — Cenderung memilih kendaraan pribadi",
+      "3 — Ragu-ragu atau seimbang",
+      "4 — Cenderung memilih LRT",
+      "5 — Pasti memilih LRT"
+     ],
+     "required": true,
+     "description": "Dengan kondisi tersebut, mana yang Anda cenderung pilih untuk perjalanan tadi? Jarak keberangkatan antarkereta tetap 15 menit.",
+     "validation": "",
+     "routes": {},
+     "target": "4.5–4.8"
+    },
+    {
+     "id": "S5",
+     "title": "Skenario 5 — Waktu dalam LRT 15 menit, tarif Rp7.500, waktu akses 15 menit",
+     "type": "Pilihan ganda",
+     "options": [
+      "1 — Pasti memilih kendaraan pribadi",
+      "2 — Cenderung memilih kendaraan pribadi",
+      "3 — Ragu-ragu atau seimbang",
+      "4 — Cenderung memilih LRT",
+      "5 — Pasti memilih LRT"
+     ],
+     "required": true,
+     "description": "Dengan kondisi tersebut, mana yang Anda cenderung pilih untuk perjalanan tadi? Jarak keberangkatan antarkereta tetap 15 menit.",
+     "validation": "",
+     "routes": {},
+     "target": "4.5–4.8"
+    },
+    {
+     "id": "S6",
+     "title": "Skenario 6 — Waktu dalam LRT 15 menit, tarif Rp10.000, waktu akses 5 menit",
+     "type": "Pilihan ganda",
+     "options": [
+      "1 — Pasti memilih kendaraan pribadi",
+      "2 — Cenderung memilih kendaraan pribadi",
+      "3 — Ragu-ragu atau seimbang",
+      "4 — Cenderung memilih LRT",
+      "5 — Pasti memilih LRT"
+     ],
+     "required": true,
+     "description": "Dengan kondisi tersebut, mana yang Anda cenderung pilih untuk perjalanan tadi? Jarak keberangkatan antarkereta tetap 15 menit.",
+     "validation": "",
+     "routes": {},
+     "target": "4.5–4.8"
+    },
+    {
+     "id": "S7",
+     "title": "Skenario 7 — Waktu dalam LRT 20 menit, tarif Rp5.000, waktu akses 15 menit",
+     "type": "Pilihan ganda",
+     "options": [
+      "1 — Pasti memilih kendaraan pribadi",
+      "2 — Cenderung memilih kendaraan pribadi",
+      "3 — Ragu-ragu atau seimbang",
+      "4 — Cenderung memilih LRT",
+      "5 — Pasti memilih LRT"
+     ],
+     "required": true,
+     "description": "Dengan kondisi tersebut, mana yang Anda cenderung pilih untuk perjalanan tadi? Jarak keberangkatan antarkereta tetap 15 menit.",
+     "validation": "",
+     "routes": {},
+     "target": "4.5–4.8"
+    },
+    {
+     "id": "S8",
+     "title": "Skenario 8 — Waktu dalam LRT 20 menit, tarif Rp7.500, waktu akses 5 menit",
+     "type": "Pilihan ganda",
+     "options": [
+      "1 — Pasti memilih kendaraan pribadi",
+      "2 — Cenderung memilih kendaraan pribadi",
+      "3 — Ragu-ragu atau seimbang",
+      "4 — Cenderung memilih LRT",
+      "5 — Pasti memilih LRT"
+     ],
+     "required": true,
+     "description": "Dengan kondisi tersebut, mana yang Anda cenderung pilih untuk perjalanan tadi? Jarak keberangkatan antarkereta tetap 15 menit.",
+     "validation": "",
+     "routes": {},
+     "target": "4.5–4.8"
+    },
+    {
+     "id": "S9",
+     "title": "Skenario 9 — Waktu dalam LRT 20 menit, tarif Rp10.000, waktu akses 10 menit",
+     "type": "Pilihan ganda",
+     "options": [
+      "1 — Pasti memilih kendaraan pribadi",
+      "2 — Cenderung memilih kendaraan pribadi",
+      "3 — Ragu-ragu atau seimbang",
+      "4 — Cenderung memilih LRT",
+      "5 — Pasti memilih LRT"
+     ],
+     "required": true,
+     "description": "Dengan kondisi tersebut, mana yang Anda cenderung pilih untuk perjalanan tadi? Jarak keberangkatan antarkereta tetap 15 menit.",
+     "validation": "",
+     "routes": {},
+     "target": "4.5–4.8"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "title": "Alasan dan catatan",
+   "description": "Terima kasih. Satu pertanyaan terakhir bersifat pilihan.",
+   "next": "SUBMIT",
+   "questions": [
+    {
+     "id": "F01",
+     "title": "Apa alasan utama Anda tetap menggunakan kendaraan pribadi atau memilih LRT pada perjalanan ini?",
+     "type": "Paragraf",
+     "options": [],
+     "required": false,
+     "description": "",
+     "validation": "",
+     "routes": {},
+     "target": "4.9"
+    },
+    {
+     "routes": {},
+     "validation": "",
+     "target": "uji coba",
+     "showIf": {
+      "_src": [
+       "pilot"
+      ]
+     },
+     "id": "PL1",
+     "type": "Pilihan ganda",
+     "required": true,
+     "title": "Uji coba: apakah ada pertanyaan yang membingungkan atau sulit dijawab?",
+     "description": "Pertanyaan ini hanya muncul pada uji coba.",
+     "options": [
+      "Tidak ada",
+      "Ada, sedikit",
+      "Ada, cukup banyak"
+     ]
+    },
+    {
+     "routes": {},
+     "validation": "",
+     "target": "uji coba",
+     "showIf": {
+      "_src": [
+       "pilot"
+      ]
+     },
+     "id": "PL2",
+     "type": "Pilihan ganda",
+     "required": true,
+     "title": "Uji coba: apakah waktu dan biaya kendaraan pribadi yang muncul di kartu sesuai dengan perjalanan Anda?",
+     "description": "",
+     "options": [
+      "Sesuai",
+      "Kurang sesuai",
+      "Tidak sesuai"
+     ]
+    },
+    {
+     "routes": {},
+     "validation": "",
+     "target": "uji coba",
+     "showIf": {
+      "_src": [
+       "pilot"
+      ]
+     },
+     "id": "PL3",
+     "type": "Pilihan ganda",
+     "required": true,
+     "title": "Uji coba: apakah kondisi LRT di kartu (waktu dalam kereta, tarif, waktu ke stasiun, kereta datang tiap beberapa menit) masuk akal untuk perjalanan Anda?",
+     "description": "",
+     "options": [
+      "Masuk akal",
+      "Sebagian kurang masuk akal",
+      "Tidak masuk akal"
+     ]
+    },
+    {
+     "routes": {},
+     "validation": "",
+     "target": "uji coba",
+     "showIf": {
+      "_src": [
+       "pilot"
+      ]
+     },
+     "id": "PL4",
+     "type": "Paragraf",
+     "required": false,
+     "title": "Uji coba: tuliskan bagian yang membingungkan, kartu yang terasa tidak masuk akal, atau saran perbaikan.",
+     "description": "Sebutkan nomor atau isi pertanyaannya jika bisa.",
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "title": "Penutup penyaringan",
+   "description": "Terima kasih atas waktu Anda. Survei tidak dilanjutkan karena Anda tidak bersedia, belum memenuhi kriteria, atau belum yakin tentang keterkaitan perjalanan dengan koridor studi. Anda tidak perlu mengisi data pribadi atau pertanyaan perjalanan.",
+   "next": "SUBMIT",
+   "questions": []
+  }
+ ],
+ "version": "2026-11-30"
+}</script><script>'use strict';
+// Alamat Web App Google Apps Script. Kosong = mode pratinjau (jawaban tidak dikirim).
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycbxwZzbkuejOOkIwkqOFzvpLjXwPOqG4l0406GyTqKnFQm9OdrH4XO9yODsE5-oZcyZ-dA/exec';
+const VERSION = '2026-11-30';
+const HEADWAY = 15;
+const $ = s => document.querySelector(s), app = $('#app');
+const KEY = 'rutekita-draft-v2', SESSION = 'rutekita-tab-v2', SENT = 'rutekita-sent-v2', PENDING = 'rutekita-pending-v2';
+const scenarios = [[10,5000,5],[10,7500,10],[10,10000,15],[15,5000,10],[15,7500,15],[15,10000,5],[20,5000,15],[20,7500,5],[20,10000,10]];
+const PRACTICE = [25,15000,20];
+const FULL = 'Ya, dahulu menggunakan dan sekarang seluruhnya beralih ke LRT';
+const stations = {
+  'LRT Jakarta': ['Kelapa Gading','Boulevard Utara Summarecon Mall','Boulevard Selatan','Pulomas','Equestrian','Velodrome','Rawamangun','Pramuka','Matraman','Proklamasi','Manggarai'],
+  'LRT Jabodebek': ['Dukuh Atas BNI','Setiabudi','Rasuna Said','Kuningan','Pancoran Bank BJB','Cikoko','Ciliwung','Cawang','Halim','Jatibening Baru','Cikunir 1','Cikunir 2','Bekasi Barat','Jatimulya','TMII','Kampung Rambutan','Ciracas','Harjamukti']
+};
+const stages = [['01','Persetujuan & kesesuaian'],['04','Perjalanan Anda'],['05','Tentang Anda'],['06','Pengalaman LRT'],['09','Pilihan skenario'],['10','Kirim jawaban']];
+let schema, answers = {}, screen = 'home', sid = '01', qi = 0, history = [], persist = false, completed = false;
+let meta = { code: '', startedAt: '', spOrder: null, src: '' };
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money = n => new Intl.NumberFormat('id-ID').format(n);
+const read = (key, store) => { try { return JSON.parse(store.getItem(key)) } catch { return null } };
+const store = (key, val, st = localStorage) => { try { val === null ? st.removeItem(key) : st.setItem(key, JSON.stringify(val)); return true } catch { return false } };
+const write = () => {
+  const data = { version: 2, answers, sid, qi, history, persist, completed, meta };
+  const ok = store(SESSION, data, sessionStorage) && (persist ? store(KEY, data) : store(KEY, null));
+  if (!ok) $('#storage-warning')?.classList.remove('hidden');
+};
+const newCode = () => { const a = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; let c = ''; const r = new Uint32Array(8); (crypto.getRandomValues ? crypto.getRandomValues(r) : r.forEach((_, i) => r[i] = Math.random() * 1e9)); r.forEach(x => c += a[x % a.length]); return c.slice(0, 4) + '-' + c.slice(4) };
+const shuffle = arr => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]] } return a };
+
+// ---------- angka ----------
+function parseNum(raw, kind) {
+  let t = String(raw ?? '').trim();
+  if (t === '') return { empty: true };
+  if (kind === 'money') { t = t.replace(/rp/ig, '').replace(/[\s.,]/g, ''); if (!/^\d+$/.test(t)) return { bad: true }; return { n: Number(t) } }
+  t = t.replace(',', '.');
+  if (!/^-?\d+(\.\d+)?$/.test(t)) return { bad: true };
+  return { n: Number(t) };
+}
+function rangeOf(v) { const m = String(v || '').match(/(\d+)–(\d+)/); return m ? [Number(m[1]), Number(m[2])] : null }
+function checkNum(raw, kind, required, min, max, integer) {
+  const p = parseNum(raw, kind);
+  if (p.empty) return required ? 'Isi angka terlebih dahulu.' : '';
+  if (p.bad) return kind === 'money' ? 'Isi angka rupiah saja, misalnya 15000.' : 'Gunakan angka, misalnya 25 atau 7,5.';
+  if (integer && !Number.isInteger(p.n)) return 'Gunakan angka bulat, tanpa pecahan.';
+  if (p.n < min) return min > 0 ? `Isi angka minimal ${money(min)}.` : 'Angka tidak boleh negatif.';
+  if (max !== undefined && p.n > max) return `Angka terlalu besar (maksimal ${money(max)}). Periksa lagi.`;
+  return '';
+}
+const numVal = (id, kind) => { const p = parseNum(answers[id], kind); return p.n };
+
+// ---------- alur ----------
+function section(id = sid) { return schema.sections.find(s => s.id === id) }
+function current() { return section().questions[qi] }
+function visible(q) { if (!q.showIf) return true; return Object.entries(q.showIf).every(([k, vals]) => vals.includes(k === '_src' ? meta.src : answers[k])) }
+function fieldIds(q) { return q.fields ? q.fields.map(f => f.id) : [q.id] }
+function applySpOrder() {
+  const s = section('09'); if (!s) return;
+  if (!Array.isArray(meta.spOrder) || meta.spOrder.length !== 9) meta.spOrder = shuffle(['S1','S2','S3','S4','S5','S6','S7','S8','S9']);
+  const byId = Object.fromEntries(s.questions.map(q => [q.id, q]));
+  s.questions = [byId.SP0, ...meta.spOrder.map(id => byId[id])];
+}
+function activePath() {
+  const path = []; let id = '01', guard = 0;
+  while (id !== 'SUBMIT' && id !== '11' && guard++ < 20) {
+    const s = section(id); if (!s) break;
+    s.questions.filter(visible).forEach(q => path.push({ sid: id, q }));
+    const route = s.questions.find(q => Object.keys(q.routes).length);
+    id = (route && route.routes[answers[route.id]]) || s.next;
+  }
+  return path;
+}
+function stageIndex() { const n = Number(sid); return n <= 3 ? 0 : n === 4 ? 1 : n === 5 ? 2 : n <= 8 ? 3 : n === 9 ? 4 : 5 }
+function next() {
+  history.push({ sid, qi });
+  const s = section(), q = current();
+  let k = qi + 1; while (k < s.questions.length && !visible(s.questions[k])) k++;
+  if (k < s.questions.length) { qi = k; screen = 'question'; render(); return }
+  const route = s.questions.find(x => Object.keys(x.routes).length);
+  sid = (route && route.routes[answers[route.id]]) || s.next; qi = 0;
+  if (sid === '11') { screen = 'exit'; render(); return }
+  if (sid === 'SUBMIT') { completed = true; screen = 'review'; write(); render(); return }
+  const ns = section(); while (qi < ns.questions.length && !visible(ns.questions[qi])) qi++;
+  screen = 'question'; render();
+}
+
+// ---------- tampilan ----------
+const trainSVG = (small = false) => `<svg viewBox="0 0 560 480" aria-hidden="true" focusable="false"><defs><pattern id="windows${small}" width="25" height="24" patternUnits="userSpaceOnUse"><rect x="5" y="5" width="7" height="10" rx="1" fill="#aebda0"/></pattern></defs><circle cx="405" cy="115" r="48" fill="#f7e7a4"/><g class="cloud" fill="#f1f4e8"><rect x="60" y="88" width="100" height="18" rx="9"/><rect x="82" y="73" width="57" height="28" rx="14"/><rect x="350" y="52" width="110" height="14" rx="7"/></g><g fill="#bdcbb1"><path d="M25 280V180h62v100zM91 280V138h55v142zM157 280V207h42v73zM363 280V160h60v120zM428 280V191h50v89zM482 280V125h50v155z"/><path d="M25 280V180h62v100zM91 280V138h55v142zM363 280V160h60v120zM482 280V125h50v155z" fill="url(#windows${small})"/></g><path d="M0 327 Q210 243 560 282V301 Q240 262 0 348Z" fill="#a3b69c"/><path d="M0 319 Q210 235 560 274" fill="none" stroke="#6f8c76" stroke-width="5"/><path d="M60 325v80m145-106v98m155-108v110m150-105v111" stroke="#a3b69c" stroke-width="16"/><g class="train"><g transform="translate(98 205) rotate(-4)"><path d="M0 29Q0 0 28 0h266q32 0 42 23l12 32v24H0z" fill="#fffdf3" stroke="#385b4d" stroke-width="2"/><path d="M1 59h344v13H1z" fill="#678e72"/><rect x="20" y="13" width="92" height="35" rx="8" fill="#34584f"/><rect x="124" y="13" width="92" height="35" rx="8" fill="#34584f"/><path d="M230 13h66q18 0 25 13l8 22h-99z" fill="#34584f"/><path d="M68 14v32M171 14v32M276 14v32" stroke="#91ad9b" stroke-width="2"/><rect x="13" y="78" width="316" height="9" rx="4" fill="#375449"/><circle cx="57" cy="84" r="10" fill="#223f35"/><circle cx="283" cy="84" r="10" fill="#223f35"/><rect x="333" y="56" width="9" height="4" rx="2" fill="#e8b17f"/></g></g><g fill="#7d9d76"><circle cx="32" cy="355" r="28"/><circle cx="535" cy="350" r="37"/></g><path d="M0 408q120-40 242-17t318-5v94H0" fill="#ceddbd"/><path d="M0 434Q202 390 560 431" stroke="#eaf0dc" stroke-width="23" fill="none"/></svg>`;
+
+function hero() {
+  screen = 'home';
+  const sent = read(SENT, localStorage), pending = read(PENDING, localStorage);
+  const sentBox = sent ? `<div class="sent">Jawaban dari perangkat ini sudah terkirim. Kode Anda <span class="code">${esc(sent.code)}</span>. Terima kasih.<br><button class="quiet" id="again">Isi untuk orang lain di perangkat ini →</button></div>` : '';
+  const pendBox = pending ? `<div class="resume">Ada jawaban yang belum terkirim. <button class="quiet" id="retry-pending">Kirim sekarang →</button></div>` : '';
+  const resume = !sent && Object.keys(answers).length ? '<div class="resume">Ada jawaban yang belum selesai di perangkat ini. <button class="quiet" id="resume">Lanjutkan →</button></div>' : '';
+  app.innerHTML = `<section class="hero"><div><div class="eyebrow"><i class="dot"></i> Setiap perjalanan punya cerita</div><h1>Perjalanan Anda.<br><em>Pilihan Anda.</em><br>Cerita untuk Jakarta.</h1><p class="lead">Bantu penelitian tentang pilihan perjalanan pengguna mobil dan motor terhadap LRT Jakarta Fase 1B, koridor Velodrome–Manggarai.</p>${sentBox}${pendBox}<div class="actions ${sent ? 'hidden' : ''}"><button class="primary" id="start">Mulai isi survei <span>↗</span></button></div>${resume}<p class="tiny">Sukarela · Tanpa nama dan email · Sekitar 10 menit</p></div><div class="visual"><span class="visual-label">SEBUAH ILUSTRASI PERJALANAN</span>${trainSVG()}<div class="float-card"><div><strong>Velodrome <span aria-hidden="true">↔</span> Manggarai</strong><br><span>Koridor penelitian LRT Jakarta Fase 1B</span></div><span class="smalltag">RP + SP</span></div></div></section><section class="info-strip" aria-label="Cara mengisi"><div class="feature"><span class="feature-icon">↗</span><div><b>Satu perjalanan rutin</b><p>Gunakan asal dan tujuan yang sama sepanjang survei.</p></div></div><div class="feature"><span class="feature-icon">◎</span><div><b>Pilih sesuai pengalaman</b><p>Pertanyaan menyesuaikan jawaban. Tidak perlu mengisi yang tak relevan.</p></div></div><div class="feature"><span class="feature-icon">▤</span><div><b>Bayangkan 9 kondisi layanan</b><p>Pilih kendaraan pribadi atau LRT sesuai kecenderungan Anda.</p></div></div></section>`;
+  $('#start').onclick = () => { if (Object.keys(answers).length) $('#confirm-reset').showModal(); else begin() };
+  $('#resume')?.addEventListener('click', () => { screen = completed ? 'review' : sid === '11' ? 'exit' : 'question'; render() });
+  $('#again')?.addEventListener('click', () => { store(SENT, null); reset() });
+  $('#retry-pending')?.addEventListener('click', () => sendPending(true));
+}
+function begin() {
+  sid = '01'; qi = 0; history = []; completed = false;
+  meta = { code: newCode(), startedAt: new Date().toISOString(), spOrder: null, src: meta.src || '' };
+  applySpOrder(); screen = 'question'; render();
+}
+function layout() {
+  const q = current(), idx = stageIndex(), path = activePath(), pos = Math.max(1, path.findIndex(x => x.q.id === q.id) + 1);
+  const isSP = /^SP?\d$/.test(q.id);
+  return `<section class="workspace"><aside class="sidebar"><div class="eyebrow"><i class="dot"></i> Perjalanan Anda</div><h2>${esc(section().title)}</h2><p>Sedikit demi sedikit, sesuai pengalaman Anda.</p><ol class="journey">${stages.map((s, i) => `<li class="${i === idx ? 'active' : ''}" ${i === idx ? 'aria-current="step"' : ''}>${s[1]}</li>`).join('')}</ol><div class="mini-scene">${trainSVG(true)}</div></aside><div class="question-panel"><div class="progress-meta"><span>Bagian ${idx + 1} dari 6</span><span>Pertanyaan ${pos} / ${path.length}</span></div><div class="progress" role="progressbar" aria-label="Kemajuan pengisian" aria-valuenow="${pos}" aria-valuemin="0" aria-valuemax="${path.length}"><i style="width:${Math.round(pos / path.length * 100)}%"></i></div><form id="question-form" novalidate><article class="qcard">${qi === 0 ? `<div class="section-note">${esc(section().description).replaceAll('\n\n', '<br><br>')}</div>` : ''}<div class="qmeta">${isSP ? 'PILIHAN LAYANAN' : 'CERITA PERJALANAN'} <span> / ${q.required ? 'Wajib diisi' : 'Opsional'}</span></div>${questionHTML(q)}<p class="error" id="error" role="alert"></p></article><nav class="nav" aria-label="Navigasi pertanyaan"><button class="secondary" type="button" id="back">← Kembali</button><button class="primary" type="submit">${sid === '10' ? 'Tinjau jawaban' : 'Lanjut'} <span>→</span></button></nav></form><div class="save-line"><label><input type="checkbox" id="persist" ${persist ? 'checked' : ''}> Simpan jawaban sementara di perangkat ini</label><button class="quiet" id="clear">Hapus dan mulai ulang</button></div><p id="storage-warning" class="tiny hidden">Penyimpanan browser tidak tersedia. Jawaban mungkin hilang bila halaman ditutup.</p></div></section>`;
+}
+function privateSide() {
+  const moda = answers.R01 === 'Mobil' ? 'Mobil' : answers.R01 === 'Sepeda motor' ? 'Motor' : 'Kendaraan';
+  const t = numVal('R10');
+  const parts = ['R11','R12','R13','R14'].map(id => numVal(id, 'money')).filter(n => n !== undefined);
+  const cost = parts.length ? parts.reduce((a, b) => a + b, 0) : null;
+  const switched = answers.A03 === FULL;
+  return `<div class="side"><h3>${moda} Anda${switched ? ' (perjalanan terakhir)' : ''}</h3><p>Waktu asal sampai tujuan <b>${t !== undefined ? esc(String(t).replace('.', ',')) + ' menit' : 'seperti biasa'}</b></p><p>Biaya satu perjalanan <b>${cost !== null ? 'Rp' + money(cost) : 'seperti biasa'}</b></p><p class="tiny">Dari jawaban Anda sebelumnya</p></div>`;
+}
+function questionHTML(q) {
+  let title = q.title; const v = answers[q.id] ?? ''; let content = '';
+  if (/^SP?\d$/.test(q.id)) {
+    const isPractice = q.id === 'SP0';
+    const [t, c, a] = isPractice ? PRACTICE : scenarios[Number(q.id.slice(1)) - 1];
+    const s9 = section('09'), cards = s9.questions.filter(x => x.id !== 'SP0'), pos = cards.indexOf(q) + 1;
+    title = 'Untuk perjalanan ini, mana yang Anda pilih?';
+    content = `${isPractice ? '<div class="practice">Kartu latihan. Jawaban kartu ini tidak dihitung, hanya untuk membiasakan cara membaca kartu.</div>' : `<div class="scenario-pills" aria-label="Kartu ${pos} dari 9">${cards.map((x, i) => `<span class="${i === pos - 1 ? 'now' : answers[x.id] ? 'done' : ''}"></span>`).join('')}</div><div class="qmeta">Kartu ${pos} dari 9 · kondisi hipotetis</div>`}<div class="compare">${privateSide()}<div class="side lrt"><h3>Naik LRT</h3><p>Dari asal ke stasiun <b>${a} menit</b></p><p>Di dalam kereta <b>${t} menit</b></p><p>Tarif satu perjalanan <b>Rp${money(c)}</b></p><p>Kereta datang tiap <b>${HEADWAY} menit</b></p></div></div><p class="qhelp">Bagian perjalanan lain dianggap sama. Pilih sesuai kecenderungan Anda bila kondisi LRT seperti di kartu.</p>`;
+  }
+  let h = `${content}<h2 class="qtitle" id="question-title" tabindex="-1">${esc(title)}</h2>${q.description && !/^SP?\d$/.test(q.id) ? `<p class="qhelp" id="qhelp">${esc(q.description)}</p>` : ''}`;
+  if (q.fields) {
+    h += `<div class="group" role="group" aria-labelledby="question-title">${q.fields.map(f => `<label>${esc(f.label)}<span class="row"><input class="text-input" data-field="${f.id}" type="text" inputmode="${f.kind === 'num' ? 'decimal' : 'numeric'}" autocomplete="off" value="${esc(answers[f.id] ?? '')}" placeholder="—"><span class="unit">${esc(f.unit)}</span></span></label>`).join('')}</div>`;
+    return h;
+  }
+  if (q.id === 'L03' || q.id === 'L04') {
+    const list = stations[answers.L02] || [];
+    h += `<p class="qhelp">${esc(answers.L02 || 'Layanan LRT')} · Cari lalu pilih stasiun. Jika tidak ada, gunakan pilihan paling bawah.</p><input class="text-input station-search" id="search" type="search" placeholder="Cari nama stasiun…" aria-label="Cari stasiun"><div class="station-list" role="group" aria-labelledby="question-title">${[...list, 'Stasiun tidak tercantum', 'Tidak tahu'].map(o => optionHTML(q, o, v)).join('')}</div><p class="tiny" id="station-empty" hidden>Tidak ditemukan. Pilih “Stasiun tidak tercantum” atau “Tidak tahu”.</p><div class="station-other ${v === 'Stasiun tidak tercantum' ? '' : 'hidden'}" id="station-other"><label for="other-text" class="tiny">Nama stasiun jika ingat (opsional)</label><input class="text-input" id="other-text" value="${esc(answers[q.id + '_other'] || '')}" placeholder="Nama stasiun lain"></div>`;
+    return h;
+  }
+  if (q.options.length) { h += `<div class="options" role="group" aria-labelledby="question-title">${q.options.map(o => optionHTML(q, o, v)).join('')}</div>`; return h }
+  if (q.type === 'Paragraf') { h += `<textarea class="text-input" id="answer" aria-labelledby="question-title" maxlength="1000" placeholder="Tulis jika ada…">${esc(v)}</textarea>`; return h }
+  const numeric = !!q.validation, unit = unitFor(q);
+  const im = q.kind === 'money' || /bulat/.test(q.validation) ? 'numeric' : 'decimal';
+  h += `<div class="${numeric ? 'number-wrap' : ''}"><input class="text-input" id="answer" type="text" ${numeric ? `inputmode="${im}" autocomplete="off"` : 'maxlength="200"'} aria-labelledby="question-title" ${q.description ? 'aria-describedby="qhelp"' : ''} value="${esc(v)}" placeholder="${numeric ? '—' : /R09|P04/.test(q.id) ? 'Bulan dan tahun, atau Tidak ingat' : 'Jawaban Anda…'}">${unit ? `<span class="unit">${unit}</span>` : ''}</div>`;
+  if (numeric && !q.required) h += '<p class="tiny">Tidak tahu? Boleh dikosongkan. Kosong berbeda dengan 0.</p>';
+  return h;
+}
+function unitFor(q) { if (q.kind === 'money') return 'rupiah'; if (q.id === 'R10') return 'menit'; if (q.id === 'B01') return 'tahun'; if (q.id === 'R07') return 'hari / minggu'; if (q.id === 'R08') return 'perjalanan / minggu'; if (q.id === 'B07') return 'mobil'; if (q.id === 'B08') return 'sepeda motor'; return '' }
+function optionHTML(q, o, v) {
+  const multi = q.type === 'Kotak centang', checked = multi ? Array.isArray(v) && v.includes(o) : v === o;
+  const icon = q.id === 'R01' ? (o === 'Mobil' ? '🚘' : '🛵') : '';
+  return `<label class="option" data-value="${esc(o)}"><input type="${multi ? 'checkbox' : 'radio'}" name="answer" value="${esc(o)}" ${checked ? 'checked' : ''}><span>${esc(o)}</span>${icon ? `<span class="choice-icon" aria-hidden="true">${icon}</span>` : ''}</label>`;
+}
+function bindQuestion() {
+  const q = current();
+  $('#back').onclick = () => { capture(); if (history.length) { const prev = history.pop(); sid = prev.sid; qi = prev.qi; screen = 'question'; render() } else hero() };
+  $('#question-form').onsubmit = e => {
+    e.preventDefault(); capture();
+    const error = validate(q);
+    if (error) { $('#error').textContent = error; document.querySelectorAll('#answer,[data-field]').forEach(x => x.setAttribute('aria-invalid', 'true')); return }
+    next();
+  };
+  $('#question-form').addEventListener('input', () => { capture(); $('#error').textContent = ''; document.querySelectorAll('[aria-invalid]').forEach(x => x.removeAttribute('aria-invalid')) });
+  $('#question-form').addEventListener('change', () => { capture(); $('#error').textContent = ''; if (q.id === 'L03' || q.id === 'L04') $('#station-other').classList.toggle('hidden', answers[q.id] !== 'Stasiun tidak tercantum') });
+  $('#search')?.addEventListener('input', e => {
+    const text = e.target.value.toLocaleLowerCase('id'); let count = 0;
+    document.querySelectorAll('.station-list .option').forEach(el => { const special = ['Stasiun tidak tercantum', 'Tidak tahu'].includes(el.dataset.value); const hide = !special && !el.dataset.value.toLocaleLowerCase('id').includes(text); el.style.display = hide ? 'none' : ''; if (!hide && !special) count++ });
+    $('#station-empty').hidden = count > 0;
+  });
+  $('#persist').onchange = e => { persist = e.target.checked; write() };
+  $('#clear').onclick = () => $('#confirm-reset').showModal();
+}
+function capture() {
+  if (screen !== 'question') return;
+  const q = current(), old = answers[q.id];
+  if (q.fields) { document.querySelectorAll('[data-field]').forEach(el => answers[el.dataset.field] = el.value) }
+  else if (q.options.length || q.id === 'L03' || q.id === 'L04') { const sel = [...document.querySelectorAll('input[name="answer"]:checked')].map(x => x.value); answers[q.id] = q.type === 'Kotak centang' ? sel : sel[0] || '' }
+  else answers[q.id] = $('#answer')?.value ?? '';
+  if (q.id === 'L03' || q.id === 'L04') answers[q.id + '_other'] = $('#other-text')?.value || '';
+  if (q.id === 'L02' && old && old !== answers.L02) { delete answers.L03; delete answers.L04; delete answers.L03_other; delete answers.L04_other }
+  write();
+}
+function validate(q) {
+  if (q.fields) {
+    for (const f of q.fields) { const e = checkNum(answers[f.id], f.kind, false, 0, f.max, f.kind === 'int'); if (e) return `${f.label}: ${e}` }
+    return '';
+  }
+  const v = answers[q.id];
+  const empty = v === undefined || typeof v === 'string' && v.trim() === '' || Array.isArray(v) && !v.length;
+  if (empty) return q.required ? 'Pilih atau isi jawaban terlebih dahulu.' : '';
+  if (q.validation) { const r = rangeOf(q.validation) || [0, undefined]; return checkNum(v, q.kind, q.required, r[0], r[1], /bulat/.test(q.validation)) }
+  if ((q.id === 'L03' || q.id === 'L04') && ![...(stations[answers.L02] || []), 'Stasiun tidak tercantum', 'Tidak tahu'].includes(v)) return 'Pilih stasiun dari daftar.';
+  if (q.id === 'L01' && v === 'Belum pernah' && /beralih ke LRT/.test(answers.A03 || '')) return 'Di awal Anda menyatakan sudah beralih ke LRT. Pilih “Pernah”, atau kembali ke pertanyaan awal untuk mengubah jawaban.';
+  return '';
+}
+function render() {
+  if (screen === 'home') { hero(); return } if (screen === 'review') { review(); return } if (screen === 'exit') { exit(); return } if (screen === 'done') { done(); return }
+  app.innerHTML = layout(); bindQuestion(); write(); window.scrollTo(0, 0); $('#question-title')?.focus({ preventScroll: true });
+}
+function display(id) { const v = answers[id]; return Array.isArray(v) ? v.join(', ') : (v === undefined || v === '' ? 'Tidak diisi' : String(v)) }
+function review() {
+  const path = activePath(); screen = 'review';
+  const rows = q => q.fields ? q.fields.map(f => `${esc(f.label)}: ${esc(display(f.id))}${answers[f.id] ? ' ' + esc(f.unit) : ''}`).join('<br>') : esc(display(q.id)) + (answers[q.id + '_other'] ? ' · ' + esc(answers[q.id + '_other']) : '');
+  const label = q => q.id === 'SP0' ? 'Kartu latihan (tidak dihitung)' : /^S\d$/.test(q.id) ? `Kartu ${section('09').questions.filter(x => x.id !== 'SP0').indexOf(q) + 1}` : q.title;
+  app.innerHTML = `<section class="end"><div class="eyebrow"><i class="dot"></i> Hampir selesai</div><h1>Terima kasih sudah<br><em>berbagi perjalanan.</em></h1><p>Periksa kembali jawaban Anda. Jika ada yang ingin diubah, buka bagian di bawah dan pilih “Ubah jawaban”. Jika sudah sesuai, tekan <b>Kirim jawaban</b>.</p>${ENDPOINT ? '' : '<div class="notice"><b>Mode pratinjau.</b> Alamat penyimpanan belum dipasang, jadi jawaban belum bisa dikirim. Anda tetap bisa mengunduh salinan untuk pemeriksaan.</div>'}<div class="summary-list">${schema.sections.filter(s => path.some(x => x.sid === s.id)).map(s => `<details><summary>${esc(s.title)} · ${path.filter(x => x.sid === s.id).length} pertanyaan</summary>${path.filter(x => x.sid === s.id).map(x => `<div class="answer-row"><b>${esc(label(x.q))}</b><p>${rows(x.q)}</p><button class="quiet edit" data-sid="${s.id}" data-id="${x.q.id}">Ubah jawaban →</button></div>`).join('')}</details>`).join('')}</div><form id="send-form"><div class="hp" aria-hidden="true"><label>Website <input name="website" id="website" tabindex="-1" autocomplete="off"></label></div><div class="actions"><button class="primary" type="submit" id="send" ${ENDPOINT ? '' : 'disabled'}>Kirim jawaban <span>→</span></button><button class="secondary" type="button" id="download">Unduh salinan ↓</button></div><p class="error" id="send-error" role="alert"></p></form></section>`;
+  document.querySelectorAll('.edit').forEach(b => b.onclick = () => {
+    const p = path.findIndex(x => x.q.id === b.dataset.id);
+    history = path.slice(0, p).map(x => ({ sid: x.sid, qi: section(x.sid).questions.indexOf(x.q) }));
+    sid = b.dataset.sid; qi = section(sid).questions.findIndex(q => q.id === b.dataset.id); screen = 'question'; completed = false; render();
+  });
+  $('#download').onclick = download;
+  $('#send-form').onsubmit = e => { e.preventDefault(); submit('complete') };
+  window.scrollTo(0, 0);
+}
+function payload(status) {
+  const path = activePath(), allowed = new Set(path.flatMap(x => fieldIds(x.q)));
+  const clean = {};
+  for (const id of allowed) {
+    let v = answers[id];
+    if (v === undefined || v === '') { clean[id] = null; continue }
+    const q = path.find(x => fieldIds(x.q).includes(id)).q, f = q.fields && q.fields.find(z => z.id === id);
+    const kind = f ? f.kind : q.kind, numeric = !!f || !!q.validation;
+    if (numeric) { const p = parseNum(v, kind); v = p.n ?? null }
+    clean[id] = v;
+    if ((id === 'L03' || id === 'L04') && answers[id + '_other']) clean[id + '_other'] = answers[id + '_other'];
+  }
+  const sp = (meta.spOrder || []).map((id, i) => { const [x1, x2, x3] = scenarios[Number(id.slice(1)) - 1]; const raw = answers[id]; const skor = raw ? Number(String(raw)[0]) : null; return { id, urutan: i + 1, x1, x2, x3, skor } });
+  return { code: meta.code, version: VERSION, headway: HEADWAY, status, src: meta.src, startedAt: meta.startedAt, submittedAt: new Date().toISOString(), durationSec: meta.startedAt ? Math.round((Date.now() - Date.parse(meta.startedAt)) / 1000) : null, device: /Mobi|Android|iPhone/i.test(navigator.userAgent) ? 'hp' : 'komputer', hp: ($('#website')?.value || ''), answers: status === 'complete' ? clean : { A01: answers.A01 || null, A02: answers.A02 || null, A03: answers.A03 || null }, sp: status === 'complete' ? sp : [], practice: status === 'complete' && answers.SP0 ? Number(String(answers.SP0)[0]) : null };
+}
+async function post(data) {
+  const body = JSON.stringify(data);
+  try {
+    const r = await fetch(ENDPOINT, { method: 'POST', body, redirect: 'follow' });
+    const j = await r.json().catch(() => ({}));
+    if (r.ok && j.ok !== false) return true;
+    throw new Error(j.error || ('HTTP ' + r.status));
+  } catch (err) {
+    if (err instanceof TypeError) { await fetch(ENDPOINT, { method: 'POST', body, mode: 'no-cors' }); return true }
+    throw err;
+  }
+}
+async function submit(status) {
+  if (!ENDPOINT) return;
+  const data = payload(status), btn = $('#send');
+  if (btn) { btn.disabled = true; btn.innerHTML = 'Mengirim…' }
+  store(PENDING, data);
+  try { await post(data); store(PENDING, null); if (status === 'complete') { store(SENT, { code: data.code, at: data.submittedAt }); screen = 'done'; render() } }
+  catch (e) { if (btn) { btn.disabled = false; btn.innerHTML = 'Coba kirim lagi <span>→</span>' } const el = $('#send-error'); if (el) el.textContent = 'Jawaban belum terkirim. Periksa koneksi internet lalu tekan “Coba kirim lagi”. Jawaban Anda tetap tersimpan di perangkat ini.' }
+}
+async function sendPending(show) {
+  const data = read(PENDING, localStorage); if (!data || !ENDPOINT) return;
+  try { await post(data); store(PENDING, null); if (data.status === 'complete') store(SENT, { code: data.code, at: data.submittedAt }); if (show) hero() } catch { if (show) alert('Belum terkirim. Periksa koneksi lalu coba lagi.') }
+}
+function done() {
+  screen = 'done';
+  app.innerHTML = `<section class="end"><div class="eyebrow"><i class="dot"></i> Jawaban terkirim</div><h1>Terima kasih,<br><em>jawaban Anda sudah diterima.</em></h1><p>Kode jawaban Anda:</p><p class="code">${esc(meta.code)}</p><p class="tiny">Simpan kode ini bila ingin menanyakan atau menarik jawaban Anda kepada peneliti.</p><p>Bantu penelitian ini dengan membagikan tautan survei kepada pengguna mobil atau motor di sekitar koridor Velodrome–Manggarai.</p></section>`;
+  answers = {}; history = []; completed = false; store(SESSION, null, sessionStorage); store(KEY, null);
+  window.scrollTo(0, 0);
+}
+function download() {
+  const url = URL.createObjectURL(new Blob([JSON.stringify(payload('preview'), null, 2)], { type: 'application/json' }));
+  const a = document.createElement('a'); a.href = url; a.download = 'jawaban-rute-kita.json'; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+function exit() {
+  screen = 'exit';
+  app.innerHTML = `<section class="end"><div class="eyebrow">Terima kasih atas waktu Anda</div><h1>Perjalanan Anda<br><em>tetap berarti.</em></h1><p>${answers.A01 === 'Saya tidak bersedia' ? 'Anda memilih untuk tidak mengikuti survei. Tidak perlu melanjutkan pertanyaan.' : 'Berdasarkan jawaban penyaringan, survei ini belum sesuai dengan perjalanan Anda. Anda tidak perlu melanjutkan.'}</p><div class="actions"><button class="primary" id="return">← Ubah jawaban penyaringan</button><button class="secondary" id="clear">Selesai</button></div></section>`;
+  $('#return').onclick = () => { const p = history.pop(); sid = p?.sid || '01'; qi = p?.qi || 0; screen = 'question'; render() };
+  $('#clear').onclick = () => { if (ENDPOINT && meta.code && !meta.exitSent) { meta.exitSent = true; submit('screened_out') } reset() };
+  write();
+}
+function reset() { answers = {}; history = []; persist = false; completed = false; sid = '01'; qi = 0; screen = 'home'; meta = { code: '', startedAt: '', spOrder: null, src: meta.src }; store(KEY, null); store(SESSION, null, sessionStorage); hero() }
+
+$('#privacy').onclick = () => $('#info').showModal(); $('#info .close').onclick = () => $('#info').close();
+$('.brand').onclick = e => { e.preventDefault(); if (screen === 'question') capture(); hero() };
+let paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
+function applyMotion() { document.body.classList.toggle('reduced', paused); $('#motion').textContent = 'Animasi: ' + (paused ? 'nonaktif' : 'aktif'); $('#motion').setAttribute('aria-pressed', String(paused)) }
+$('#motion').onclick = () => { paused = !paused; applyMotion() }; applyMotion();
+const confirmDialog = document.createElement('dialog'); confirmDialog.id = 'confirm-reset';
+confirmDialog.innerHTML = '<h2>Mulai dari awal?</h2><p>Jawaban yang belum dikirim di perangkat ini akan dihapus.</p><div class="actions"><button class="secondary" id="cancel-reset">Batal</button><button class="primary" id="do-reset">Hapus dan mulai ulang</button></div>';
+document.body.append(confirmDialog);
+$('#cancel-reset').onclick = () => confirmDialog.close();
+$('#do-reset').onclick = () => { confirmDialog.close(); reset(); begin() };
+if (!ENDPOINT) { const b = $('#mode-badge'); if (b) b.innerHTML = '<i></i> Pratinjau · jawaban belum dikirim' }
+try {
+  schema = JSON.parse(document.getElementById('survey-data').textContent);
+  const src = new URLSearchParams(location.search).get('src'); meta.src = src ? src.slice(0, 30) : '';
+  const saved = read(SESSION, sessionStorage) || read(KEY, localStorage);
+  if (saved?.version === 2 && saved.answers && (section(saved.sid) || saved.completed)) {
+    answers = saved.answers; sid = saved.sid; history = saved.history || []; persist = !!saved.persist; completed = !!saved.completed;
+    meta = Object.assign(meta, saved.meta || {}); if (src) meta.src = src.slice(0, 30);
+    if (meta.code) applySpOrder();
+    qi = section(sid) ? Math.max(0, Math.min(saved.qi, section(sid).questions.length - 1)) : 0;
+  }
+  hero(); sendPending(false);
+} catch (e) {
+  app.innerHTML = '<section class="end"><h1>Belum dapat memuat survei.</h1><p>Muat ulang halaman atau periksa koneksi Anda.</p><button class="primary" onclick="location.reload()">Coba lagi</button></section>';
+}
+</script></body></html>
