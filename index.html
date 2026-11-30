@@ -1150,7 +1150,7 @@ async function submit(status) {
   const data = payload(status), btn = $('#send');
   if (btn) { btn.disabled = true; btn.innerHTML = 'Mengirim…' }
   store(PENDING, data);
-  try { await post(data); store(PENDING, null); if (status === 'complete') { store(SENT, { code: data.code, at: data.submittedAt }); screen = 'done'; render() } }
+  try { await post(data); store(PENDING, null); if (status === 'complete') { store(SENT, { code: data.code, at: data.submittedAt }); screen = 'done'; render() } else if (screen === 'home') hero() }
   catch (e) { if (btn) { btn.disabled = false; btn.innerHTML = 'Coba kirim lagi <span>→</span>' } const el = $('#send-error'); if (el) el.textContent = 'Jawaban belum terkirim. Periksa koneksi internet lalu tekan “Coba kirim lagi”. Jawaban Anda tetap tersimpan di perangkat ini.' }
 }
 async function sendPending(show) {
