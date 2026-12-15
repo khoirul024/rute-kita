@@ -1,621 +1,27 @@
 <!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173f39"><title>Rute Kita · Survei LRT Jakarta</title><meta name="description" content="Kuesioner interaktif perjalanan dan pilihan layanan LRT Jakarta Fase 1B. Survei penelitian skripsi Teknik Sipil Universitas Mercu Buana."><style>@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-:root{--ink:#173f39;--soft:#f6f5ef;--green:#d8e9c7;--line:#dce0d5;--orange:#e4a168;--muted:#63706b;--white:#fff;--font:'DM Sans',system-ui,sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--soft);color:var(--ink);font-family:var(--font);font-size:16px}button,input,select,textarea{font:inherit}button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #9a590f;outline-offset:4px}header{height:96px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;margin:0 5vw;gap:20px}.brand{display:flex;align-items:center;text-decoration:none;color:var(--ink);font-size:28px;font-weight:800;letter-spacing:-1.4px}.serif{font-weight:400}.logo{display:grid;place-items:center;background:var(--ink);color:var(--green);width:35px;height:35px;border-radius:10px;margin-right:10px;font-size:30px}.study{font-size:10px;letter-spacing:2.5px;font-weight:700}.quiet{border:0;background:none;color:var(--ink);font-size:13px;padding:10px}.quiet:hover{text-decoration:underline}.hero{max-width:1340px;margin:auto;padding:65px 5vw 45px;display:grid;grid-template-columns:1fr 1fr;gap:58px;align-items:center}.eyebrow{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase}.dot{height:7px;width:7px;background:#578c69;border-radius:50%}h1{font-family:'Manrope',var(--font);font-size:clamp(44px,5.1vw,76px);font-weight:500;line-height:1.1;letter-spacing:-3.4px;margin:25px 0}h1 em{font-family:Georgia,serif;font-weight:400;color:#5b7c62}p{line-height:1.7}.lead{max-width:450px;color:var(--muted);font-size:17px;margin:0 0 27px}.primary,.secondary{border:1px solid var(--ink);border-radius:50px;padding:17px 28px;display:inline-flex;align-items:center;justify-content:center;gap:30px;font-weight:600;min-height:54px}.primary{background:var(--ink);color:white}.primary:hover{background:#28564a}.secondary{background:transparent;color:var(--ink)}.primary:disabled{opacity:.5;cursor:wait}.actions{display:flex;gap:12px;flex-wrap:wrap}.tiny{font-size:12px;color:var(--muted)}.visual{position:relative;background:#dfe8d4;border-radius:180px 180px 24px 24px;overflow:hidden;min-height:460px}.visual svg{display:block;width:100%;height:460px}.visual-label{position:absolute;top:26px;left:28px;font-size:11px;letter-spacing:1.4px}.float-card{position:absolute;bottom:24px;left:24px;right:24px;background:#fffef3ed;border-radius:14px;padding:17px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px}.float-card strong{font-size:16px}.smalltag{border:1px solid #c9d1bc;border-radius:25px;padding:6px 10px;font-size:10px;white-space:nowrap}.info-strip{max-width:1210px;margin:0 auto 40px;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.feature{padding:26px 22px;display:flex;gap:16px;align-items:flex-start}.feature+.feature{border-left:1px solid var(--line)}.feature b{font-size:14px;display:block;margin:3px 0 5px}.feature p{font-size:12px;color:var(--muted);margin:0;line-height:1.5}.feature-icon{font-size:25px}footer{margin:0 5vw;padding:20px 0;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:11px;color:var(--muted)}.draft{display:flex;align-items:center;gap:7px}.draft i{background:#cc8945;height:5px;width:5px;border-radius:50%}.train{animation:roll 6s ease-in-out infinite}.cloud{animation:drift 10s ease-in-out infinite alternate}@keyframes roll{0%,100%{transform:translateX(-8px)}50%{transform:translateX(8px)}}@keyframes drift{to{transform:translateX(20px)}}.reduced *{animation:none!important;transition:none!important}.workspace{max-width:1240px;margin:40px auto 60px;display:grid;grid-template-columns:290px 1fr;gap:60px;padding:0 5vw}.sidebar{align-self:start;position:sticky;top:28px}.sidebar h2{font-size:26px;letter-spacing:-1px;font-weight:500;line-height:1.25;margin:14px 0}.sidebar p{font-size:13px;color:var(--muted)}.journey{list-style:none;padding:0;margin:28px 0}.journey li{position:relative;padding:0 0 25px 30px;font-size:12px;color:var(--muted)}.journey li:before{content:'';position:absolute;width:9px;height:9px;border:1px solid #a9b5a1;background:var(--soft);border-radius:50%;left:2px;top:3px}.journey li:not(:last-child):after{content:'';position:absolute;width:1px;left:7px;top:13px;height:23px;background:#c4cebc}.journey li.active{font-weight:700;color:var(--ink)}.journey li.active:before{background:var(--ink);border-color:var(--ink)}.mini-scene{border-radius:20px;background:#dfe8d4;overflow:hidden}.mini-scene svg{width:100%;height:170px;display:block}.question-panel{min-width:0}.progress-meta{display:flex;justify-content:space-between;gap:12px;font-size:11px;color:var(--muted);margin:0 0 10px}.progress{height:4px;background:#dfe3d9;border-radius:4px;margin-bottom:30px;overflow:hidden}.progress i{display:block;height:100%;background:var(--ink);transition:width .3s}.qcard{background:white;border:1px solid #e0e4d9;border-radius:22px;padding:32px;min-height:370px;animation:enter .25s ease-out}@keyframes enter{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}.section-note{font-size:12px;color:#657567;background:#f2f5ee;border-radius:10px;padding:14px 16px;margin-bottom:22px;line-height:1.6}.qmeta{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700;color:#637768;margin-bottom:12px}h2.qtitle{font-family:'Manrope',var(--font);font-size:25px;line-height:1.4;letter-spacing:-.7px;font-weight:600;margin:0 0 12px}.qhelp{font-size:13px;line-height:1.65;color:var(--muted);margin:0 0 24px}.options{display:grid;gap:10px}.option{display:flex;align-items:center;gap:14px;border:1px solid #d9e0d5;background:#fff;border-radius:12px;padding:16px;cursor:pointer;min-height:57px;font-size:14px;line-height:1.5;transition:background .15s,border-color .15s}.option:hover{border-color:#65836e;background:#f7f9f4}.option:has(input:checked){background:#edf4e6;border-color:#537554;box-shadow:inset 0 0 0 1px #537554}.option input{accent-color:var(--ink);width:18px;height:18px;margin:0;flex-shrink:0}.choice-icon{font-size:25px;width:32px;text-align:center}.text-input{width:100%;padding:16px;border-radius:12px;border:1px solid #a8b6a5;background:#fcfdf9;min-height:56px;color:var(--ink)}textarea.text-input{min-height:130px;resize:vertical}.number-wrap{display:flex;align-items:center;gap:10px}.number-wrap input{max-width:280px;font-size:25px}.unit{font-size:13px;color:var(--muted)}.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:22px}.nav .secondary{padding:14px 24px;font-size:13px;border-color:#b7c2b2}.save-line{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;margin-top:18px;font-size:11px;color:var(--muted)}.save-line label{display:flex;gap:7px;align-items:center}.save-line input{accent-color:var(--ink)}.error{color:#9a321f;font-size:13px;margin:14px 0 0;min-height:18px}.station-search{margin-bottom:12px}.station-list{display:grid;gap:5px;max-height:270px;overflow:auto;padding:4px;border:1px solid var(--line);border-radius:12px}.station-list .option{border:0;border-radius:8px;padding:11px 14px;min-height:45px}.station-other{margin-top:12px}.scenario-stats{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:20px 0}.stat{padding:18px 12px;background:#f4f7ef;text-align:center}.stat+.stat{border-left:1px solid var(--line)}.stat span{display:block;font-size:11px;color:var(--muted)}.stat strong{display:block;font-size:25px;margin:7px 0 1px;font-weight:600;letter-spacing:-1px}.scenario-journey{display:flex;gap:8px;align-items:center;justify-content:space-between;font-size:11px;color:var(--muted);padding:10px 0}.scenario-journey span{white-space:nowrap}.scenario-journey i{border-top:2px dotted #b4c1a9;flex:1}.scenario-pills{display:flex;gap:7px;margin:0 0 20px}.scenario-pills span{width:22px;height:5px;border-radius:3px;background:#e2e7db}.scenario-pills .done{background:#8ca281}.scenario-pills .now{background:var(--ink)}.notice{font-size:12px;background:#fff5e7;border:1px solid #eed9bd;border-radius:12px;padding:12px 16px;line-height:1.6;color:#76502a}.end{max-width:820px;margin:60px auto;padding:0 24px}.end h1{font-size:46px;letter-spacing:-2px}.summary-list{margin:25px 0}.summary-list details{background:white;border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:15px}.summary-list summary{cursor:pointer;font-size:14px;font-weight:600}.answer-row{border-top:1px solid var(--line);padding:15px 0;font-size:13px}.answer-row:first-of-type{margin-top:15px}.answer-row p{margin:5px 0;color:var(--muted)}.answer-row button{font-size:11px}.resume{padding:14px;border:1px solid #b7c8a9;background:#ecf2e3;border-radius:12px;max-width:450px;margin:18px 0;font-size:13px}.hidden{display:none!important}dialog{max-width:580px;width:calc(100% - 32px);border:1px solid #b7c2b2;padding:34px;border-radius:22px;color:var(--ink);background:var(--soft)}dialog::backdrop{background:#173f3970;backdrop-filter:blur(4px)}dialog p{font-size:14px}.close{float:right}dialog a{color:var(--ink)}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media(min-width:1500px){.hero{padding-left:25px;padding-right:25px}}@media(max-width:900px){.hero{gap:28px;padding-top:42px}.visual,.visual svg{min-height:400px;height:400px}.workspace{grid-template-columns:210px 1fr;gap:25px}.qcard{padding:24px}.study{display:none}h1{font-size:51px}.feature{padding:22px 14px}}@media(max-width:650px){header{height:74px;margin:0 20px}.brand{font-size:25px}.hero{grid-template-columns:1fr;padding:35px 22px 28px;gap:28px}.hero h1{font-size:49px;letter-spacing:-2.4px;margin:19px 0}.lead{font-size:15px;margin-bottom:20px}.visual,.visual svg{height:330px;min-height:330px}.visual{border-radius:130px 130px 20px 20px}.float-card{bottom:16px;left:16px;right:16px;padding:14px;font-size:11px}.float-card strong{font-size:14px}.visual-label{font-size:9px;left:24px;top:23px}.info-strip{margin:0 22px 25px;grid-template-columns:1fr}.feature{padding:18px 0}.feature+.feature{border-left:0;border-top:1px solid var(--line)}.feature p{font-size:12px}.feature b{font-size:14px}footer{margin:0 22px;flex-wrap:wrap;font-size:10px}.draft{width:100%}.workspace{display:block;padding:0 16px;margin:25px auto}.sidebar{position:static}.sidebar h2{font-size:19px;margin:8px 0 15px}.sidebar>p,.journey,.mini-scene{display:none}.sidebar .eyebrow{font-size:9px}.qcard{padding:23px 18px;min-height:340px;border-radius:17px}h2.qtitle{font-size:22px}.qhelp{font-size:12px}.progress{margin-bottom:20px}.primary,.secondary{padding:15px 23px;min-height:52px}.nav .primary{flex:1}.save-line{font-size:10px}.option{padding:14px 12px;font-size:13px}.scenario-stats{margin:18px 0 10px}.stat{padding:14px 7px}.stat strong{font-size:22px}.stat span{font-size:10px}.scenario-journey{font-size:10px}.end{margin:35px auto}.end h1{font-size:37px}.section-note{font-size:11px}.number-wrap input{max-width:70%}}
-.group{display:grid;gap:12px}.group label{display:grid;gap:6px;font-size:14px}.group .row{display:flex;align-items:center;gap:10px}.group input{max-width:220px;font-size:20px}.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.side{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:#fbfcf8}.side h3{margin:0 0 8px;font-size:15px}.side.lrt{background:#f1f6ec;border-color:#bccfb1}.side p{margin:2px 0;font-size:14px;line-height:1.5}.side b{font-size:17px}.practice{font-size:12px;background:#fff5e7;border:1px solid #eed9bd;border-radius:10px;padding:10px 14px;margin:0 0 12px;color:#76502a}.hp{position:absolute;left:-5000px;width:1px;height:1px;overflow:hidden}.sent{padding:16px;border:1px solid #b7c8a9;background:#ecf2e3;border-radius:12px;margin:18px 0;font-size:14px}.code{font-family:ui-monospace,monospace;font-size:20px;letter-spacing:2px}@media(max-width:650px){.compare{grid-template-columns:1fr}.group input{max-width:60%}}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}.chips.only{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));max-width:520px}.chip{position:relative;min-width:52px;min-height:52px;padding:0 12px;border:1px solid #a8b6a5;border-radius:12px;background:#fff;color:var(--ink);font:inherit;font-size:18px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background .15s,border-color .15s}.chips.only .chip{min-width:0;padding:0}.chip:hover{border-color:#537554;background:#f7f9f4}.chip input{position:absolute;opacity:0;pointer-events:none}.chip.on,.chip:has(input:checked){background:var(--ink);border-color:var(--ink);color:#fff}.chip:focus-visible,.chip:has(input:focus-visible){outline:3px solid var(--orange);outline-offset:2px}.chip-or{margin:2px 0 8px}.my{display:flex;gap:10px;margin-bottom:12px;max-width:440px}.my select{min-height:56px;height:56px;flex:1;font:inherit;font-size:16px;resize:none}.quick{margin-bottom:6px}fieldset.sub{border:0;margin:0 0 14px;padding:0}fieldset.sub legend{font-size:15px;font-weight:600;margin-bottom:6px}</style></head><body><header><a class="brand" href="#" aria-label="Rute Kita, halaman awal"><span class="logo">↗</span>rute<span class="serif">kita.</span></a><span class="study">PENELITIAN PERJALANAN · UMB</span><button id="motion" class="quiet" aria-pressed="false">Animasi: aktif</button></header><main id="app"><p>Menyiapkan perjalanan Anda…</p></main><footer><span>Khoirul Anam · Teknik Sipil Universitas Mercu Buana</span><button class="quiet" id="privacy">Privasi & sumber</button><span class="draft" id="mode-badge"><i></i> Survei penelitian</span></footer><dialog id="info"><button class="close quiet" aria-label="Tutup">✕</button><h2>Anda memegang kendali.</h2><p>Keikutsertaan sukarela dan bisa dihentikan kapan saja. Nama, nomor telepon, email, dan alamat rumah lengkap tidak diminta.</p><p>Saat Anda menekan “Kirim jawaban”, jawaban dikirim ke lembar data milik peneliti dan hanya dipakai untuk skripsi. Hasil disajikan secara kelompok, tidak per orang. Setiap kiriman diberi kode acak, bukan identitas Anda.</p><p>Gambar bersifat ilustratif. Kondisi layanan pada kartu adalah skenario penelitian, bukan tarif atau jadwal resmi.</p><p class="tiny">Peneliti: Khoirul Anam, Program Studi Teknik Sipil, Universitas Mercu Buana. Pembimbing: Dr. Ir. Nunung Widyaningsih, Pg.Dipl.Eng., IPM.</p></dialog><script type="application/json" id="survey-data">{
- "title": "Survei Perjalanan dan Pilihan LRT Jakarta Fase 1B Velodrome–Manggarai",
- "status": "Sesuai Lampiran 1 rev 7 (15 Des 2026)",
- "sections": [
-  {
-   "id": "01",
-   "title": "Penyaringan",
-   "description": "Halo, saya Khoirul Anam, mahasiswa Teknik Sipil Universitas Mercu Buana. Survei ini tentang perjalanan Anda dengan mobil atau motor dan minat naik LRT Jakarta. Isinya sekitar 5 menit, tanpa nama dan nomor HP.",
-   "next": "02",
-   "questions": [
-    {
-     "id": "A1",
-     "title": "Bersedia mengisi survei ini?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Ya",
-      "Tidak"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {
-      "Ya": "02",
-      "Tidak": "11"
-     }
-    }
-   ]
-  },
-  {
-   "id": "02",
-   "title": "Penyaringan",
-   "description": "",
-   "next": "03",
-   "questions": [
-    {
-     "id": "A2",
-     "title": "Perjalanan rutin Anda melewati atau dekat jalur LRT Velodrome–Manggarai?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Ya",
-      "Tidak"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {
-      "Ya": "03",
-      "Tidak": "11"
-     }
-    }
-   ]
-  },
-  {
-   "id": "03",
-   "title": "Penyaringan",
-   "description": "",
-   "next": "04",
-   "questions": [
-    {
-     "id": "A3",
-     "title": "Untuk perjalanan itu, Anda memakai mobil atau motor, sekarang atau sebelum naik LRT?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Ya",
-      "Tidak"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {
-      "Ya": "04",
-      "Tidak": "11"
-     }
-    }
-   ]
-  },
-  {
-   "id": "04",
-   "title": "Perjalanan Anda",
-   "description": "Jawab untuk perjalanan sekali jalan, dari tempat asal ke tujuan. Bila sudah selalu naik LRT, jawab untuk perjalanan terakhir dengan kendaraan pribadi.",
-   "next": "05",
-   "questions": [
-    {
-     "id": "B1",
-     "title": "Kendaraan yang dipakai?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Mobil",
-      "Motor"
-     ],
-     "required": true,
-     "description": "Bila keduanya, pilih yang paling sering.",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "B2",
-     "title": "Tujuan perjalanan?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Kerja",
-      "Sekolah atau kuliah",
-      "Urusan bisnis",
-      "Lainnya (belanja, antar-jemput, dll.)"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "B3",
-     "title": "Berapa hari seminggu?",
-     "type": "Pilihan ganda",
-     "options": [
-      "1–2 hari",
-      "3–4 hari",
-      "5 hari atau lebih"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "B4",
-     "title": "Berapa menit sekali jalan?",
-     "type": "Pilihan ganda",
-     "options": [
-      "10 menit",
-      "20 menit",
-      "30 menit",
-      "45 menit",
-      "60 menit",
-      "Lebih dari 60 menit"
-     ],
-     "required": true,
-     "description": "Pilih yang paling dekat.",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "B5",
-     "title": "Biaya bensin dan parkir sekali jalan, tanpa tol?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Rp5.000",
-      "Rp10.000",
-      "Rp15.000",
-      "Rp20.000",
-      "Rp30.000",
-      "Rp50.000",
-      "Lebih dari Rp50.000"
-     ],
-     "required": true,
-     "description": "Pilih yang paling dekat.",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "B6",
-     "title": "Selain naik mobil atau motor, naik apa lagi dalam perjalanan ini?",
-     "type": "Kotak centang",
-     "options": [
-      "Tidak ada",
-      "KRL",
-      "MRT",
-      "TransJakarta atau bus",
-      "Ojek, taksi, atau angkutan lain"
-     ],
-     "required": true,
-     "description": "Boleh pilih lebih dari satu.",
-     "validation": "",
-     "routes": {}
-    }
-   ]
-  },
-  {
-   "id": "05",
-   "title": "LRT dan stasiun",
-   "description": "",
-   "next": "06",
-   "questions": [
-    {
-     "id": "C1",
-     "title": "Pernah naik LRT Jakarta untuk perjalanan ini?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Pernah",
-      "Belum"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "C2",
-     "title": "Stasiun LRT terdekat dari tempat asal Anda?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Kelapa Gading sampai Pulomas",
-      "Equestrian atau Velodrome",
-      "Rawamangun atau Pramuka",
-      "Matraman, Proklamasi, atau Manggarai",
-      "Tidak ada yang dekat"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {},
-     "titleIf": "Di stasiun mana Anda naik LRT?"
-    },
-    {
-     "id": "C3",
-     "title": "Jarak tempat asal ke stasiun itu?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Kurang dari 1 km",
-      "1–3 km",
-      "3–5 km",
-      "Lebih dari 5 km"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "C4",
-     "title": "Stasiun LRT terdekat dari tujuan Anda?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Kelapa Gading sampai Pulomas",
-      "Equestrian atau Velodrome",
-      "Rawamangun atau Pramuka",
-      "Matraman, Proklamasi, atau Manggarai",
-      "Tidak ada yang dekat"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {},
-     "titleIf": "Di stasiun mana Anda turun?"
-    },
-    {
-     "id": "C5",
-     "title": "Jarak stasiun itu ke tujuan?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Kurang dari 1 km",
-      "1–3 km",
-      "3–5 km",
-      "Lebih dari 5 km"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "C6",
-     "title": "Berapa menit tiap bagian perjalanan LRT?",
-     "type": "Grup",
-     "options": [],
-     "required": true,
-     "description": "Pilih satu di setiap baris.",
-     "validation": "",
-     "routes": {},
-     "showIf": {
-      "C1": [
-       "Pernah"
-      ]
-     },
-     "subs": [
-      {
-       "id": "C6a",
-       "label": "Ke stasiun",
-       "options": [
-        "0–5",
-        "6–10",
-        "11–15",
-        "Lebih dari 15"
-       ]
-      },
-      {
-       "id": "C6b",
-       "label": "Menunggu kereta",
-       "options": [
-        "0–5",
-        "6–10",
-        "11–15",
-        "Lebih dari 15"
-       ]
-      },
-      {
-       "id": "C6c",
-       "label": "Di dalam kereta",
-       "options": [
-        "0–10",
-        "11–15",
-        "16–20",
-        "Lebih dari 20"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "C7",
-     "title": "Berapa hari seminggu naik LRT untuk perjalanan ini?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Baru mencoba",
-      "1–2 hari",
-      "3–4 hari",
-      "5 hari atau lebih"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {},
-     "showIf": {
-      "C1": [
-       "Pernah"
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "id": "06",
-   "title": "Tentang Anda",
-   "description": "",
-   "next": "09",
-   "questions": [
-    {
-     "id": "D1",
-     "title": "Usia?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Kurang dari 20 tahun",
-      "20–29 tahun",
-      "30–49 tahun",
-      "50 tahun ke atas"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "D2",
-     "title": "Jenis kelamin?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Laki-laki",
-      "Perempuan"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "D3",
-     "title": "Pendidikan terakhir?",
-     "type": "Pilihan ganda",
-     "options": [
-      "SD",
-      "SMP atau SMA",
-      "Diploma",
-      "S1",
-      "> S1 (S2 atau S3)"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "D4",
-     "title": "Pekerjaan utama?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Pelajar atau mahasiswa",
-      "Pegawai swasta",
-      "ASN, BUMN, atau BUMD",
-      "Wiraswasta",
-      "Lainnya"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "D5",
-     "title": "Pendapatan per bulan?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Kurang dari Rp3 juta",
-      "Rp3–4,9 juta",
-      "Rp5–7,4 juta",
-      "Rp7,5–9,9 juta",
-      "≥ Rp10 juta"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "D6",
-     "title": "Tempat tinggal?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Jakarta Timur",
-      "Jakarta lainnya",
-      "Luar Jakarta"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "D7",
-     "title": "Jumlah mobil di rumah?",
-     "type": "Pilihan ganda",
-     "options": [
-      "0",
-      "1",
-      "2",
-      "3",
-      "Lebih dari 3"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "D8",
-     "title": "Jumlah motor di rumah?",
-     "type": "Pilihan ganda",
-     "options": [
-      "0",
-      "1",
-      "2",
-      "3",
-      "Lebih dari 3"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    }
-   ]
-  },
-  {
-   "id": "09",
-   "title": "Sembilan kondisi LRT",
-   "description": "Bayangkan LRT untuk perjalanan Anda tadi. Ada 9 kondisi yang berbeda. Di tiap kondisi, jawab apakah Anda mau naik LRT.",
-   "next": "10",
-   "questions": [
-    {
-     "id": "S1",
-     "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Ya",
-      "Tidak"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "S2",
-     "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Ya",
-      "Tidak"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "S3",
-     "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Ya",
-      "Tidak"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "S4",
-     "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Ya",
-      "Tidak"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "S5",
-     "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Ya",
-      "Tidak"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "S6",
-     "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Ya",
-      "Tidak"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "S7",
-     "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Ya",
-      "Tidak"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "S8",
-     "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Ya",
-      "Tidak"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    },
-    {
-     "id": "S9",
-     "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?",
-     "type": "Pilihan ganda",
-     "options": [
-      "Ya",
-      "Tidak"
-     ],
-     "required": true,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    }
-   ]
-  },
-  {
-   "id": "10",
-   "title": "Penutup",
-   "description": "Pertanyaan terakhir ini boleh dikosongkan.",
-   "next": "SUBMIT",
-   "questions": [
-    {
-     "id": "F1",
-     "title": "Apa alasan utama Anda mau atau tidak mau naik LRT?",
-     "type": "Paragraf",
-     "options": [],
-     "required": false,
-     "description": "",
-     "validation": "",
-     "routes": {}
-    }
-   ]
-  },
-  {
-   "id": "11",
-   "title": "Penutup penyaringan",
-   "description": "",
-   "next": "SUBMIT",
-   "questions": []
-  }
- ],
- "version": "2026-12-15"
-}
-</script><script>'use strict';
+:root{--ink:#173f39;--soft:#f6f5ef;--green:#d8e9c7;--line:#dce0d5;--orange:#e4a168;--muted:#63706b;--white:#fff;--font:'DM Sans',system-ui,sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--soft);color:var(--ink);font-family:var(--font);font-size:16px}button,input,select,textarea{font:inherit}button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #9a590f;outline-offset:4px}header{height:96px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;margin:0 5vw;gap:20px}.brand{display:flex;align-items:center;text-decoration:none;color:var(--ink);font-size:28px;font-weight:800;letter-spacing:-1.4px}.serif{font-weight:400}.logo{display:grid;place-items:center;background:var(--ink);color:var(--green);width:35px;height:35px;border-radius:10px;margin-right:10px;font-size:30px}.study{font-size:10px;letter-spacing:2.5px;font-weight:700}.quiet{border:0;background:none;color:var(--ink);font-size:13px;padding:10px}.quiet:hover{text-decoration:underline}.hero{max-width:1340px;margin:auto;padding:65px 5vw 45px;display:grid;grid-template-columns:1fr 1fr;gap:58px;align-items:center}.eyebrow{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase}.dot{height:7px;width:7px;background:#578c69;border-radius:50%}h1{font-family:'Manrope',var(--font);font-size:clamp(44px,5.1vw,76px);font-weight:500;line-height:1.1;letter-spacing:-3.4px;margin:25px 0}h1 em{font-family:Georgia,serif;font-weight:400;color:#5b7c62}p{line-height:1.7}.lead{max-width:450px;color:var(--muted);font-size:17px;margin:0 0 27px}.primary,.secondary{border:1px solid var(--ink);border-radius:50px;padding:17px 28px;display:inline-flex;align-items:center;justify-content:center;gap:30px;font-weight:600;min-height:54px}.primary{background:var(--ink);color:white}.primary:hover{background:#28564a}.secondary{background:transparent;color:var(--ink)}.primary:disabled{opacity:.5;cursor:wait}.actions{display:flex;gap:12px;flex-wrap:wrap}.tiny{font-size:12px;color:var(--muted)}.visual{position:relative;background:#dfe8d4;border-radius:180px 180px 24px 24px;overflow:hidden;min-height:460px}.visual svg{display:block;width:100%;height:460px}.visual-label{position:absolute;top:26px;left:28px;font-size:11px;letter-spacing:1.4px}.float-card{position:absolute;bottom:24px;left:24px;right:24px;background:#fffef3ed;border-radius:14px;padding:17px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px}.float-card strong{font-size:16px}.smalltag{border:1px solid #c9d1bc;border-radius:25px;padding:6px 10px;font-size:10px;white-space:nowrap}.info-strip{max-width:1210px;margin:0 auto 40px;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.feature{padding:26px 22px;display:flex;gap:16px;align-items:flex-start}.feature+.feature{border-left:1px solid var(--line)}.feature b{font-size:14px;display:block;margin:3px 0 5px}.feature p{font-size:12px;color:var(--muted);margin:0;line-height:1.5}.feature-icon{font-size:25px}footer{margin:0 5vw;padding:20px 0;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:11px;color:var(--muted)}.draft{display:flex;align-items:center;gap:7px}.draft i{background:#cc8945;height:5px;width:5px;border-radius:50%}.train{animation:roll 6s ease-in-out infinite}.cloud{animation:drift 10s ease-in-out infinite alternate}@keyframes roll{0%,100%{transform:translateX(-8px)}50%{transform:translateX(8px)}}@keyframes drift{to{transform:translateX(20px)}}.reduced *{animation:none!important;transition:none!important}.workspace{max-width:1240px;margin:40px auto 60px;display:grid;grid-template-columns:290px 1fr;gap:60px;padding:0 5vw}.sidebar{align-self:start;position:sticky;top:28px}.sidebar h2{font-size:26px;letter-spacing:-1px;font-weight:500;line-height:1.25;margin:14px 0}.sidebar p{font-size:13px;color:var(--muted)}.journey{list-style:none;padding:0;margin:28px 0}.journey li{position:relative;padding:0 0 25px 30px;font-size:12px;color:var(--muted)}.journey li:before{content:'';position:absolute;width:9px;height:9px;border:1px solid #a9b5a1;background:var(--soft);border-radius:50%;left:2px;top:3px}.journey li:not(:last-child):after{content:'';position:absolute;width:1px;left:7px;top:13px;height:23px;background:#c4cebc}.journey li.active{font-weight:700;color:var(--ink)}.journey li.active:before{background:var(--ink);border-color:var(--ink)}.mini-scene{border-radius:20px;background:#bfe2e6;overflow:hidden}.mini-scene svg{width:100%;height:170px;display:block}.question-panel{min-width:0}.progress-meta{display:flex;justify-content:space-between;gap:12px;font-size:11px;color:var(--muted);margin:0 0 10px}.progress{height:4px;background:#dfe3d9;border-radius:4px;margin-bottom:30px;overflow:hidden}.progress i{display:block;height:100%;background:var(--ink);transition:width .3s}.qcard{background:white;border:1px solid #e0e4d9;border-radius:22px;padding:32px;min-height:370px;animation:enter .25s ease-out}@keyframes enter{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}.section-note{font-size:12px;color:#657567;background:#f2f5ee;border-radius:10px;padding:14px 16px;margin-bottom:22px;line-height:1.6}.qmeta{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700;color:#637768;margin-bottom:12px}h2.qtitle{font-family:'Manrope',var(--font);font-size:25px;line-height:1.4;letter-spacing:-.7px;font-weight:600;margin:0 0 12px}.qhelp{font-size:13px;line-height:1.65;color:var(--muted);margin:0 0 24px}.options{display:grid;gap:10px}.option{display:flex;align-items:center;gap:14px;border:1px solid #d9e0d5;background:#fff;border-radius:12px;padding:16px;cursor:pointer;min-height:57px;font-size:14px;line-height:1.5;transition:background .15s,border-color .15s}.option:hover{border-color:#65836e;background:#f7f9f4}.option:has(input:checked){background:#edf4e6;border-color:#537554;box-shadow:inset 0 0 0 1px #537554}.option input{accent-color:var(--ink);width:18px;height:18px;margin:0;flex-shrink:0}.choice-icon{font-size:25px;width:32px;text-align:center}.text-input{width:100%;padding:16px;border-radius:12px;border:1px solid #a8b6a5;background:#fcfdf9;min-height:56px;color:var(--ink)}textarea.text-input{min-height:130px;resize:vertical}.number-wrap{display:flex;align-items:center;gap:10px}.number-wrap input{max-width:280px;font-size:25px}.unit{font-size:13px;color:var(--muted)}.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:22px}.nav .secondary{padding:14px 24px;font-size:13px;border-color:#b7c2b2}.save-line{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;margin-top:18px;font-size:11px;color:var(--muted)}.save-line label{display:flex;gap:7px;align-items:center}.save-line input{accent-color:var(--ink)}.error{color:#9a321f;font-size:13px;margin:14px 0 0;min-height:18px}.station-search{margin-bottom:12px}.station-list{display:grid;gap:5px;max-height:270px;overflow:auto;padding:4px;border:1px solid var(--line);border-radius:12px}.station-list .option{border:0;border-radius:8px;padding:11px 14px;min-height:45px}.station-other{margin-top:12px}.scenario-stats{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:20px 0}.stat{padding:18px 12px;background:#f4f7ef;text-align:center}.stat+.stat{border-left:1px solid var(--line)}.stat span{display:block;font-size:11px;color:var(--muted)}.stat strong{display:block;font-size:25px;margin:7px 0 1px;font-weight:600;letter-spacing:-1px}.scenario-journey{display:flex;gap:8px;align-items:center;justify-content:space-between;font-size:11px;color:var(--muted);padding:10px 0}.scenario-journey span{white-space:nowrap}.scenario-journey i{border-top:2px dotted #b4c1a9;flex:1}.scenario-pills{display:flex;gap:7px;margin:0 0 20px}.scenario-pills span{width:22px;height:5px;border-radius:3px;background:#e2e7db}.scenario-pills .done{background:#8ca281}.scenario-pills .now{background:var(--ink)}.notice{font-size:12px;background:#fff5e7;border:1px solid #eed9bd;border-radius:12px;padding:12px 16px;line-height:1.6;color:#76502a}.end{max-width:820px;margin:60px auto;padding:0 24px}.end h1{font-size:46px;letter-spacing:-2px}.summary-list{margin:25px 0}.summary-list details{background:white;border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:15px}.summary-list summary{cursor:pointer;font-size:14px;font-weight:600}.answer-row{border-top:1px solid var(--line);padding:15px 0;font-size:13px}.answer-row:first-of-type{margin-top:15px}.answer-row p{margin:5px 0;color:var(--muted)}.answer-row button{font-size:11px}.resume{padding:14px;border:1px solid #b7c8a9;background:#ecf2e3;border-radius:12px;max-width:450px;margin:18px 0;font-size:13px}.hidden{display:none!important}dialog{max-width:580px;width:calc(100% - 32px);border:1px solid #b7c2b2;padding:34px;border-radius:22px;color:var(--ink);background:var(--soft)}dialog::backdrop{background:#173f3970;backdrop-filter:blur(4px)}dialog p{font-size:14px}.close{float:right}dialog a{color:var(--ink)}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media(min-width:1500px){.hero{padding-left:25px;padding-right:25px}}@media(max-width:900px){.hero{gap:28px;padding-top:42px}.visual,.visual svg{min-height:400px;height:400px}.workspace{grid-template-columns:210px 1fr;gap:25px}.qcard{padding:24px}.study{display:none}h1{font-size:51px}.feature{padding:22px 14px}}@media(max-width:650px){header{height:74px;margin:0 20px}.brand{font-size:25px}.hero{grid-template-columns:1fr;padding:35px 22px 28px;gap:28px}.hero h1{font-size:49px;letter-spacing:-2.4px;margin:19px 0}.lead{font-size:15px;margin-bottom:20px}.visual,.visual svg{height:330px;min-height:330px}.visual{border-radius:130px 130px 20px 20px}.float-card{bottom:16px;left:16px;right:16px;padding:14px;font-size:11px}.float-card strong{font-size:14px}.visual-label{font-size:9px;left:24px;top:23px}.info-strip{margin:0 22px 25px;grid-template-columns:1fr}.feature{padding:18px 0}.feature+.feature{border-left:0;border-top:1px solid var(--line)}.feature p{font-size:12px}.feature b{font-size:14px}footer{margin:0 22px;flex-wrap:wrap;font-size:10px}.draft{width:100%}.workspace{display:block;padding:0 16px;margin:25px auto}.sidebar{position:static}.sidebar h2{font-size:19px;margin:8px 0 15px}.sidebar>p,.journey,.mini-scene{display:none}.sidebar .eyebrow{font-size:9px}.qcard{padding:23px 18px;min-height:340px;border-radius:17px}h2.qtitle{font-size:22px}.qhelp{font-size:12px}.progress{margin-bottom:20px}.primary,.secondary{padding:15px 23px;min-height:52px}.nav .primary{flex:1}.save-line{font-size:10px}.option{padding:14px 12px;font-size:13px}.scenario-stats{margin:18px 0 10px}.stat{padding:14px 7px}.stat strong{font-size:22px}.stat span{font-size:10px}.scenario-journey{font-size:10px}.end{margin:35px auto}.end h1{font-size:37px}.section-note{font-size:11px}.number-wrap input{max-width:70%}}
+.group{display:grid;gap:12px}.group label{display:grid;gap:6px;font-size:14px}.group .row{display:flex;align-items:center;gap:10px}.group input{max-width:220px;font-size:20px}.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.side{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:#fbfcf8}.side h3{margin:0 0 8px;font-size:15px}.side.lrt{background:#f1f6ec;border-color:#bccfb1}.side p{margin:2px 0;font-size:14px;line-height:1.5}.side b{font-size:17px}.practice{font-size:12px;background:#fff5e7;border:1px solid #eed9bd;border-radius:10px;padding:10px 14px;margin:0 0 12px;color:#76502a}.hp{position:absolute;left:-5000px;width:1px;height:1px;overflow:hidden}.sent{padding:16px;border:1px solid #b7c8a9;background:#ecf2e3;border-radius:12px;margin:18px 0;font-size:14px}.code{font-family:ui-monospace,monospace;font-size:20px;letter-spacing:2px}@media(max-width:650px){.compare{grid-template-columns:1fr}.group input{max-width:60%}}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}.chips.only{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));max-width:520px}.chip{position:relative;min-width:52px;min-height:52px;padding:0 12px;border:1px solid #a8b6a5;border-radius:12px;background:#fff;color:var(--ink);font:inherit;font-size:18px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background .15s,border-color .15s}.chips.only .chip{min-width:0;padding:0}.chip:hover{border-color:#537554;background:#f7f9f4}.chip input{position:absolute;opacity:0;pointer-events:none}.chip.on,.chip:has(input:checked){background:var(--ink);border-color:var(--ink);color:#fff}.chip:focus-visible,.chip:has(input:focus-visible){outline:3px solid var(--orange);outline-offset:2px}.chip-or{margin:2px 0 8px}.my{display:flex;gap:10px;margin-bottom:12px;max-width:440px}.my select{min-height:56px;height:56px;flex:1;font:inherit;font-size:16px;resize:none}.quick{margin-bottom:6px}fieldset.sub{border:0;margin:0 0 14px;padding:0}fieldset.sub legend{font-size:15px;font-weight:600;margin-bottom:6px}
+.qopt{margin:0 0 12px;font-size:13px;font-weight:600;color:#4f6457}.section-note{font-size:14px;color:#48574f}.sidebar h2{margin-top:0}
+.sub .chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.sub .chip{min-width:0;font-size:16px;padding:6px 8px;text-align:center;line-height:1.25}@media(max-width:650px){.sub .chips{grid-template-columns:1fr 1fr}.sub .chip{min-height:46px}}
+.home .from{margin:0;font-size:14px;font-weight:600;color:#3f6a55}
+.home h1{font-size:clamp(42px,4.7vw,68px);font-weight:700;letter-spacing:-.035em;line-height:1.08;margin:16px 0 22px;text-wrap:balance}
+.home h1 em{font-family:inherit;font-style:normal;font-weight:700;color:#b4480f}
+.home .lead{font-size:18px;line-height:1.6;color:#48574f;max-width:480px}
+.home .actions{align-items:center}
+.home .cta{background:#f5a524;border-color:#f5a524;color:#173f39;font-size:18px;font-weight:700;padding:19px 32px;gap:18px}
+.home .cta:hover{background:#ffb83d}
+.perks{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;padding:0;margin:20px 0 0;font-size:14px;color:#48574f}
+.perks li::before{content:"✓";color:#2f7a55;font-weight:700;margin-right:8px}
+.home .visual{background:#bfe2e6;border-radius:28px}
+.home .float-card{background:#fff}
+.home + .info-strip .feature b{font-size:16px}.home + .info-strip .feature p{font-size:14px;color:#48574f}
+@media(min-width:651px){.home + .info-strip{max-width:none;margin:0 max(5vw,calc((100% - 1340px)/2 + 5vw)) 40px}.home + .info-strip .feature:first-child{padding-left:0}}
+@media(min-width:1500px){.home + .info-strip{margin:0 calc((100% - 1290px)/2) 40px}}
+@media(max-width:650px){.home{padding-top:26px}.home h1{font-size:40px;margin:12px 0 16px}.home .lead{font-size:16px}.home .cta{width:100%}.home .visual,.home .visual svg{height:280px;min-height:280px}.home .float-card{font-size:13px}}
+</style></head><body><header><a class="brand" href="#" aria-label="Rute Kita, halaman awal"><span class="logo">↗</span>rute<span class="serif">kita.</span></a><span class="study">PENELITIAN PERJALANAN · UMB</span><button id="motion" class="quiet" aria-pressed="false">Animasi: aktif</button></header><main id="app"><p>Menyiapkan perjalanan Anda…</p></main><footer><span>Khoirul Anam · Teknik Sipil Universitas Mercu Buana</span><button class="quiet" id="privacy">Privasi & sumber</button><span class="draft" id="mode-badge"><i></i> Survei penelitian</span></footer><dialog id="info"><button class="close quiet" aria-label="Tutup">✕</button><h2>Anda memegang kendali.</h2><p>Keikutsertaan sukarela dan bisa dihentikan kapan saja. Nama, nomor telepon, email, dan alamat rumah lengkap tidak diminta.</p><p>Saat Anda menekan “Kirim jawaban”, jawaban dikirim ke lembar data milik peneliti dan hanya dipakai untuk skripsi. Hasil disajikan secara kelompok, tidak per orang. Setiap kiriman diberi kode acak, bukan identitas Anda.</p><p>Gambar bersifat ilustratif. Kondisi layanan pada kartu adalah skenario penelitian, bukan tarif atau jadwal resmi.</p><p class="tiny">Peneliti: Khoirul Anam, Program Studi Teknik Sipil, Universitas Mercu Buana. Pembimbing: Dr. Ir. Nunung Widyaningsih, Pg.Dipl.Eng., IPM.</p></dialog><script type="application/json" id="survey-data">{"title": "Survei Perjalanan dan Pilihan LRT Jakarta Fase 1B Velodrome–Manggarai", "status": "Sesuai Lampiran 1 rev 7 (15 Des 2026)", "sections": [{"id": "01", "title": "Penyaringan", "description": "Halo, saya Khoirul Anam, mahasiswa Teknik Sipil Universitas Mercu Buana. Survei ini tentang perjalanan Anda dengan mobil atau motor dan minat naik LRT Jakarta. Isinya sekitar 5 menit, tanpa nama dan nomor HP.", "next": "02", "questions": [{"id": "A1", "title": "Bersedia mengisi survei ini?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {"Ya": "02", "Tidak": "11"}}]}, {"id": "02", "title": "Penyaringan", "description": "", "next": "03", "questions": [{"id": "A2", "title": "Perjalanan rutin Anda melewati atau dekat jalur LRT Velodrome–Manggarai?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {"Ya": "03", "Tidak": "11"}}]}, {"id": "03", "title": "Penyaringan", "description": "", "next": "04", "questions": [{"id": "A3", "title": "Untuk perjalanan itu, Anda memakai mobil atau motor, sekarang atau sebelum naik LRT?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {"Ya": "04", "Tidak": "11"}}]}, {"id": "04", "title": "Perjalanan Anda", "description": "Jawab untuk perjalanan sekali jalan, dari tempat asal ke tujuan. Bila sudah selalu naik LRT, jawab untuk perjalanan terakhir dengan kendaraan pribadi.", "next": "05", "questions": [{"id": "B1", "title": "Kendaraan yang dipakai?", "type": "Pilihan ganda", "options": ["Mobil", "Motor"], "required": true, "description": "Bila keduanya, pilih yang paling sering.", "validation": "", "routes": {}}, {"id": "B2", "title": "Tujuan perjalanan?", "type": "Pilihan ganda", "options": ["Kerja", "Sekolah atau kuliah", "Urusan bisnis", "Lainnya (belanja, antar-jemput, dll.)"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "B3", "title": "Berapa hari seminggu?", "type": "Pilihan ganda", "options": ["1–2 hari", "3–4 hari", "5 hari atau lebih"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "B4", "title": "Berapa menit sekali jalan?", "type": "Pilihan ganda", "options": ["10 menit", "20 menit", "30 menit", "45 menit", "60 menit", "Lebih dari 60 menit"], "required": true, "description": "Pilih yang paling dekat.", "validation": "", "routes": {}}, {"id": "B5", "title": "Biaya bensin dan parkir sekali jalan, tanpa tol?", "type": "Pilihan ganda", "options": ["Rp5.000", "Rp10.000", "Rp15.000", "Rp20.000", "Rp30.000", "Rp50.000", "Lebih dari Rp50.000"], "required": true, "description": "Pilih yang paling dekat.", "validation": "", "routes": {}}, {"id": "B6", "title": "Selain naik mobil atau motor, naik apa lagi dalam perjalanan ini?", "type": "Kotak centang", "options": ["Tidak ada", "KRL", "MRT", "TransJakarta atau bus", "Ojek, taksi, atau angkutan lain"], "required": true, "description": "Boleh pilih lebih dari satu.", "validation": "", "routes": {}}]}, {"id": "05", "title": "LRT dan stasiun", "description": "", "next": "06", "questions": [{"id": "C1", "title": "Pernah naik LRT Jakarta untuk perjalanan ini?", "type": "Pilihan ganda", "options": ["Pernah", "Belum"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "C2", "title": "Stasiun LRT terdekat dari tempat asal Anda?", "type": "Pilihan ganda", "options": ["Kelapa Gading sampai Pulomas", "Equestrian atau Velodrome", "Rawamangun atau Pramuka", "Matraman, Proklamasi, atau Manggarai", "Tidak ada yang dekat"], "required": true, "description": "", "validation": "", "routes": {}, "titleIf": "Di stasiun mana Anda naik LRT?", "onlyIf": {"Tidak ada yang dekat": {"C1": ["Belum"]}}}, {"id": "C3", "title": "Jarak tempat asal ke stasiun itu?", "type": "Pilihan ganda", "options": ["Kurang dari 1 km", "1–2,9 km", "3–5 km", "Lebih dari 5 km"], "required": true, "description": "", "validation": "", "routes": {}, "hideIf": {"C2": ["Tidak ada yang dekat"]}}, {"id": "C4", "title": "Stasiun LRT terdekat dari tujuan Anda?", "type": "Pilihan ganda", "options": ["Kelapa Gading sampai Pulomas", "Equestrian atau Velodrome", "Rawamangun atau Pramuka", "Matraman, Proklamasi, atau Manggarai", "Tidak ada yang dekat"], "required": true, "description": "", "validation": "", "routes": {}, "titleIf": "Di stasiun mana Anda turun?", "onlyIf": {"Tidak ada yang dekat": {"C1": ["Belum"]}}}, {"id": "C5", "title": "Jarak stasiun itu ke tujuan?", "type": "Pilihan ganda", "options": ["Kurang dari 1 km", "1–2,9 km", "3–5 km", "Lebih dari 5 km"], "required": true, "description": "", "validation": "", "routes": {}, "hideIf": {"C4": ["Tidak ada yang dekat"]}}, {"id": "C6", "title": "Berapa menit tiap bagian perjalanan LRT?", "type": "Grup", "options": [], "required": true, "description": "Pilih satu di setiap baris.", "validation": "", "routes": {}, "showIf": {"C1": ["Pernah"]}, "subs": [{"id": "C6a", "label": "Ke stasiun", "options": ["0–5", "6–10", "11–15", "Lebih dari 15"]}, {"id": "C6b", "label": "Menunggu kereta", "options": ["0–5", "6–10", "11–15", "Lebih dari 15"]}, {"id": "C6c", "label": "Di dalam kereta", "options": ["0–10", "11–15", "16–20", "Lebih dari 20"]}]}, {"id": "C7", "title": "Berapa hari seminggu naik LRT untuk perjalanan ini?", "type": "Pilihan ganda", "options": ["Baru mencoba", "1–2 hari", "3–4 hari", "5 hari atau lebih"], "required": true, "description": "", "validation": "", "routes": {}, "showIf": {"C1": ["Pernah"]}}]}, {"id": "06", "title": "Tentang Anda", "description": "", "next": "09", "questions": [{"id": "D1", "title": "Usia?", "type": "Pilihan ganda", "options": ["Kurang dari 20 tahun", "20–29 tahun", "30–49 tahun", "50 tahun ke atas"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D2", "title": "Jenis kelamin?", "type": "Pilihan ganda", "options": ["Laki-laki", "Perempuan"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D3", "title": "Pendidikan terakhir?", "type": "Pilihan ganda", "options": ["SD", "SMP atau SMA", "Diploma", "S1", "S2 atau S3"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D4", "title": "Pekerjaan utama?", "type": "Pilihan ganda", "options": ["Pelajar atau mahasiswa", "Pegawai swasta", "ASN, BUMN, atau BUMD", "Wiraswasta", "Lainnya"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D5", "title": "Pendapatan per bulan?", "type": "Pilihan ganda", "options": ["Kurang dari Rp3 juta", "Rp3–4,9 juta", "Rp5–7,4 juta", "Rp7,5–9,9 juta", "Rp10 juta atau lebih"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D6", "title": "Tempat tinggal?", "type": "Pilihan ganda", "options": ["Jakarta Timur", "Jakarta lainnya", "Luar Jakarta"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D7", "title": "Jumlah mobil di rumah?", "type": "Pilihan ganda", "options": ["0", "1", "2", "3", "Lebih dari 3"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D8", "title": "Jumlah motor di rumah?", "type": "Pilihan ganda", "options": ["0", "1", "2", "3", "Lebih dari 3"], "required": true, "description": "", "validation": "", "routes": {}}]}, {"id": "09", "title": "Sembilan kondisi LRT", "description": "Bayangkan LRT untuk perjalanan Anda tadi. Ada 9 kondisi yang berbeda. Di tiap kondisi, jawab apakah Anda mau naik LRT.", "next": "10", "questions": [{"id": "S1", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S2", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S3", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S4", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S5", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S6", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S7", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S8", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S9", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}]}, {"id": "10", "title": "Penutup", "description": "Pertanyaan terakhir ini boleh dikosongkan.", "next": "SUBMIT", "questions": [{"id": "F1", "title": "Apa alasan utama Anda mau atau tidak mau naik LRT?", "type": "Paragraf", "options": [], "required": false, "description": "", "validation": "", "routes": {}}]}, {"id": "11", "title": "Penutup penyaringan", "description": "", "next": "SUBMIT", "questions": []}], "version": "2026-12-15"}</script><script>'use strict';
 // Alamat Web App Google Apps Script. Kosong = mode pratinjau (jawaban tidak dikirim).
 const ENDPOINT = 'https://script.google.com/macros/s/AKfycbzOoP-3FUrbd8KkjeiGWCJHQOs5MiPJcxzldMYbLcNcSGIGjPIHGDrhQ-XcoqsZpBqcNA/exec';
-const VERSION = '2026-12-15';
+const VERSION = '2026-12-15b';
 const HEADWAY = 15;
 const $ = s => document.querySelector(s), app = $('#app');
 const KEY = 'rutekita-draft-v3', SESSION = 'rutekita-tab-v3', SENT = 'rutekita-sent-v3', PENDING = 'rutekita-pending-v3';
@@ -672,7 +78,8 @@ const numVal = (id, kind) => { const p = parseNum(answers[id], kind); return p.n
 // ---------- alur ----------
 function section(id = sid) { return schema.sections.find(s => s.id === id) }
 function current() { return section().questions[qi] }
-function visible(q) { if (!q.showIf) return true; return Object.entries(q.showIf).every(([k, vals]) => vals.includes(k === '_src' ? meta.src : answers[k])) }
+function visible(q) { if (q.hideIf && Object.entries(q.hideIf).some(([k, vals]) => vals.includes(answers[k]))) return false; if (!q.showIf) return true; return Object.entries(q.showIf).every(([k, vals]) => vals.includes(k === '_src' ? meta.src : answers[k])) }
+function optionsOf(q) { return q.options.filter(o => { const c = q.onlyIf && q.onlyIf[o]; return !c || Object.entries(c).every(([k, vals]) => vals.includes(answers[k])) }) }
 function fieldIds(q) { return q.fields ? q.fields.map(f => f.id) : q.subs ? q.subs.map(f => f.id) : [q.id] }
 function applySpOrder() {
   const s = section('09'); if (!s) return;
@@ -705,15 +112,18 @@ function next() {
 }
 
 // ---------- tampilan ----------
-const trainSVG = (small = false) => `<svg viewBox="0 0 560 480" aria-hidden="true" focusable="false"><defs><pattern id="windows${small}" width="25" height="24" patternUnits="userSpaceOnUse"><rect x="5" y="5" width="7" height="10" rx="1" fill="#aebda0"/></pattern></defs><circle cx="405" cy="115" r="48" fill="#f7e7a4"/><g class="cloud" fill="#f1f4e8"><rect x="60" y="88" width="100" height="18" rx="9"/><rect x="82" y="73" width="57" height="28" rx="14"/><rect x="350" y="52" width="110" height="14" rx="7"/></g><g fill="#bdcbb1"><path d="M25 280V180h62v100zM91 280V138h55v142zM157 280V207h42v73zM363 280V160h60v120zM428 280V191h50v89zM482 280V125h50v155z"/><path d="M25 280V180h62v100zM91 280V138h55v142zM363 280V160h60v120zM482 280V125h50v155z" fill="url(#windows${small})"/></g><path d="M0 327 Q210 243 560 282V301 Q240 262 0 348Z" fill="#a3b69c"/><path d="M0 319 Q210 235 560 274" fill="none" stroke="#6f8c76" stroke-width="5"/><path d="M60 325v80m145-106v98m155-108v110m150-105v111" stroke="#a3b69c" stroke-width="16"/><g class="train"><g transform="translate(98 205) rotate(-4)"><path d="M0 29Q0 0 28 0h266q32 0 42 23l12 32v24H0z" fill="#fffdf3" stroke="#385b4d" stroke-width="2"/><path d="M1 59h344v13H1z" fill="#678e72"/><rect x="20" y="13" width="92" height="35" rx="8" fill="#34584f"/><rect x="124" y="13" width="92" height="35" rx="8" fill="#34584f"/><path d="M230 13h66q18 0 25 13l8 22h-99z" fill="#34584f"/><path d="M68 14v32M171 14v32M276 14v32" stroke="#91ad9b" stroke-width="2"/><rect x="13" y="78" width="316" height="9" rx="4" fill="#375449"/><circle cx="57" cy="84" r="10" fill="#223f35"/><circle cx="283" cy="84" r="10" fill="#223f35"/><rect x="333" y="56" width="9" height="4" rx="2" fill="#e8b17f"/></g></g><g fill="#7d9d76"><circle cx="32" cy="355" r="28"/><circle cx="535" cy="350" r="37"/></g><path d="M0 408q120-40 242-17t318-5v94H0" fill="#ceddbd"/><path d="M0 434Q202 390 560 431" stroke="#eaf0dc" stroke-width="23" fill="none"/></svg>`;
+const trainSVG = (small = false) => `<svg viewBox="0 0 560 480" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><defs><pattern id="windows${small}" width="25" height="24" patternUnits="userSpaceOnUse"><rect x="5" y="5" width="7" height="10" rx="1" fill="#d9eef0"/></pattern></defs><circle cx="405" cy="115" r="48" fill="#ffc83d"/><g class="cloud" fill="#ffffff"><rect x="60" y="88" width="100" height="18" rx="9"/><rect x="82" y="73" width="57" height="28" rx="14"/><rect x="350" y="52" width="110" height="14" rx="7"/></g><g fill="#8fc0c4"><path d="M25 280V180h62v100zM91 280V138h55v142zM157 280V207h42v73zM363 280V160h60v120zM428 280V191h50v89zM482 280V125h50v155z"/><path d="M25 280V180h62v100zM91 280V138h55v142zM363 280V160h60v120zM482 280V125h50v155z" fill="url(#windows${small})"/></g><path d="M0 327 Q210 243 560 282V301 Q240 262 0 348Z" fill="#7d938b"/><path d="M0 319 Q210 235 560 274" fill="none" stroke="#4c665d" stroke-width="5"/><path d="M60 325v80m145-106v98m155-108v110m150-105v111" stroke="#7d938b" stroke-width="16"/><g class="train"><g transform="translate(98 205) rotate(-4)"><path d="M0 29Q0 0 28 0h266q32 0 42 23l12 32v24H0z" fill="#fffdf3" stroke="#385b4d" stroke-width="2"/><path d="M1 59h344v13H1z" fill="#e8622c"/><rect x="20" y="13" width="92" height="35" rx="8" fill="#34584f"/><rect x="124" y="13" width="92" height="35" rx="8" fill="#34584f"/><path d="M230 13h66q18 0 25 13l8 22h-99z" fill="#34584f"/><path d="M68 14v32M171 14v32M276 14v32" stroke="#91ad9b" stroke-width="2"/><rect x="13" y="78" width="316" height="9" rx="4" fill="#375449"/><circle cx="57" cy="84" r="10" fill="#223f35"/><circle cx="283" cy="84" r="10" fill="#223f35"/><rect x="333" y="56" width="9" height="4" rx="2" fill="#e8b17f"/></g></g><g fill="#4f9a5f"><circle cx="32" cy="355" r="28"/><circle cx="535" cy="350" r="37"/></g><path d="M0 408q120-40 242-17t318-5v94H0" fill="#8cc98a"/><path d="M0 434Q202 390 560 431" stroke="#b5e0ad" stroke-width="23" fill="none"/></svg>`;
 
 function hero() {
   screen = 'home';
   const sent = read(SENT, localStorage), pending = read(PENDING, localStorage);
   const sentBox = sent ? `<div class="sent">Jawaban dari perangkat ini sudah terkirim. Kode Anda <span class="code">${esc(sent.code)}</span>. Terima kasih.<br><button class="quiet" id="again">Isi untuk orang lain di perangkat ini →</button></div>` : '';
   const pendBox = pending ? `<div class="resume">Ada jawaban yang belum terkirim. <button class="quiet" id="retry-pending">Kirim sekarang →</button></div>` : '';
-  const resume = !sent && Object.keys(answers).length ? '<div class="resume">Ada jawaban yang belum selesai di perangkat ini. <button class="quiet" id="resume">Lanjutkan →</button></div>' : '';
-  app.innerHTML = `<section class="hero"><div><div class="eyebrow"><i class="dot"></i> Setiap perjalanan punya cerita</div><h1>Perjalanan Anda.<br><em>Pilihan Anda.</em><br>Cerita untuk Jakarta.</h1><p class="lead">Bantu penelitian tentang pilihan perjalanan pengguna mobil dan motor terhadap LRT Jakarta Fase 1B, koridor Velodrome–Manggarai.</p>${sentBox}${pendBox}<div class="actions ${sent ? 'hidden' : ''}"><button class="primary" id="start">Mulai isi survei <span>↗</span></button></div>${resume}<p class="tiny">Sukarela · Tanpa nama dan email · Sekitar 5 menit</p></div><div class="visual"><span class="visual-label">SEBUAH ILUSTRASI PERJALANAN</span>${trainSVG()}<div class="float-card"><div><strong>Velodrome <span aria-hidden="true">↔</span> Manggarai</strong><br><span>Koridor penelitian LRT Jakarta Fase 1B</span></div><span class="smalltag">RP + SP</span></div></div></section><section class="info-strip" aria-label="Cara mengisi"><div class="feature"><span class="feature-icon">↗</span><div><b>Satu perjalanan rutin</b><p>Gunakan asal dan tujuan yang sama sepanjang survei.</p></div></div><div class="feature"><span class="feature-icon">◎</span><div><b>Pilih sesuai pengalaman</b><p>Pertanyaan menyesuaikan jawaban. Tidak perlu mengisi yang tak relevan.</p></div></div><div class="feature"><span class="feature-icon">▤</span><div><b>Bayangkan 9 kondisi layanan</b><p>Jawab Ya atau Tidak: mau naik LRT dengan kondisi itu?</p></div></div></section>`;
+  const lanjut = !sent && Object.keys(answers).length > 0;
+  const tombol = lanjut
+    ? '<button class="primary cta" id="resume">Lanjutkan isian saya <span aria-hidden="true">→</span></button><button class="quiet" id="start">Mulai dari awal</button>'
+    : '<button class="primary cta" id="start">Mulai isi survei <span aria-hidden="true">→</span></button>';
+  app.innerHTML = `<section class="hero home"><div><p class="from">Skripsi Teknik Sipil · Universitas Mercu Buana</p><h1>Tetap bawa kendaraan, atau <em>naik LRT?</em></h1><p class="lead">Halo, saya Khoirul. Kalau Anda biasa naik mobil atau motor di sekitar Velodrome–Manggarai, boleh minta waktunya sekitar 5 menit? Jawaban Anda sangat membantu skripsi saya.</p>${sentBox}${pendBox}<div class="actions ${sent ? 'hidden' : ''}">${tombol}</div><ul class="perks"><li>Tinggal pilih jawaban</li><li>Tanpa nama dan nomor HP</li></ul></div><div class="visual">${trainSVG()}<div class="float-card"><div><strong>Velodrome <span aria-hidden="true">↔</span> Manggarai</strong><br><span>Jalur LRT Jakarta yang diteliti</span></div></div></div></section><section class="info-strip" aria-label="Tentang survei"><div class="feature"><div><b>Siapa yang bisa mengisi?</b><p>Pengguna mobil atau motor yang rutin lewat atau dekat jalur ini, termasuk yang sekarang sudah naik LRT.</p></div></div><div class="feature"><div><b>Apa yang ditanyakan?</b><p>Perjalanan rutin Anda, lalu 9 kondisi LRT yang cukup dijawab Ya atau Tidak.</p></div></div><div class="feature"><div><b>Harus mau naik LRT?</b><p>Tidak. Semua jawaban sama pentingnya, termasuk kalau Anda memilih tetap bawa kendaraan.</p></div></div></section>`;
   $('#start').onclick = () => { if (Object.keys(answers).length) $('#confirm-reset').showModal(); else begin() };
   $('#resume')?.addEventListener('click', () => { screen = completed ? 'review' : sid === '11' ? 'exit' : 'question'; render() });
   $('#again')?.addEventListener('click', () => { store(SENT, null); reset() });
@@ -727,7 +137,7 @@ function begin() {
 function layout() {
   const q = current(), idx = stageIndex(), path = activePath(), pos = Math.max(1, path.findIndex(x => x.q.id === q.id) + 1);
   const isSP = /^SP?\d$/.test(q.id);
-  return `<section class="workspace"><aside class="sidebar"><div class="eyebrow"><i class="dot"></i> Perjalanan Anda</div><h2>${esc(section().title)}</h2><p>Sedikit demi sedikit, sesuai pengalaman Anda.</p><ol class="journey">${stages.map((s, i) => `<li class="${i === idx ? 'active' : ''}" ${i === idx ? 'aria-current="step"' : ''}>${s[1]}</li>`).join('')}</ol><div class="mini-scene">${trainSVG(true)}</div></aside><div class="question-panel"><div class="progress-meta"><span>Bagian ${idx + 1} dari 6</span><span>Pertanyaan ${pos} / ${path.length}</span></div><div class="progress" role="progressbar" aria-label="Kemajuan pengisian" aria-valuenow="${pos}" aria-valuemin="0" aria-valuemax="${path.length}"><i style="width:${Math.round(pos / path.length * 100)}%"></i></div><form id="question-form" novalidate><article class="qcard">${qi === 0 ? `<div class="section-note">${esc(section().description).replaceAll('\n\n', '<br><br>')}</div>` : ''}<div class="qmeta">${isSP ? 'PILIHAN LAYANAN' : 'CERITA PERJALANAN'} <span> / ${q.required ? 'Wajib diisi' : 'Opsional'}</span></div>${questionHTML(q)}<p class="error" id="error" role="alert"></p></article><nav class="nav" aria-label="Navigasi pertanyaan"><button class="secondary" type="button" id="back">← Kembali</button><button class="primary" type="submit">${sid === '10' ? 'Tinjau jawaban' : 'Lanjut'} <span>→</span></button></nav></form><div class="save-line"><label><input type="checkbox" id="persist" ${persist ? 'checked' : ''}> Simpan jawaban sementara di perangkat ini</label><button class="quiet" id="clear">Hapus dan mulai ulang</button></div><p id="storage-warning" class="tiny hidden">Penyimpanan browser tidak tersedia. Jawaban mungkin hilang bila halaman ditutup.</p></div></section>`;
+  return `<section class="workspace"><aside class="sidebar"><h2>${esc(section().title)}</h2><p>Sedikit demi sedikit, sesuai pengalaman Anda.</p><ol class="journey">${stages.map((s, i) => `<li class="${i === idx ? 'active' : ''}" ${i === idx ? 'aria-current="step"' : ''}>${s[1]}</li>`).join('')}</ol><div class="mini-scene">${trainSVG(true)}</div></aside><div class="question-panel"><div class="progress-meta"><span>Bagian ${idx + 1} dari 6</span><span>Pertanyaan ${pos} / ${path.length}</span></div><div class="progress" role="progressbar" aria-label="Kemajuan pengisian" aria-valuenow="${pos}" aria-valuemin="0" aria-valuemax="${path.length}"><i style="width:${Math.round(pos / path.length * 100)}%"></i></div><form id="question-form" novalidate><article class="qcard">${qi === 0 ? `<div class="section-note">${esc(section().description).replaceAll('\n\n', '<br><br>')}</div>` : ''}${questionHTML(q)}<p class="error" id="error" role="alert"></p></article><nav class="nav" aria-label="Navigasi pertanyaan"><button class="secondary" type="button" id="back">← Kembali</button><button class="primary" type="submit">${sid === '10' ? 'Tinjau jawaban' : 'Lanjut'} <span>→</span></button></nav></form><div class="save-line"><label><input type="checkbox" id="persist" ${persist ? 'checked' : ''}> Simpan jawaban sementara di perangkat ini</label><button class="quiet" id="clear">Hapus dan mulai ulang</button></div><p id="storage-warning" class="tiny hidden">Penyimpanan browser tidak tersedia. Jawaban mungkin hilang bila halaman ditutup.</p></div></section>`;
 }
 function privateSide() {
   const moda = answers.B1 === 'Mobil' ? 'Mobil' : answers.B1 === 'Motor' ? 'Motor' : 'Kendaraan';
@@ -739,7 +149,7 @@ function questionHTML(q) {
   if (/^SP?\d$/.test(q.id)) {
     const [t, c, a] = scenarios[Number(q.id.slice(1)) - 1];
     const cards = section('09').questions, pos = cards.indexOf(q) + 1;
-    content = `<div class="scenario-pills" aria-label="Kartu ${pos} dari 9">${cards.map((x, i) => `<span class="${i === pos - 1 ? 'now' : answers[x.id] ? 'done' : ''}"></span>`).join('')}</div><div class="qmeta">Kartu ${pos} dari 9 · kondisi hipotetis</div><div class="compare">${privateSide()}<div class="side lrt"><h3>Naik LRT</h3><p>Dari asal ke stasiun <b>${a} menit</b></p><p>Di dalam kereta <b>${t} menit</b></p><p>Tarif satu perjalanan <b>Rp${money(c)}</b></p><p>Kereta datang tiap <b>${HEADWAY} menit</b></p></div></div><p class="qhelp">Bagian perjalanan lain dianggap sama. Jawab Ya bila Anda mau naik LRT dengan kondisi ini, Tidak bila tetap memakai kendaraan Anda.</p>`;
+    content = `<div class="scenario-pills" aria-label="Kartu ${pos} dari 9">${cards.map((x, i) => `<span class="${i === pos - 1 ? 'now' : answers[x.id] ? 'done' : ''}"></span>`).join('')}</div><p class="qopt">Kartu ${pos} dari 9, kondisi pengandaian</p><div class="compare">${privateSide()}<div class="side lrt"><h3>Naik LRT</h3><p>Dari asal ke stasiun <b>${a} menit</b></p><p>Di dalam kereta <b>${t} menit</b></p><p>Tarif satu perjalanan <b>Rp${money(c)}</b></p><p>Kereta datang tiap <b>${HEADWAY} menit</b></p></div></div><p class="qhelp">Bagian perjalanan lain dianggap sama. Jawab Ya bila Anda mau naik LRT dengan kondisi ini, Tidak bila tetap memakai kendaraan Anda.</p>`;
   }
   let h = `${content}<h2 class="qtitle" id="question-title" tabindex="-1">${esc(title)}</h2>${q.description && !/^SP?\d$/.test(q.id) ? `<p class="qhelp" id="qhelp">${esc(q.description)}</p>` : ''}`;
   if (q.fields) {
@@ -766,7 +176,7 @@ function questionHTML(q) {
     h += `<p class="qhelp">${esc(answers.L02 || 'Layanan LRT')} · Cari lalu pilih stasiun. Jika tidak ada, gunakan pilihan paling bawah.</p><input class="text-input station-search" id="search" type="search" placeholder="Cari nama stasiun…" aria-label="Cari stasiun"><div class="station-list" role="group" aria-labelledby="question-title">${[...list, 'Stasiun tidak tercantum', 'Tidak tahu'].map(o => optionHTML(q, o, v)).join('')}</div><p class="tiny" id="station-empty" hidden>Tidak ditemukan. Pilih “Stasiun tidak tercantum” atau “Tidak tahu”.</p><div class="station-other ${v === 'Stasiun tidak tercantum' ? '' : 'hidden'}" id="station-other"><label for="other-text" class="tiny">Nama stasiun jika ingat (opsional)</label><input class="text-input" id="other-text" value="${esc(answers[q.id + '_other'] || '')}" placeholder="Nama stasiun lain"></div>`;
     return h;
   }
-  if (q.options.length) { h += `<div class="options" role="group" aria-labelledby="question-title">${q.options.map(o => optionHTML(q, o, v)).join('')}</div>`; return h }
+  if (q.options.length) { h += `<div class="options" role="group" aria-labelledby="question-title">${optionsOf(q).map(o => optionHTML(q, o, v)).join('')}</div>`; return h }
   if (q.type === 'Paragraf') { h += `<textarea class="text-input" id="answer" aria-labelledby="question-title" maxlength="1000" placeholder="Tulis jika ada…">${esc(v)}</textarea>`; return h }
   const numeric = !!q.validation, unit = unitFor(q);
   const im = q.kind === 'money' || /bulat/.test(q.validation) ? 'numeric' : 'decimal';
@@ -839,6 +249,7 @@ function validate(q) {
   const v = answers[q.id];
   const empty = v === undefined || typeof v === 'string' && v.trim() === '' || Array.isArray(v) && !v.length;
   if (q.type === 'Bulan tahun' && empty && ($('#mm')?.value || $('#yy')?.value)) return 'Lengkapi bulan dan tahunnya, atau pilih “Tidak ingat”.';
+  if (!empty && q.onlyIf && !optionsOf(q).includes(v)) return 'Pilih atau isi jawaban terlebih dahulu.';
   if (empty) return q.required ? 'Pilih atau isi jawaban terlebih dahulu.' : '';
   if (q.pick === 'wilayah' && ![...WILAYAH, WIL_OUT].includes(v)) return 'Pilih kecamatan dari daftar.';
   if (q.type === 'Bulan tahun' && v !== 'Tidak ingat') { const [b, y] = String(v).split(' '), now = new Date(); if (Number(y) === now.getFullYear() && BULAN.indexOf(b) > now.getMonth()) return 'Bulan itu belum terjadi. Periksa lagi.' }
@@ -856,7 +267,7 @@ function review() {
   const path = activePath(); screen = 'review';
   const rows = q => q.subs ? q.subs.map(f => `${esc(f.label)}: ${esc(display(f.id))} menit`).join('<br>') : q.fields ? q.fields.map(f => `${esc(f.label)}: ${esc(display(f.id))}${answers[f.id] ? ' ' + esc(f.unit) : ''}`).join('<br>') : esc(display(q.id)) + (answers[q.id + '_other'] ? ' · ' + esc(answers[q.id + '_other']) : '');
   const label = q => /^S\d$/.test(q.id) ? `Kartu ${section('09').questions.indexOf(q) + 1}` : (q.titleIf && answers.C1 === 'Pernah' ? q.titleIf : q.title);
-  app.innerHTML = `<section class="end"><div class="eyebrow"><i class="dot"></i> Hampir selesai</div><h1>Terima kasih sudah<br><em>berbagi perjalanan.</em></h1><p>Periksa kembali jawaban Anda. Jika ada yang ingin diubah, buka bagian di bawah dan pilih “Ubah jawaban”. Jika sudah sesuai, tekan <b>Kirim jawaban</b>.</p>${ENDPOINT ? '' : '<div class="notice"><b>Mode pratinjau.</b> Alamat penyimpanan belum dipasang, jadi jawaban belum bisa dikirim. Anda tetap bisa mengunduh salinan untuk pemeriksaan.</div>'}<div class="summary-list">${schema.sections.filter(s => path.some(x => x.sid === s.id)).map(s => `<details><summary>${esc(s.title)} · ${path.filter(x => x.sid === s.id).length} pertanyaan</summary>${path.filter(x => x.sid === s.id).map(x => `<div class="answer-row"><b>${esc(label(x.q))}</b><p>${rows(x.q)}</p><button class="quiet edit" data-sid="${s.id}" data-id="${x.q.id}">Ubah jawaban →</button></div>`).join('')}</details>`).join('')}</div><form id="send-form"><div class="hp" aria-hidden="true"><label>Website <input name="website" id="website" tabindex="-1" autocomplete="off"></label></div><div class="actions"><button class="primary" type="submit" id="send" ${ENDPOINT ? '' : 'disabled'}>Kirim jawaban <span>→</span></button><button class="secondary" type="button" id="download">Unduh salinan ↓</button></div><p class="error" id="send-error" role="alert"></p></form></section>`;
+  app.innerHTML = `<section class="end"><div class="eyebrow"><i class="dot"></i> Hampir selesai</div><h1>Terima kasih sudah<br><em>berbagi perjalanan.</em></h1><p>Periksa kembali jawaban Anda. Jika ada yang ingin diubah, buka bagian di bawah dan pilih “Ubah jawaban”. Jika sudah sesuai, tekan <b>Kirim jawaban</b>.</p>${ENDPOINT ? '' : '<div class="notice"><b>Mode pratinjau.</b> Alamat penyimpanan belum dipasang, jadi jawaban belum bisa dikirim. Anda tetap bisa mengunduh salinan untuk pemeriksaan.</div>'}<div class="summary-list">${[...new Set(path.map(x => section(x.sid).title))].map(t => { const xs = path.filter(x => section(x.sid).title === t); return `<details><summary>${esc(t)} · ${xs.length} pertanyaan</summary>${xs.map(x => `<div class="answer-row"><b>${esc(label(x.q))}</b><p>${rows(x.q)}</p><button class="quiet edit" data-sid="${x.sid}" data-id="${x.q.id}">Ubah jawaban →</button></div>`).join('')}</details>` }).join('')}</div><form id="send-form"><div class="hp" aria-hidden="true"><label>Website <input name="website" id="website" tabindex="-1" autocomplete="off"></label></div><div class="actions"><button class="primary" type="submit" id="send" ${ENDPOINT ? '' : 'disabled'}>Kirim jawaban <span>→</span></button><button class="secondary" type="button" id="download">Unduh salinan ↓</button></div><p class="error" id="send-error" role="alert"></p></form></section>`;
   document.querySelectorAll('.edit').forEach(b => b.onclick = () => {
     const p = path.findIndex(x => x.q.id === b.dataset.id);
     history = path.slice(0, p).map(x => ({ sid: x.sid, qi: section(x.sid).questions.indexOf(x.q) }));
