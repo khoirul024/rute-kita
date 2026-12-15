@@ -1,30 +1,115 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173f39"><title>Rute Kita · Survei LRT Jakarta</title><meta name="description" content="Kuesioner interaktif perjalanan dan pilihan layanan LRT Jakarta Fase 1B. Survei penelitian skripsi Teknik Sipil Universitas Mercu Buana."><style>@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-:root{--ink:#173f39;--soft:#f6f5ef;--green:#d8e9c7;--line:#dce0d5;--orange:#e4a168;--muted:#63706b;--white:#fff;--font:'DM Sans',system-ui,sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--soft);color:var(--ink);font-family:var(--font);font-size:16px}button,input,select,textarea{font:inherit}button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #9a590f;outline-offset:4px}header{height:96px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;margin:0 5vw;gap:20px}.brand{display:flex;align-items:center;text-decoration:none;color:var(--ink);font-size:28px;font-weight:800;letter-spacing:-1.4px}.serif{font-weight:400}.logo{display:grid;place-items:center;background:var(--ink);color:var(--green);width:35px;height:35px;border-radius:10px;margin-right:10px;font-size:30px}.study{font-size:10px;letter-spacing:2.5px;font-weight:700}.quiet{border:0;background:none;color:var(--ink);font-size:13px;padding:10px}.quiet:hover{text-decoration:underline}.hero{max-width:1340px;margin:auto;padding:65px 5vw 45px;display:grid;grid-template-columns:1fr 1fr;gap:58px;align-items:center}.eyebrow{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase}.dot{height:7px;width:7px;background:#578c69;border-radius:50%}h1{font-family:'Manrope',var(--font);font-size:clamp(44px,5.1vw,76px);font-weight:500;line-height:1.1;letter-spacing:-3.4px;margin:25px 0}h1 em{font-family:Georgia,serif;font-weight:400;color:#5b7c62}p{line-height:1.7}.lead{max-width:450px;color:var(--muted);font-size:17px;margin:0 0 27px}.primary,.secondary{border:1px solid var(--ink);border-radius:50px;padding:17px 28px;display:inline-flex;align-items:center;justify-content:center;gap:30px;font-weight:600;min-height:54px}.primary{background:var(--ink);color:white}.primary:hover{background:#28564a}.secondary{background:transparent;color:var(--ink)}.primary:disabled{opacity:.5;cursor:wait}.actions{display:flex;gap:12px;flex-wrap:wrap}.tiny{font-size:12px;color:var(--muted)}.visual{position:relative;background:#dfe8d4;border-radius:180px 180px 24px 24px;overflow:hidden;min-height:460px}.visual svg{display:block;width:100%;height:460px}.visual-label{position:absolute;top:26px;left:28px;font-size:11px;letter-spacing:1.4px}.float-card{position:absolute;bottom:24px;left:24px;right:24px;background:#fffef3ed;border-radius:14px;padding:17px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px}.float-card strong{font-size:16px}.smalltag{border:1px solid #c9d1bc;border-radius:25px;padding:6px 10px;font-size:10px;white-space:nowrap}.info-strip{max-width:1210px;margin:0 auto 40px;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.feature{padding:26px 22px;display:flex;gap:16px;align-items:flex-start}.feature+.feature{border-left:1px solid var(--line)}.feature b{font-size:14px;display:block;margin:3px 0 5px}.feature p{font-size:12px;color:var(--muted);margin:0;line-height:1.5}.feature-icon{font-size:25px}footer{margin:0 5vw;padding:20px 0;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:11px;color:var(--muted)}.draft{display:flex;align-items:center;gap:7px}.draft i{background:#cc8945;height:5px;width:5px;border-radius:50%}.train{animation:roll 6s ease-in-out infinite}.cloud{animation:drift 10s ease-in-out infinite alternate}@keyframes roll{0%,100%{transform:translateX(-8px)}50%{transform:translateX(8px)}}@keyframes drift{to{transform:translateX(20px)}}.reduced *{animation:none!important;transition:none!important}.workspace{max-width:1240px;margin:40px auto 60px;display:grid;grid-template-columns:290px 1fr;gap:60px;padding:0 5vw}.sidebar{align-self:start;position:sticky;top:28px}.sidebar h2{font-size:26px;letter-spacing:-1px;font-weight:500;line-height:1.25;margin:14px 0}.sidebar p{font-size:13px;color:var(--muted)}.journey{list-style:none;padding:0;margin:28px 0}.journey li{position:relative;padding:0 0 25px 30px;font-size:12px;color:var(--muted)}.journey li:before{content:'';position:absolute;width:9px;height:9px;border:1px solid #a9b5a1;background:var(--soft);border-radius:50%;left:2px;top:3px}.journey li:not(:last-child):after{content:'';position:absolute;width:1px;left:7px;top:13px;height:23px;background:#c4cebc}.journey li.active{font-weight:700;color:var(--ink)}.journey li.active:before{background:var(--ink);border-color:var(--ink)}.mini-scene{border-radius:20px;background:#bfe2e6;overflow:hidden}.mini-scene svg{width:100%;height:170px;display:block}.question-panel{min-width:0}.progress-meta{display:flex;justify-content:space-between;gap:12px;font-size:11px;color:var(--muted);margin:0 0 10px}.progress{height:4px;background:#dfe3d9;border-radius:4px;margin-bottom:30px;overflow:hidden}.progress i{display:block;height:100%;background:var(--ink);transition:width .3s}.qcard{background:white;border:1px solid #e0e4d9;border-radius:22px;padding:32px;min-height:370px;animation:enter .25s ease-out}@keyframes enter{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}.section-note{font-size:12px;color:#657567;background:#f2f5ee;border-radius:10px;padding:14px 16px;margin-bottom:22px;line-height:1.6}.qmeta{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700;color:#637768;margin-bottom:12px}h2.qtitle{font-family:'Manrope',var(--font);font-size:25px;line-height:1.4;letter-spacing:-.7px;font-weight:600;margin:0 0 12px}.qhelp{font-size:13px;line-height:1.65;color:var(--muted);margin:0 0 24px}.options{display:grid;gap:10px}.option{display:flex;align-items:center;gap:14px;border:1px solid #d9e0d5;background:#fff;border-radius:12px;padding:16px;cursor:pointer;min-height:57px;font-size:14px;line-height:1.5;transition:background .15s,border-color .15s}.option:hover{border-color:#65836e;background:#f7f9f4}.option:has(input:checked){background:#edf4e6;border-color:#537554;box-shadow:inset 0 0 0 1px #537554}.option input{accent-color:var(--ink);width:18px;height:18px;margin:0;flex-shrink:0}.choice-icon{font-size:25px;width:32px;text-align:center}.text-input{width:100%;padding:16px;border-radius:12px;border:1px solid #a8b6a5;background:#fcfdf9;min-height:56px;color:var(--ink)}textarea.text-input{min-height:130px;resize:vertical}.number-wrap{display:flex;align-items:center;gap:10px}.number-wrap input{max-width:280px;font-size:25px}.unit{font-size:13px;color:var(--muted)}.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:22px}.nav .secondary{padding:14px 24px;font-size:13px;border-color:#b7c2b2}.save-line{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;margin-top:18px;font-size:11px;color:var(--muted)}.save-line label{display:flex;gap:7px;align-items:center}.save-line input{accent-color:var(--ink)}.error{color:#9a321f;font-size:13px;margin:14px 0 0;min-height:18px}.station-search{margin-bottom:12px}.station-list{display:grid;gap:5px;max-height:270px;overflow:auto;padding:4px;border:1px solid var(--line);border-radius:12px}.station-list .option{border:0;border-radius:8px;padding:11px 14px;min-height:45px}.station-other{margin-top:12px}.scenario-stats{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:20px 0}.stat{padding:18px 12px;background:#f4f7ef;text-align:center}.stat+.stat{border-left:1px solid var(--line)}.stat span{display:block;font-size:11px;color:var(--muted)}.stat strong{display:block;font-size:25px;margin:7px 0 1px;font-weight:600;letter-spacing:-1px}.scenario-journey{display:flex;gap:8px;align-items:center;justify-content:space-between;font-size:11px;color:var(--muted);padding:10px 0}.scenario-journey span{white-space:nowrap}.scenario-journey i{border-top:2px dotted #b4c1a9;flex:1}.scenario-pills{display:flex;gap:7px;margin:0 0 20px}.scenario-pills span{width:22px;height:5px;border-radius:3px;background:#e2e7db}.scenario-pills .done{background:#8ca281}.scenario-pills .now{background:var(--ink)}.notice{font-size:12px;background:#fff5e7;border:1px solid #eed9bd;border-radius:12px;padding:12px 16px;line-height:1.6;color:#76502a}.end{max-width:820px;margin:60px auto;padding:0 24px}.end h1{font-size:46px;letter-spacing:-2px}.summary-list{margin:25px 0}.summary-list details{background:white;border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:15px}.summary-list summary{cursor:pointer;font-size:14px;font-weight:600}.answer-row{border-top:1px solid var(--line);padding:15px 0;font-size:13px}.answer-row:first-of-type{margin-top:15px}.answer-row p{margin:5px 0;color:var(--muted)}.answer-row button{font-size:11px}.resume{padding:14px;border:1px solid #b7c8a9;background:#ecf2e3;border-radius:12px;max-width:450px;margin:18px 0;font-size:13px}.hidden{display:none!important}dialog{max-width:580px;width:calc(100% - 32px);border:1px solid #b7c2b2;padding:34px;border-radius:22px;color:var(--ink);background:var(--soft)}dialog::backdrop{background:#173f3970;backdrop-filter:blur(4px)}dialog p{font-size:14px}.close{float:right}dialog a{color:var(--ink)}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media(min-width:1500px){.hero{padding-left:25px;padding-right:25px}}@media(max-width:900px){.hero{gap:28px;padding-top:42px}.visual,.visual svg{min-height:400px;height:400px}.workspace{grid-template-columns:210px 1fr;gap:25px}.qcard{padding:24px}.study{display:none}h1{font-size:51px}.feature{padding:22px 14px}}@media(max-width:650px){header{height:74px;margin:0 20px}.brand{font-size:25px}.hero{grid-template-columns:1fr;padding:35px 22px 28px;gap:28px}.hero h1{font-size:49px;letter-spacing:-2.4px;margin:19px 0}.lead{font-size:15px;margin-bottom:20px}.visual,.visual svg{height:330px;min-height:330px}.visual{border-radius:130px 130px 20px 20px}.float-card{bottom:16px;left:16px;right:16px;padding:14px;font-size:11px}.float-card strong{font-size:14px}.visual-label{font-size:9px;left:24px;top:23px}.info-strip{margin:0 22px 25px;grid-template-columns:1fr}.feature{padding:18px 0}.feature+.feature{border-left:0;border-top:1px solid var(--line)}.feature p{font-size:12px}.feature b{font-size:14px}footer{margin:0 22px;flex-wrap:wrap;font-size:10px}.draft{width:100%}.workspace{display:block;padding:0 16px;margin:25px auto}.sidebar{position:static}.sidebar h2{font-size:19px;margin:8px 0 15px}.sidebar>p,.journey,.mini-scene{display:none}.sidebar .eyebrow{font-size:9px}.qcard{padding:23px 18px;min-height:340px;border-radius:17px}h2.qtitle{font-size:22px}.qhelp{font-size:12px}.progress{margin-bottom:20px}.primary,.secondary{padding:15px 23px;min-height:52px}.nav .primary{flex:1}.save-line{font-size:10px}.option{padding:14px 12px;font-size:13px}.scenario-stats{margin:18px 0 10px}.stat{padding:14px 7px}.stat strong{font-size:22px}.stat span{font-size:10px}.scenario-journey{font-size:10px}.end{margin:35px auto}.end h1{font-size:37px}.section-note{font-size:11px}.number-wrap input{max-width:70%}}
-.group{display:grid;gap:12px}.group label{display:grid;gap:6px;font-size:14px}.group .row{display:flex;align-items:center;gap:10px}.group input{max-width:220px;font-size:20px}.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.side{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:#fbfcf8}.side h3{margin:0 0 8px;font-size:15px}.side.lrt{background:#f1f6ec;border-color:#bccfb1}.side p{margin:2px 0;font-size:14px;line-height:1.5}.side b{font-size:17px}.practice{font-size:12px;background:#fff5e7;border:1px solid #eed9bd;border-radius:10px;padding:10px 14px;margin:0 0 12px;color:#76502a}.hp{position:absolute;left:-5000px;width:1px;height:1px;overflow:hidden}.sent{padding:16px;border:1px solid #b7c8a9;background:#ecf2e3;border-radius:12px;margin:18px 0;font-size:14px}.code{font-family:ui-monospace,monospace;font-size:20px;letter-spacing:2px}@media(max-width:650px){.compare{grid-template-columns:1fr}.group input{max-width:60%}}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}.chips.only{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));max-width:520px}.chip{position:relative;min-width:52px;min-height:52px;padding:0 12px;border:1px solid #a8b6a5;border-radius:12px;background:#fff;color:var(--ink);font:inherit;font-size:18px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background .15s,border-color .15s}.chips.only .chip{min-width:0;padding:0}.chip:hover{border-color:#537554;background:#f7f9f4}.chip input{position:absolute;opacity:0;pointer-events:none}.chip.on,.chip:has(input:checked){background:var(--ink);border-color:var(--ink);color:#fff}.chip:focus-visible,.chip:has(input:focus-visible){outline:3px solid var(--orange);outline-offset:2px}.chip-or{margin:2px 0 8px}.my{display:flex;gap:10px;margin-bottom:12px;max-width:440px}.my select{min-height:56px;height:56px;flex:1;font:inherit;font-size:16px;resize:none}.quick{margin-bottom:6px}fieldset.sub{border:0;margin:0 0 14px;padding:0}fieldset.sub legend{font-size:15px;font-weight:600;margin-bottom:6px}
-.qopt{margin:0 0 12px;font-size:13px;font-weight:600;color:#4f6457}.section-note{font-size:14px;color:#48574f}.sidebar h2{margin-top:0}
-.sub .chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.sub .chip{min-width:0;font-size:16px;padding:6px 8px;text-align:center;line-height:1.25}@media(max-width:650px){.sub .chips{grid-template-columns:1fr 1fr}.sub .chip{min-height:46px}}
-.home .from{margin:0;font-size:14px;font-weight:600;color:#3f6a55}
-.home h1{font-size:clamp(42px,4.7vw,68px);font-weight:700;letter-spacing:-.035em;line-height:1.08;margin:16px 0 22px;text-wrap:balance}
-.home h1 em{font-family:inherit;font-style:normal;font-weight:700;color:#b4480f}
-.home .lead{font-size:18px;line-height:1.6;color:#48574f;max-width:480px}
-.home .actions{align-items:center}
-.home .cta{background:#f5a524;border-color:#f5a524;color:#173f39;font-size:18px;font-weight:700;padding:19px 32px;gap:18px}
-.home .cta:hover{background:#ffb83d}
-.perks{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;padding:0;margin:20px 0 0;font-size:14px;color:#48574f}
-.perks li::before{content:"✓";color:#2f7a55;font-weight:700;margin-right:8px}
-.home .visual{background:#bfe2e6;border-radius:28px}
-.home .float-card{background:#fff}
-.home + .info-strip .feature b{font-size:16px}.home + .info-strip .feature p{font-size:14px;color:#48574f}
-@media(min-width:651px){.home + .info-strip{max-width:none;margin:0 max(5vw,calc((100% - 1340px)/2 + 5vw)) 40px}.home + .info-strip .feature:first-child{padding-left:0}}
-@media(min-width:1500px){.home + .info-strip{margin:0 calc((100% - 1290px)/2) 40px}}
-@media(max-width:650px){.home{padding-top:26px}.home h1{font-size:40px;margin:12px 0 16px}.home .lead{font-size:16px}.home .cta{width:100%}.home .visual,.home .visual svg{height:280px;min-height:280px}.home .float-card{font-size:13px}}
-</style></head><body><header><a class="brand" href="#" aria-label="Rute Kita, halaman awal"><span class="logo">↗</span>rute<span class="serif">kita.</span></a><span class="study">PENELITIAN PERJALANAN · UMB</span><button id="motion" class="quiet" aria-pressed="false">Animasi: aktif</button></header><main id="app"><p>Menyiapkan perjalanan Anda…</p></main><footer><span>Khoirul Anam · Teknik Sipil Universitas Mercu Buana</span><button class="quiet" id="privacy">Privasi & sumber</button><span class="draft" id="mode-badge"><i></i> Survei penelitian</span></footer><dialog id="info"><button class="close quiet" aria-label="Tutup">✕</button><h2>Anda memegang kendali.</h2><p>Keikutsertaan sukarela dan bisa dihentikan kapan saja. Nama, nomor telepon, email, dan alamat rumah lengkap tidak diminta.</p><p>Saat Anda menekan “Kirim jawaban”, jawaban dikirim ke lembar data milik peneliti dan hanya dipakai untuk skripsi. Hasil disajikan secara kelompok, tidak per orang. Setiap kiriman diberi kode acak, bukan identitas Anda.</p><p>Gambar bersifat ilustratif. Kondisi layanan pada kartu adalah skenario penelitian, bukan tarif atau jadwal resmi.</p><p class="tiny">Peneliti: Khoirul Anam, Program Studi Teknik Sipil, Universitas Mercu Buana. Pembimbing: Dr. Ir. Nunung Widyaningsih, Pg.Dipl.Eng., IPM.</p></dialog><script type="application/json" id="survey-data">{"title": "Survei Perjalanan dan Pilihan LRT Jakarta Fase 1B Velodrome–Manggarai", "status": "Sesuai Lampiran 1 rev 7 (15 Des 2026)", "sections": [{"id": "01", "title": "Penyaringan", "description": "Halo, saya Khoirul Anam, mahasiswa Teknik Sipil Universitas Mercu Buana. Survei ini tentang perjalanan Anda dengan mobil atau motor dan minat naik LRT Jakarta. Isinya sekitar 5 menit, tanpa nama dan nomor HP.", "next": "02", "questions": [{"id": "A1", "title": "Bersedia mengisi survei ini?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {"Ya": "02", "Tidak": "11"}}]}, {"id": "02", "title": "Penyaringan", "description": "", "next": "03", "questions": [{"id": "A2", "title": "Perjalanan rutin Anda melewati atau dekat jalur LRT Velodrome–Manggarai?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {"Ya": "03", "Tidak": "11"}}]}, {"id": "03", "title": "Penyaringan", "description": "", "next": "04", "questions": [{"id": "A3", "title": "Untuk perjalanan itu, Anda memakai mobil atau motor, sekarang atau sebelum naik LRT?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {"Ya": "04", "Tidak": "11"}}]}, {"id": "04", "title": "Perjalanan Anda", "description": "Jawab untuk perjalanan sekali jalan, dari tempat asal ke tujuan. Bila sudah selalu naik LRT, jawab untuk perjalanan terakhir dengan kendaraan pribadi.", "next": "05", "questions": [{"id": "B1", "title": "Kendaraan yang dipakai?", "type": "Pilihan ganda", "options": ["Mobil", "Motor"], "required": true, "description": "Bila keduanya, pilih yang paling sering.", "validation": "", "routes": {}}, {"id": "B2", "title": "Tujuan perjalanan?", "type": "Pilihan ganda", "options": ["Kerja", "Sekolah atau kuliah", "Urusan bisnis", "Lainnya (belanja, antar-jemput, dll.)"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "B3", "title": "Berapa hari seminggu?", "type": "Pilihan ganda", "options": ["1–2 hari", "3–4 hari", "5 hari atau lebih"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "B4", "title": "Berapa menit sekali jalan?", "type": "Pilihan ganda", "options": ["10 menit", "20 menit", "30 menit", "45 menit", "60 menit", "Lebih dari 60 menit"], "required": true, "description": "Pilih yang paling dekat.", "validation": "", "routes": {}}, {"id": "B5", "title": "Biaya bensin dan parkir sekali jalan, tanpa tol?", "type": "Pilihan ganda", "options": ["Rp5.000", "Rp10.000", "Rp15.000", "Rp20.000", "Rp30.000", "Rp50.000", "Lebih dari Rp50.000"], "required": true, "description": "Pilih yang paling dekat.", "validation": "", "routes": {}}, {"id": "B6", "title": "Selain naik mobil atau motor, naik apa lagi dalam perjalanan ini?", "type": "Kotak centang", "options": ["Tidak ada", "KRL", "MRT", "TransJakarta atau bus", "Ojek, taksi, atau angkutan lain"], "required": true, "description": "Boleh pilih lebih dari satu.", "validation": "", "routes": {}}]}, {"id": "05", "title": "LRT dan stasiun", "description": "", "next": "06", "questions": [{"id": "C1", "title": "Pernah naik LRT Jakarta untuk perjalanan ini?", "type": "Pilihan ganda", "options": ["Pernah", "Belum"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "C2", "title": "Stasiun LRT terdekat dari tempat asal Anda?", "type": "Pilihan ganda", "options": ["Kelapa Gading sampai Pulomas", "Equestrian atau Velodrome", "Rawamangun atau Pramuka", "Matraman, Proklamasi, atau Manggarai", "Tidak ada yang dekat"], "required": true, "description": "", "validation": "", "routes": {}, "titleIf": "Di stasiun mana Anda naik LRT?", "onlyIf": {"Tidak ada yang dekat": {"C1": ["Belum"]}}}, {"id": "C3", "title": "Jarak tempat asal ke stasiun itu?", "type": "Pilihan ganda", "options": ["Kurang dari 1 km", "1–2,9 km", "3–5 km", "Lebih dari 5 km"], "required": true, "description": "", "validation": "", "routes": {}, "hideIf": {"C2": ["Tidak ada yang dekat"]}}, {"id": "C4", "title": "Stasiun LRT terdekat dari tujuan Anda?", "type": "Pilihan ganda", "options": ["Kelapa Gading sampai Pulomas", "Equestrian atau Velodrome", "Rawamangun atau Pramuka", "Matraman, Proklamasi, atau Manggarai", "Tidak ada yang dekat"], "required": true, "description": "", "validation": "", "routes": {}, "titleIf": "Di stasiun mana Anda turun?", "onlyIf": {"Tidak ada yang dekat": {"C1": ["Belum"]}}}, {"id": "C5", "title": "Jarak stasiun itu ke tujuan?", "type": "Pilihan ganda", "options": ["Kurang dari 1 km", "1–2,9 km", "3–5 km", "Lebih dari 5 km"], "required": true, "description": "", "validation": "", "routes": {}, "hideIf": {"C4": ["Tidak ada yang dekat"]}}, {"id": "C6", "title": "Berapa menit tiap bagian perjalanan LRT?", "type": "Grup", "options": [], "required": true, "description": "Pilih satu di setiap baris.", "validation": "", "routes": {}, "showIf": {"C1": ["Pernah"]}, "subs": [{"id": "C6a", "label": "Ke stasiun", "options": ["0–5", "6–10", "11–15", "Lebih dari 15"]}, {"id": "C6b", "label": "Menunggu kereta", "options": ["0–5", "6–10", "11–15", "Lebih dari 15"]}, {"id": "C6c", "label": "Di dalam kereta", "options": ["0–10", "11–15", "16–20", "Lebih dari 20"]}]}, {"id": "C7", "title": "Berapa hari seminggu naik LRT untuk perjalanan ini?", "type": "Pilihan ganda", "options": ["Baru mencoba", "1–2 hari", "3–4 hari", "5 hari atau lebih"], "required": true, "description": "", "validation": "", "routes": {}, "showIf": {"C1": ["Pernah"]}}]}, {"id": "06", "title": "Tentang Anda", "description": "", "next": "09", "questions": [{"id": "D1", "title": "Usia?", "type": "Pilihan ganda", "options": ["Kurang dari 20 tahun", "20–29 tahun", "30–49 tahun", "50 tahun ke atas"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D2", "title": "Jenis kelamin?", "type": "Pilihan ganda", "options": ["Laki-laki", "Perempuan"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D3", "title": "Pendidikan terakhir?", "type": "Pilihan ganda", "options": ["SD", "SMP atau SMA", "Diploma", "S1", "S2 atau S3"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D4", "title": "Pekerjaan utama?", "type": "Pilihan ganda", "options": ["Pelajar atau mahasiswa", "Pegawai swasta", "ASN, BUMN, atau BUMD", "Wiraswasta", "Lainnya"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D5", "title": "Pendapatan per bulan?", "type": "Pilihan ganda", "options": ["Kurang dari Rp3 juta", "Rp3–4,9 juta", "Rp5–7,4 juta", "Rp7,5–9,9 juta", "Rp10 juta atau lebih"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D6", "title": "Tempat tinggal?", "type": "Pilihan ganda", "options": ["Jakarta Timur", "Jakarta lainnya", "Luar Jakarta"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D7", "title": "Jumlah mobil di rumah?", "type": "Pilihan ganda", "options": ["0", "1", "2", "3", "Lebih dari 3"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D8", "title": "Jumlah motor di rumah?", "type": "Pilihan ganda", "options": ["0", "1", "2", "3", "Lebih dari 3"], "required": true, "description": "", "validation": "", "routes": {}}]}, {"id": "09", "title": "Sembilan kondisi LRT", "description": "Bayangkan LRT untuk perjalanan Anda tadi. Ada 9 kondisi yang berbeda. Di tiap kondisi, jawab apakah Anda mau naik LRT.", "next": "10", "questions": [{"id": "S1", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S2", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S3", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S4", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S5", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S6", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S7", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S8", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S9", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}]}, {"id": "10", "title": "Penutup", "description": "Pertanyaan terakhir ini boleh dikosongkan.", "next": "SUBMIT", "questions": [{"id": "F1", "title": "Apa alasan utama Anda mau atau tidak mau naik LRT?", "type": "Paragraf", "options": [], "required": false, "description": "", "validation": "", "routes": {}}]}, {"id": "11", "title": "Penutup penyaringan", "description": "", "next": "SUBMIT", "questions": []}], "version": "2026-12-15"}</script><script>'use strict';
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#2b383d"><title>Rute Kita · Survei LRT Jakarta</title><meta name="description" content="Kuesioner interaktif perjalanan dan pilihan layanan LRT Jakarta Fase 1B. Survei penelitian skripsi Teknik Sipil Universitas Mercu Buana."><style>
+@import url('https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800;900&display=swap');
+:root{--ink:#182326;--asphalt:#2b383d;--asphalt2:#35454b;--sign:#0d6b4b;--amber:#ffb629;--plate:#fff;--pale:#d5dfe0;--line:#c9d3d4;--scene:300px;--font:'Overpass',system-ui,sans-serif}
+*{box-sizing:border-box}html{background:var(--asphalt)}
+body{margin:0;background:var(--asphalt);color:#fff;font-family:var(--font);font-size:17px;line-height:1.4;-webkit-text-size-adjust:100%}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+h1,h2,p{margin:0}.hidden{display:none!important}
+#scene{position:relative;height:var(--scene);overflow:hidden;background:#bfe5ea;transition:height .45s cubic-bezier(.2,.8,.2,1)}
+#world{position:absolute;inset:0;width:100%;height:100%;display:block}
+header{position:absolute;z-index:4;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:8px 14px;color:var(--ink)}
+.brand{font-weight:900;font-size:21px;letter-spacing:-.02em;color:var(--ink);text-decoration:none;padding:6px 0}
+#motion{border:0;background:#ffffffb8;border-radius:8px;padding:8px 12px;font-size:14px;font-weight:600;min-height:40px}
+/* rambu */
+.gantry{position:absolute;z-index:3;top:54px;left:50%;width:min(640px,calc(100% - 28px));transform:translateX(-50%)}
+.gantry::before,.gantry::after{content:"";position:absolute;top:24px;width:7px;height:400px;background:#7b8a8e;z-index:-1}
+.gantry::before{left:16px}.gantry::after{right:16px}
+.tab{display:flex;justify-content:space-between;gap:10px;width:max-content;max-width:100%;margin-left:auto;background:var(--sign);border:2px solid #fff;border-bottom:0;border-radius:8px 8px 0 0;padding:5px 12px 3px;font-size:14px;font-weight:700;box-shadow:0 0 0 3px var(--sign);position:relative}
+.board{position:relative;background:var(--sign);border:2px solid #fff;border-radius:10px 0 10px 10px;box-shadow:0 0 0 3px var(--sign);padding:13px 16px 11px}
+.board h1,.board h2{font-size:23px;font-weight:800;line-height:1.18;letter-spacing:-.01em;text-wrap:balance;outline:0}
+.board.long h2{font-size:18.5px;text-wrap:wrap;line-height:1.22}
+.gantry.masuk{animation:masuk .62s cubic-bezier(.2,.8,.2,1)}.gantry.keluar{animation:keluar .5s cubic-bezier(.5,0,.8,.4) forwards}
+.gantry.masuk.balik{animation-name:masukB}.gantry.keluar.balik{animation-name:keluarB}
+@keyframes masuk{from{transform:translateX(calc(-50% + 100vw))}}@keyframes keluar{to{transform:translateX(calc(-50% - 100vw))}}
+@keyframes masukB{from{transform:translateX(calc(-50% - 100vw))}}@keyframes keluarB{to{transform:translateX(calc(-50% + 100vw))}}
+.bar{height:6px;background:#1c2629}.bar i{display:block;height:100%;background:var(--amber);transition:width .7s cubic-bezier(.2,.8,.2,1)}
+/* panel aspal */
+#app{max-width:640px;margin:0 auto;padding:18px 14px 8px;min-height:calc(100vh - var(--scene) - 70px)}
+.note{font-size:16px;color:var(--pale);margin:0 0 14px;text-wrap:pretty}
+.opts{display:grid;gap:9px}.opts.dua{grid-template-columns:1fr 1fr}.opts.tiga{grid-template-columns:repeat(3,1fr)}
+.opt{position:relative;display:flex;align-items:center;gap:14px;width:100%;min-height:54px;padding:9px 16px;border:0;border-radius:10px;background:var(--plate);color:var(--ink);font-weight:700;font-size:18px;line-height:1.22;text-align:left;box-shadow:0 4px 0 #141c1f;transition:transform .12s,box-shadow .12s,background .15s;animation:naik .4s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--i,0)*35ms + 120ms)}
+@keyframes naik{from{opacity:0;transform:translateY(22px)}}
+@media(hover:hover){.opt:hover{box-shadow:0 4px 0 #141c1f,0 0 0 2px #8ea0a5}}.opt:active,.opt.on{transform:translateY(4px);box-shadow:0 0 0 #141c1f}.opt.on{background:var(--amber)}
+.opt.tengah{justify-content:center;text-align:center}.opt.lebar{grid-column:1/-1}
+.opt.gambar{flex-direction:column;justify-content:flex-end;gap:6px;text-align:center;padding:12px 8px 13px;min-height:132px}
+.opt.gambar canvas{width:100%;height:84px}
+.opt.redup{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #8ea0a5}.opt.redup.on{background:var(--amber);color:var(--ink)}
+.kotak{flex:none;width:24px;height:24px;border:2px solid var(--ink);border-radius:5px;display:grid;place-items:center;font-weight:900}.opt.on .kotak{background:var(--ink);color:var(--amber)}
+.hari{display:flex;gap:4px;margin-left:auto}.hari i{width:13px;height:22px;border-radius:3px;background:#dbe3e4}.hari i.isi{background:var(--sign)}.hari i.bisa{background:#8cc3ad}
+.jarak{flex:none;width:38%;margin-left:auto;height:14px;position:relative}.jarak i{position:absolute;left:0;top:5px;height:4px;border-radius:2px;background:var(--sign);width:var(--w)}.jarak i::after{content:"";position:absolute;right:-5px;top:-5px;width:10px;height:10px;border-radius:50%;background:#fff;border:3px solid var(--sign)}.jarak::before{content:"";position:absolute;left:-4px;top:2px;width:10px;height:10px;background:var(--ink);border-radius:2px}
+.swatch{display:flex;align-items:center;gap:6px;margin:16px 0 0;font-size:16px;color:var(--pale)}.swatch span{margin-right:auto}.swatch button{width:44px;height:44px;padding:0;border:0;background:none;display:grid;place-items:center}.swatch button::before{content:"";width:28px;height:28px;border-radius:50%;background:var(--c);border:2px solid #fff}.swatch button.on::before{box-shadow:0 0 0 4px var(--amber)}
+/* dasbor */
+.dasbor{background:#141c1f;border-radius:14px;padding:12px 16px;margin-bottom:14px;display:flex;align-items:center;justify-content:center;gap:18px;min-height:112px}
+.dasbor svg{width:150px;height:88px;overflow:visible}.jarum{transform-origin:75px 80px;transform:rotate(var(--a,-90deg));transition:transform .55s cubic-bezier(.2,1.2,.4,1)}
+.angka{font-size:34px;font-weight:900;color:var(--amber);font-variant-numeric:tabular-nums;letter-spacing:-.01em;line-height:1.05}.angka small{display:block;font-size:15px;font-weight:600;color:var(--pale);letter-spacing:0;margin-top:4px}
+/* peta jalur */
+.jalur{position:relative;display:grid;gap:9px}.jalur .opt{padding-left:58px;min-height:50px}.jalur .opt:first-child{min-height:68px}.jalur{gap:7px}.rel b.kecil{width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-width:2px}
+.rel{position:absolute;left:24px;top:0;bottom:0;width:10px;background:#e8622c;z-index:1}.jalur .opt:first-child .rel{top:11px}.jalur .opt.ujung .rel{bottom:50%}
+.rel b{position:absolute;left:50%;width:13px;height:13px;margin:-6.5px 0 0 -6.5px;background:#fff;border:3px solid #182326;border-radius:50%}
+.jalur .opt:not(.ujung) .rel{bottom:-7px}
+.opt.on .rel b{background:var(--amber)}
+/* menit per bagian */
+.baris{margin:0 0 14px;border:0;padding:0}.baris legend{font-weight:700;padding:0;margin-bottom:7px}.baris .opts{grid-template-columns:repeat(4,1fr);gap:7px}.baris .opt{min-height:50px;padding:5px;justify-content:center;text-align:center;font-size:16px}
+/* kartu penumpang */
+.penumpang{background:#fff;color:var(--ink);border-radius:12px;margin-bottom:14px;padding:10px 14px 12px;display:grid;grid-template-columns:1fr 1fr;gap:5px 16px}
+.penumpang div{border-bottom:1px solid var(--line);font-size:14px;min-height:24px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}.penumpang span{white-space:nowrap;color:#55666b}.penumpang b{font-size:14px;text-align:right;line-height:1.1}.penumpang .baru b{animation:cap .35s cubic-bezier(.2,1.4,.4,1)}
+@keyframes cap{from{transform:scale(1.7);opacity:0}}
+.rapat .opt{min-height:48px;font-size:17px}
+/* kartu kondisi */
+.dek{position:relative;margin-bottom:12px;touch-action:pan-y}
+.dek::before,.dek::after{content:"";position:absolute;inset:0;background:#b9c5c7;border-radius:14px;transform:translateY(6px) scale(.975)}.dek::after{background:#8c9ca0;transform:translateY(12px) scale(.95);z-index:-1}.dek{z-index:0}.dek.sisa1::after{display:none}.dek.sisa0::before,.dek.sisa0::after{display:none}
+.kartu{position:relative;z-index:2;background:#fff;color:var(--ink);border-radius:14px;padding:13px 16px 12px;cursor:grab;user-select:none;-webkit-user-select:none;transform:translateX(var(--dx,0)) rotate(var(--r,0deg));animation:muncul .35s cubic-bezier(.2,.8,.2,1)}
+.kartu.lepas{transition:transform .34s cubic-bezier(.3,.6,.6,1)}.kartu.kembali{transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+@keyframes muncul{from{transform:translateY(8px) scale(.97)}}
+.kartu{padding:0;display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.sisi{position:relative;min-width:0;padding:0 12px 12px}.sisi.pribadi{background:#fff0cc;opacity:calc(1 - .6*var(--ya,0))}.sisi.lrt{background:#d8eef3;opacity:calc(1 - .6*var(--td,0))}
+.sisi+.sisi{border-left:3px solid var(--ink)}.sisi canvas{display:block;width:calc(100% + 24px);height:62px;margin:0 -12px}
+.sisi h3{margin:8px 0 7px;font-size:19px;font-weight:900;line-height:1.1}.sisi h3 small{display:block;font-size:14px;font-weight:600;color:#45555a;margin-top:2px}
+.kartu dl{margin:0;display:grid;gap:7px}.kartu dt{font-size:14.5px;color:#45555a;line-height:1.2}.kartu dd{margin:0;font-size:22px;font-weight:900;letter-spacing:-.01em;line-height:1.1}
+.cap{position:absolute;top:14px;padding:5px 14px;background:var(--ink);color:#fff;font-weight:900;font-size:25px;border-radius:8px;pointer-events:none}.cap.ya{left:12px;opacity:var(--ya,0)}.cap.tidak{right:12px;opacity:var(--td,0)}
+.putus{display:grid;grid-template-columns:1fr 1fr;gap:10px}.putus .opt{min-height:64px;flex-direction:column;gap:0;justify-content:center;text-align:center;font-size:21px;font-weight:900}.putus small{font-size:15px;font-weight:600}
+.petunjuk{font-size:15px;color:var(--pale);margin:0 0 12px;text-align:center;text-wrap:balance}
+/* kolom bebas, navigasi */
+textarea{width:100%;min-height:130px;border:0;border-radius:12px;padding:14px 16px;background:#fff;color:var(--ink);resize:vertical}textarea::placeholder{color:#5f7176}
+.err{color:#ffd27a;font-weight:700;margin:10px 0 0}.err:empty{display:none}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px}
+.ghost{background:none;border:0;color:#fff;font-weight:700;padding:12px 6px;min-height:48px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}nav .ghost,.kecil .ghost,footer .ghost{margin-left:-6px}
+.go{background:var(--amber);color:var(--ink);border:0;border-radius:10px;font-weight:800;font-size:19px;padding:13px 26px;min-height:54px;box-shadow:0 4px 0 #141c1f;transition:transform .12s,box-shadow .12s}.go:hover{background:#ffc550}.go:active{transform:translateY(4px);box-shadow:none}.go.penuh{width:100%;font-size:21px;min-height:62px}.go:disabled{opacity:.6}
+.kecil{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 14px;margin-top:8px;font-size:15px;color:var(--pale)}.kecil label{display:flex;gap:9px;align-items:center;min-height:44px}.kecil input{width:20px;height:20px;accent-color:var(--amber)}.kecil .ghost{font-size:15px;font-weight:600;color:var(--pale)}
+/* awal dan akhir */
+body.awal{--scene:clamp(330px,50vh,470px)}body.sp{--scene:262px}
+.lead{font-size:18px;line-height:1.5;margin-bottom:18px;text-wrap:pretty}.syarat{margin-top:16px;color:var(--pale);font-size:16px;text-wrap:pretty}
+.kotakinfo{background:var(--asphalt2);border-radius:12px;padding:14px 16px;margin-bottom:16px}
+details{background:#fff;color:var(--ink);border-radius:10px;margin-bottom:8px}summary{padding:13px 16px;font-weight:700;cursor:pointer}.jawab{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:10px 16px;border-top:1px solid var(--line)}.jawab span{font-size:15px;color:#4a5b60;grid-column:1/-1}.jawab button{border:0;background:none;font-weight:700;text-decoration:underline;color:#0d6b4b;padding:6px 0;min-height:36px}.jawab b{align-self:center}
+.contoh{background:var(--amber);color:var(--ink);font-weight:700;font-size:15px;border-radius:8px;padding:9px 14px;margin:0 0 14px}
+.mesin{position:relative;margin:4px auto 18px;width:min(340px,100%);padding-top:14px}.celah{position:absolute;z-index:2;top:0;left:-8px;right:-8px;height:22px;border-radius:11px;background:#10171a;box-shadow:0 5px 0 #0a0f11}
+.lubang{overflow:hidden;padding-bottom:4px}.lubang canvas{display:block;width:100%;height:auto;animation:cetak 2.1s .5s cubic-bezier(.3,.1,.3,1) backwards}
+@keyframes cetak{0%{transform:translateY(-101%)}22%{transform:translateY(-74%)}30%{transform:translateY(-74%)}55%{transform:translateY(-38%)}63%{transform:translateY(-38%)}100%{transform:none}}
+.aksi{display:grid;gap:10px}.kode{white-space:nowrap;font-weight:900;letter-spacing:.08em}
+footer{max-width:640px;margin:0 auto;padding:10px 14px 24px;display:flex;flex-wrap:wrap;gap:0 18px;align-items:center;font-size:14px;color:var(--pale)}footer .ghost{font-size:14px;font-weight:600;color:var(--pale)}
+dialog{border:0;border-radius:14px;padding:22px;max-width:min(460px,calc(100vw - 32px));color:var(--ink);line-height:1.5}dialog::backdrop{background:#0d1416cc}dialog h2{font-size:22px;margin:0 0 8px}dialog p{margin:0 0 12px}dialog .actions{display:flex;gap:10px;flex-wrap:wrap}dialog button{border:2px solid var(--ink);background:#fff;border-radius:8px;padding:10px 16px;font-weight:700;min-height:46px}dialog .primary{background:var(--ink);color:#fff}dialog .close{float:right;border:0;padding:6px 10px}
+.hp{position:absolute;left:-5000px;width:1px;height:1px;overflow:hidden}
+@media(max-width:350px){.board h2{font-size:20px}.board.long h2{font-size:18px}}
+@media(min-width:800px){:root{--scene:350px}body.sp{--scene:310px}.board{padding:17px 22px 15px}.board h1,.board h2{font-size:28px}.board.long h2{font-size:24px}#app{padding-top:24px}body.awal{--scene:54vh}}
+.reduced *,.reduced *::before,.reduced *::after{animation:none!important;transition:none!important}
+.angka .opt{justify-content:center;text-align:center}.opts.angka{font-size:inherit;color:inherit;line-height:inherit}
+body.sp{--scene:282px}.opt.gambar.on canvas{background:#fff;border-radius:8px}
+@media(min-width:800px){body.sp{--scene:310px}}
+@media(max-width:799px) and (max-height:720px){:root{--scene:262px}body.sp{--scene:236px}body.sp .petunjuk{margin-bottom:8px}body.sp #app{padding-top:10px}.kartu dt{font-size:14px}}
+.putus .opt.pribadi{background:#fff0cc}.putus .opt.lrt{background:#d8eef3}.putus .opt.on,.putus .opt.arah{box-shadow:0 0 0 4px var(--amber)}
+@media(max-height:720px) and (max-width:799px){.sisi canvas{height:52px}.kartu dl{gap:5px}.kartu dd{font-size:20px}.sisi h3{margin:6px 0 5px}}
+@media(min-width:800px){.sisi{padding:0 18px 14px}.sisi canvas{width:calc(100% + 36px);margin:0 -18px}}
+#app{overflow-x:clip}html,body{overflow-x:clip}
+</style></head><body><section id="scene"><canvas id="world" aria-hidden="true"></canvas><header><a class="brand" href="#" aria-label="Rute Kita, halaman awal">rutekita</a><button id="motion" aria-pressed="false"></button></header></section><div class="bar" id="maju" aria-hidden="true"><i style="width:0"></i></div>
+<main id="app"></main><footer><span>Khoirul Anam, Teknik Sipil UMB</span><button class="ghost" id="privacy">Privasi dan sumber</button></footer><dialog id="info"><button class="close quiet" aria-label="Tutup">✕</button><h2>Anda memegang kendali.</h2><p>Keikutsertaan sukarela dan bisa dihentikan kapan saja. Nama, nomor telepon, email, dan alamat rumah lengkap tidak diminta.</p><p>Saat Anda menekan “Kirim jawaban”, jawaban dikirim ke lembar data milik peneliti dan hanya dipakai untuk skripsi. Hasil disajikan secara kelompok, tidak per orang. Setiap kiriman diberi kode acak, bukan identitas Anda.</p><p>Gambar bersifat ilustratif. Kondisi layanan pada kartu adalah skenario penelitian, bukan tarif atau jadwal resmi.</p><p class="tiny">Peneliti: Khoirul Anam, Program Studi Teknik Sipil, Universitas Mercu Buana. Pembimbing: Dr. Ir. Nunung Widyaningsih, Pg.Dipl.Eng., IPM.</p></dialog>
+<script type="application/json" id="survey-data">{"title": "Survei Perjalanan dan Pilihan LRT Jakarta Fase 1B Velodrome–Manggarai", "status": "Sesuai Lampiran 1 BAB 4 rev 10 (16 Des 2026)", "sections": [{"id": "01", "title": "Penyaringan", "description": "Halo, saya Khoirul Anam, mahasiswa Teknik Sipil Universitas Mercu Buana. Survei ini tentang perjalanan Anda dengan mobil atau motor dan minat naik LRT Jakarta. Isinya sekitar 5 menit, tanpa nama dan nomor HP.", "next": "02", "questions": [{"id": "A1", "title": "Bersedia mengisi survei ini?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {"Ya": "02", "Tidak": "11"}}]}, {"id": "02", "title": "Penyaringan", "description": "", "next": "03", "questions": [{"id": "A2", "title": "Perjalanan rutin Anda melewati atau dekat jalur LRT Velodrome–Manggarai?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {"Ya": "03", "Tidak": "11"}}]}, {"id": "03", "title": "Penyaringan", "description": "", "next": "04", "questions": [{"id": "A3", "title": "Untuk perjalanan itu, Anda memakai mobil atau motor, sekarang atau sebelum naik LRT?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {"Ya": "04", "Tidak": "11"}}]}, {"id": "04", "title": "Perjalanan Anda", "description": "Jawab untuk perjalanan sekali jalan, dari tempat asal ke tujuan. Bila sudah selalu naik LRT, jawab untuk perjalanan terakhir dengan kendaraan pribadi.", "next": "05", "questions": [{"id": "B1", "title": "Kendaraan yang dipakai?", "type": "Pilihan ganda", "options": ["Mobil", "Motor"], "required": true, "description": "Bila keduanya, pilih yang paling sering.", "validation": "", "routes": {}}, {"id": "B2", "title": "Tujuan perjalanan?", "type": "Pilihan ganda", "options": ["Kerja", "Sekolah atau kuliah", "Urusan bisnis", "Lainnya (belanja, antar-jemput, dll.)"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "B3", "title": "Berapa hari seminggu?", "type": "Pilihan ganda", "options": ["1–2 hari", "3–4 hari", "5 hari atau lebih"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "B4", "title": "Berapa menit sekali jalan?", "type": "Pilihan ganda", "options": ["10 menit", "20 menit", "30 menit", "45 menit", "60 menit", "Lebih dari 60 menit"], "required": true, "description": "Pilih yang paling dekat.", "validation": "", "routes": {}}, {"id": "B5", "title": "Biaya bensin dan parkir sekali jalan, tanpa tol?", "type": "Pilihan ganda", "options": ["Rp5.000", "Rp10.000", "Rp15.000", "Rp20.000", "Rp30.000", "Rp50.000", "Lebih dari Rp50.000"], "required": true, "description": "Pilih yang paling dekat.", "validation": "", "routes": {}}, {"id": "B6", "title": "Selain naik mobil atau motor, naik apa lagi dalam perjalanan ini?", "type": "Kotak centang", "options": ["Tidak ada", "KRL", "MRT", "TransJakarta atau bus", "Ojek, taksi, atau angkutan lain"], "required": true, "description": "Boleh pilih lebih dari satu.", "validation": "", "routes": {}}]}, {"id": "05", "title": "LRT dan stasiun", "description": "", "next": "06", "questions": [{"id": "C1", "title": "Pernah naik LRT Jakarta untuk perjalanan ini?", "type": "Pilihan ganda", "options": ["Pernah", "Belum"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "C2", "title": "Stasiun LRT terdekat dari tempat asal Anda?", "type": "Pilihan ganda", "options": ["Kelapa Gading sampai Equestrian", "Velodrome", "Rawamangun", "Pramuka", "Matraman", "Proklamasi", "Manggarai", "Tidak ada yang dekat"], "required": true, "description": "", "validation": "", "routes": {}, "titleIf": "Di stasiun mana Anda naik LRT?", "onlyIf": {"Tidak ada yang dekat": {"C1": ["Belum"]}}}, {"id": "C3", "title": "Jarak tempat asal ke stasiun itu?", "type": "Pilihan ganda", "options": ["Kurang dari 1 km", "1–2,9 km", "3–5 km", "Lebih dari 5 km"], "required": true, "description": "", "validation": "", "routes": {}, "hideIf": {"C2": ["Tidak ada yang dekat"]}}, {"id": "C4", "title": "Stasiun LRT terdekat dari tujuan Anda?", "type": "Pilihan ganda", "options": ["Kelapa Gading sampai Equestrian", "Velodrome", "Rawamangun", "Pramuka", "Matraman", "Proklamasi", "Manggarai", "Tidak ada yang dekat"], "required": true, "description": "", "validation": "", "routes": {}, "titleIf": "Di stasiun mana Anda turun?", "onlyIf": {"Tidak ada yang dekat": {"C1": ["Belum"]}}}, {"id": "C5", "title": "Jarak stasiun itu ke tujuan?", "type": "Pilihan ganda", "options": ["Kurang dari 1 km", "1–2,9 km", "3–5 km", "Lebih dari 5 km"], "required": true, "description": "", "validation": "", "routes": {}, "hideIf": {"C4": ["Tidak ada yang dekat"]}}, {"id": "C6", "title": "Berapa menit tiap bagian perjalanan LRT?", "type": "Grup", "options": [], "required": true, "description": "Pilih satu di setiap baris.", "validation": "", "routes": {}, "showIf": {"C1": ["Pernah"]}, "subs": [{"id": "C6a", "label": "Ke stasiun", "options": ["0–5", "6–10", "11–15", "Lebih dari 15"]}, {"id": "C6b", "label": "Menunggu kereta", "options": ["0–5", "6–10", "11–15", "Lebih dari 15"]}, {"id": "C6c", "label": "Di dalam kereta", "options": ["0–10", "11–15", "16–20", "Lebih dari 20"]}]}, {"id": "C7", "title": "Berapa hari seminggu naik LRT untuk perjalanan ini?", "type": "Pilihan ganda", "options": ["Baru mencoba", "1–2 hari", "3–4 hari", "5 hari atau lebih"], "required": true, "description": "", "validation": "", "routes": {}, "showIf": {"C1": ["Pernah"]}}]}, {"id": "06", "title": "Tentang Anda", "description": "", "next": "09", "questions": [{"id": "D1", "title": "Usia?", "type": "Pilihan ganda", "options": ["Kurang dari 20 tahun", "20–29 tahun", "30–49 tahun", "50 tahun ke atas"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D2", "title": "Jenis kelamin?", "type": "Pilihan ganda", "options": ["Laki-laki", "Perempuan"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D3", "title": "Pendidikan terakhir?", "type": "Pilihan ganda", "options": ["SD", "SMP atau SMA", "Diploma", "S1", "S2 atau S3"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D4", "title": "Pekerjaan utama?", "type": "Pilihan ganda", "options": ["Pelajar atau mahasiswa", "Pegawai swasta", "ASN, BUMN, atau BUMD", "Wiraswasta", "Lainnya"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D5", "title": "Pendapatan per bulan?", "type": "Pilihan ganda", "options": ["Kurang dari Rp3 juta", "Rp3–4,9 juta", "Rp5–7,4 juta", "Rp7,5–9,9 juta", "Rp10 juta atau lebih"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D6", "title": "Tempat tinggal?", "type": "Pilihan ganda", "options": ["Jakarta Timur", "Jakarta lainnya", "Luar Jakarta"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D7", "title": "Jumlah mobil di rumah?", "type": "Pilihan ganda", "options": ["0", "1", "2", "3", "Lebih dari 3"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "D8", "title": "Jumlah motor di rumah?", "type": "Pilihan ganda", "options": ["0", "1", "2", "3", "Lebih dari 3"], "required": true, "description": "", "validation": "", "routes": {}}]}, {"id": "09", "title": "Sembilan kondisi LRT", "description": "Bayangkan LRT untuk perjalanan Anda tadi. Ada 9 kondisi yang berbeda. Di tiap kondisi, jawab apakah Anda mau naik LRT.", "next": "10", "questions": [{"id": "S1", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S2", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S3", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S4", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S5", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S6", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S7", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S8", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}, {"id": "S9", "title": "Dengan kondisi LRT ini, Anda mau naik LRT untuk perjalanan tadi?", "type": "Pilihan ganda", "options": ["Ya", "Tidak"], "required": true, "description": "", "validation": "", "routes": {}}]}, {"id": "10", "title": "Penutup", "description": "Pertanyaan terakhir ini boleh dikosongkan.", "next": "SUBMIT", "questions": [{"id": "F1", "title": "Apa alasan utama Anda mau atau tidak mau naik LRT?", "type": "Paragraf", "options": [], "required": false, "description": "", "validation": "", "routes": {}}]}, {"id": "11", "title": "Penutup penyaringan", "description": "", "next": "SUBMIT", "questions": []}], "version": "2026-12-15"}</script><script>
 // Alamat Web App Google Apps Script. Kosong = mode pratinjau (jawaban tidak dikirim).
 const ENDPOINT = 'https://script.google.com/macros/s/AKfycbzOoP-3FUrbd8KkjeiGWCJHQOs5MiPJcxzldMYbLcNcSGIGjPIHGDrhQ-XcoqsZpBqcNA/exec';
-const VERSION = '2026-12-15b';
+const VERSION = '2026-12-16a';
 const HEADWAY = 15;
 const $ = s => document.querySelector(s), app = $('#app');
-const KEY = 'rutekita-draft-v3', SESSION = 'rutekita-tab-v3', SENT = 'rutekita-sent-v3', PENDING = 'rutekita-pending-v3';
+const KEY = 'rutekita-draft-v4', SESSION = 'rutekita-tab-v4', SENT = 'rutekita-sent-v3', PENDING = 'rutekita-pending-v3';
 const scenarios = [[10,5000,5],[10,7500,10],[10,10000,15],[15,5000,10],[15,7500,15],[15,10000,5],[20,5000,15],[20,7500,5],[20,10000,10]];
 const PRACTICE = [25,15000,20];
 const FULL = 'Ya, dahulu menggunakan dan sekarang seluruhnya beralih ke LRT';
@@ -40,7 +125,7 @@ const money = n => new Intl.NumberFormat('id-ID').format(n);
 const read = (key, store) => { try { return JSON.parse(store.getItem(key)) } catch { return null } };
 const store = (key, val, st = localStorage) => { try { val === null ? st.removeItem(key) : st.setItem(key, JSON.stringify(val)); return true } catch { return false } };
 const write = () => {
-  const data = { version: 3, answers, sid, qi, history, persist, completed, meta };
+  const data = { version: 4, answers, sid, qi, history, persist, completed, meta };
   const ok = store(SESSION, data, sessionStorage) && (persist ? store(KEY, data) : store(KEY, null));
   if (!ok) $('#storage-warning')?.classList.remove('hidden');
 };
@@ -112,133 +197,11 @@ function next() {
 }
 
 // ---------- tampilan ----------
-const trainSVG = (small = false) => `<svg viewBox="0 0 560 480" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><defs><pattern id="windows${small}" width="25" height="24" patternUnits="userSpaceOnUse"><rect x="5" y="5" width="7" height="10" rx="1" fill="#d9eef0"/></pattern></defs><circle cx="405" cy="115" r="48" fill="#ffc83d"/><g class="cloud" fill="#ffffff"><rect x="60" y="88" width="100" height="18" rx="9"/><rect x="82" y="73" width="57" height="28" rx="14"/><rect x="350" y="52" width="110" height="14" rx="7"/></g><g fill="#8fc0c4"><path d="M25 280V180h62v100zM91 280V138h55v142zM157 280V207h42v73zM363 280V160h60v120zM428 280V191h50v89zM482 280V125h50v155z"/><path d="M25 280V180h62v100zM91 280V138h55v142zM363 280V160h60v120zM482 280V125h50v155z" fill="url(#windows${small})"/></g><path d="M0 327 Q210 243 560 282V301 Q240 262 0 348Z" fill="#7d938b"/><path d="M0 319 Q210 235 560 274" fill="none" stroke="#4c665d" stroke-width="5"/><path d="M60 325v80m145-106v98m155-108v110m150-105v111" stroke="#7d938b" stroke-width="16"/><g class="train"><g transform="translate(98 205) rotate(-4)"><path d="M0 29Q0 0 28 0h266q32 0 42 23l12 32v24H0z" fill="#fffdf3" stroke="#385b4d" stroke-width="2"/><path d="M1 59h344v13H1z" fill="#e8622c"/><rect x="20" y="13" width="92" height="35" rx="8" fill="#34584f"/><rect x="124" y="13" width="92" height="35" rx="8" fill="#34584f"/><path d="M230 13h66q18 0 25 13l8 22h-99z" fill="#34584f"/><path d="M68 14v32M171 14v32M276 14v32" stroke="#91ad9b" stroke-width="2"/><rect x="13" y="78" width="316" height="9" rx="4" fill="#375449"/><circle cx="57" cy="84" r="10" fill="#223f35"/><circle cx="283" cy="84" r="10" fill="#223f35"/><rect x="333" y="56" width="9" height="4" rx="2" fill="#e8b17f"/></g></g><g fill="#4f9a5f"><circle cx="32" cy="355" r="28"/><circle cx="535" cy="350" r="37"/></g><path d="M0 408q120-40 242-17t318-5v94H0" fill="#8cc98a"/><path d="M0 434Q202 390 560 431" stroke="#b5e0ad" stroke-width="23" fill="none"/></svg>`;
 
-function hero() {
-  screen = 'home';
-  const sent = read(SENT, localStorage), pending = read(PENDING, localStorage);
-  const sentBox = sent ? `<div class="sent">Jawaban dari perangkat ini sudah terkirim. Kode Anda <span class="code">${esc(sent.code)}</span>. Terima kasih.<br><button class="quiet" id="again">Isi untuk orang lain di perangkat ini →</button></div>` : '';
-  const pendBox = pending ? `<div class="resume">Ada jawaban yang belum terkirim. <button class="quiet" id="retry-pending">Kirim sekarang →</button></div>` : '';
-  const lanjut = !sent && Object.keys(answers).length > 0;
-  const tombol = lanjut
-    ? '<button class="primary cta" id="resume">Lanjutkan isian saya <span aria-hidden="true">→</span></button><button class="quiet" id="start">Mulai dari awal</button>'
-    : '<button class="primary cta" id="start">Mulai isi survei <span aria-hidden="true">→</span></button>';
-  app.innerHTML = `<section class="hero home"><div><p class="from">Skripsi Teknik Sipil · Universitas Mercu Buana</p><h1>Tetap bawa kendaraan, atau <em>naik LRT?</em></h1><p class="lead">Halo, saya Khoirul. Kalau Anda biasa naik mobil atau motor di sekitar Velodrome–Manggarai, boleh minta waktunya sekitar 5 menit? Jawaban Anda sangat membantu skripsi saya.</p>${sentBox}${pendBox}<div class="actions ${sent ? 'hidden' : ''}">${tombol}</div><ul class="perks"><li>Tinggal pilih jawaban</li><li>Tanpa nama dan nomor HP</li></ul></div><div class="visual">${trainSVG()}<div class="float-card"><div><strong>Velodrome <span aria-hidden="true">↔</span> Manggarai</strong><br><span>Jalur LRT Jakarta yang diteliti</span></div></div></div></section><section class="info-strip" aria-label="Tentang survei"><div class="feature"><div><b>Siapa yang bisa mengisi?</b><p>Pengguna mobil atau motor yang rutin lewat atau dekat jalur ini, termasuk yang sekarang sudah naik LRT.</p></div></div><div class="feature"><div><b>Apa yang ditanyakan?</b><p>Perjalanan rutin Anda, lalu 9 kondisi LRT yang cukup dijawab Ya atau Tidak.</p></div></div><div class="feature"><div><b>Harus mau naik LRT?</b><p>Tidak. Semua jawaban sama pentingnya, termasuk kalau Anda memilih tetap bawa kendaraan.</p></div></div></section>`;
-  $('#start').onclick = () => { if (Object.keys(answers).length) $('#confirm-reset').showModal(); else begin() };
-  $('#resume')?.addEventListener('click', () => { screen = completed ? 'review' : sid === '11' ? 'exit' : 'question'; render() });
-  $('#again')?.addEventListener('click', () => { store(SENT, null); reset() });
-  $('#retry-pending')?.addEventListener('click', () => sendPending(true));
-}
 function begin() {
   sid = '01'; qi = 0; history = []; completed = false;
   meta = { code: newCode(), startedAt: new Date().toISOString(), spOrder: null, src: meta.src || '' };
   applySpOrder(); screen = 'question'; render();
-}
-function layout() {
-  const q = current(), idx = stageIndex(), path = activePath(), pos = Math.max(1, path.findIndex(x => x.q.id === q.id) + 1);
-  const isSP = /^SP?\d$/.test(q.id);
-  return `<section class="workspace"><aside class="sidebar"><h2>${esc(section().title)}</h2><p>Sedikit demi sedikit, sesuai pengalaman Anda.</p><ol class="journey">${stages.map((s, i) => `<li class="${i === idx ? 'active' : ''}" ${i === idx ? 'aria-current="step"' : ''}>${s[1]}</li>`).join('')}</ol><div class="mini-scene">${trainSVG(true)}</div></aside><div class="question-panel"><div class="progress-meta"><span>Bagian ${idx + 1} dari 6</span><span>Pertanyaan ${pos} / ${path.length}</span></div><div class="progress" role="progressbar" aria-label="Kemajuan pengisian" aria-valuenow="${pos}" aria-valuemin="0" aria-valuemax="${path.length}"><i style="width:${Math.round(pos / path.length * 100)}%"></i></div><form id="question-form" novalidate><article class="qcard">${qi === 0 ? `<div class="section-note">${esc(section().description).replaceAll('\n\n', '<br><br>')}</div>` : ''}${questionHTML(q)}<p class="error" id="error" role="alert"></p></article><nav class="nav" aria-label="Navigasi pertanyaan"><button class="secondary" type="button" id="back">← Kembali</button><button class="primary" type="submit">${sid === '10' ? 'Tinjau jawaban' : 'Lanjut'} <span>→</span></button></nav></form><div class="save-line"><label><input type="checkbox" id="persist" ${persist ? 'checked' : ''}> Simpan jawaban sementara di perangkat ini</label><button class="quiet" id="clear">Hapus dan mulai ulang</button></div><p id="storage-warning" class="tiny hidden">Penyimpanan browser tidak tersedia. Jawaban mungkin hilang bila halaman ditutup.</p></div></section>`;
-}
-function privateSide() {
-  const moda = answers.B1 === 'Mobil' ? 'Mobil' : answers.B1 === 'Motor' ? 'Motor' : 'Kendaraan';
-  const t = answers.B4 || 'seperti biasa', c = answers.B5 || 'seperti biasa';
-  return `<div class="side"><h3>${moda} Anda</h3><p>Waktu sekali jalan <b>${esc(t)}</b></p><p>Bensin dan parkir <b>${esc(c)}</b></p><p class="tiny">Dari jawaban Anda sebelumnya</p></div>`;
-}
-function questionHTML(q) {
-  let title = q.titleIf && answers.C1 === 'Pernah' ? q.titleIf : q.title; const v = answers[q.id] ?? ''; let content = '';
-  if (/^SP?\d$/.test(q.id)) {
-    const [t, c, a] = scenarios[Number(q.id.slice(1)) - 1];
-    const cards = section('09').questions, pos = cards.indexOf(q) + 1;
-    content = `<div class="scenario-pills" aria-label="Kartu ${pos} dari 9">${cards.map((x, i) => `<span class="${i === pos - 1 ? 'now' : answers[x.id] ? 'done' : ''}"></span>`).join('')}</div><p class="qopt">Kartu ${pos} dari 9, kondisi pengandaian</p><div class="compare">${privateSide()}<div class="side lrt"><h3>Naik LRT</h3><p>Dari asal ke stasiun <b>${a} menit</b></p><p>Di dalam kereta <b>${t} menit</b></p><p>Tarif satu perjalanan <b>Rp${money(c)}</b></p><p>Kereta datang tiap <b>${HEADWAY} menit</b></p></div></div><p class="qhelp">Bagian perjalanan lain dianggap sama. Jawab Ya bila Anda mau naik LRT dengan kondisi ini, Tidak bila tetap memakai kendaraan Anda.</p>`;
-  }
-  let h = `${content}<h2 class="qtitle" id="question-title" tabindex="-1">${esc(title)}</h2>${q.description && !/^SP?\d$/.test(q.id) ? `<p class="qhelp" id="qhelp">${esc(q.description)}</p>` : ''}`;
-  if (q.fields) {
-    h += `<div class="group" role="group" aria-labelledby="question-title">${q.fields.map(f => `<label>${esc(f.label)}<span class="row"><input class="text-input" data-field="${f.id}" type="text" inputmode="${f.kind === 'num' ? 'decimal' : 'numeric'}" autocomplete="off" value="${esc(answers[f.id] ?? '')}" placeholder="—"><span class="unit">${esc(f.unit)}</span></span></label>`).join('')}</div>`;
-    return h;
-  }
-  if (q.subs) {
-    h += q.subs.map(f => `<fieldset class="sub"><legend>${esc(f.label)} <span class="tiny">(menit)</span></legend><div class="chips" role="radiogroup" aria-label="${esc(f.label)}">${f.options.map(o => `<label class="chip"><input type="radio" name="${f.id}" value="${esc(o)}" ${answers[f.id] === o ? 'checked' : ''}><span>${esc(o)}</span></label>`).join('')}</div></fieldset>`).join('');
-    return h;
-  }
-  if (q.pick === 'wilayah') {
-    const same = sameAs(q), sameHit = same.some(x => x[0] === v);
-    h += `${same.length ? `<div class="options quick" role="group" aria-label="Pilihan cepat">${same.map(([val, l]) => `<label class="option" data-value="${esc(val)}"><input type="radio" name="answer" value="${esc(val)}" ${v === val ? 'checked' : ''}><span>Sama dengan ${l}: <b>${esc(val)}</b></span></label>`).join('')}</div><p class="tiny">Atau cari kecamatan lain:</p>` : ''}<input class="text-input station-search" id="search" type="search" placeholder="Ketik kecamatan atau kota, misalnya Tebet" aria-label="Cari kecamatan atau kota" autocomplete="off"><div class="station-list" role="group" aria-labelledby="question-title">${[...WILAYAH, WIL_OUT].map(o => optionHTML(q, o, sameHit ? '' : v)).join('')}</div><p class="tiny" id="station-empty" hidden>Tidak ditemukan. Periksa ejaan, coba ketik nama kotanya, atau pilih “${WIL_OUT}”.</p>`;
-    return h;
-  }
-  if (q.type === 'Bulan tahun') {
-    const idk = v === 'Tidak ingat', [mm, yy] = idk || !v ? ['', ''] : String(v).split(' ');
-    const years = []; for (let y = new Date().getFullYear(); y >= (q.fromYear || 2015); y--) years.push(y);
-    h += `<div class="my"><select class="text-input" id="mm" aria-label="Bulan"><option value="">Bulan</option>${BULAN.map(b => `<option ${b === mm ? 'selected' : ''}>${b}</option>`).join('')}</select><select class="text-input" id="yy" aria-label="Tahun"><option value="">Tahun</option>${years.map(y => `<option ${String(y) === yy ? 'selected' : ''}>${y}</option>`).join('')}</select></div><div class="options"><label class="option"><input type="checkbox" id="idk" ${idk ? 'checked' : ''}><span>Tidak ingat</span></label></div>`;
-    return h;
-  }
-  if (q.id === 'L03' || q.id === 'L04') {
-    const list = stations[answers.L02] || [];
-    h += `<p class="qhelp">${esc(answers.L02 || 'Layanan LRT')} · Cari lalu pilih stasiun. Jika tidak ada, gunakan pilihan paling bawah.</p><input class="text-input station-search" id="search" type="search" placeholder="Cari nama stasiun…" aria-label="Cari stasiun"><div class="station-list" role="group" aria-labelledby="question-title">${[...list, 'Stasiun tidak tercantum', 'Tidak tahu'].map(o => optionHTML(q, o, v)).join('')}</div><p class="tiny" id="station-empty" hidden>Tidak ditemukan. Pilih “Stasiun tidak tercantum” atau “Tidak tahu”.</p><div class="station-other ${v === 'Stasiun tidak tercantum' ? '' : 'hidden'}" id="station-other"><label for="other-text" class="tiny">Nama stasiun jika ingat (opsional)</label><input class="text-input" id="other-text" value="${esc(answers[q.id + '_other'] || '')}" placeholder="Nama stasiun lain"></div>`;
-    return h;
-  }
-  if (q.options.length) { h += `<div class="options" role="group" aria-labelledby="question-title">${optionsOf(q).map(o => optionHTML(q, o, v)).join('')}</div>`; return h }
-  if (q.type === 'Paragraf') { h += `<textarea class="text-input" id="answer" aria-labelledby="question-title" maxlength="1000" placeholder="Tulis jika ada…">${esc(v)}</textarea>`; return h }
-  const numeric = !!q.validation, unit = unitFor(q);
-  const im = q.kind === 'money' || /bulat/.test(q.validation) ? 'numeric' : 'decimal';
-  if (q.chips) {
-    h += `<div class="chips ${q.chipsOnly ? 'only' : ''}" role="group" aria-labelledby="question-title">${q.chips.map(n => q.chipsOnly ? `<label class="chip"><input type="radio" name="answer" value="${n}" ${String(v) === String(n) ? 'checked' : ''}><span>${n}</span></label>` : `<button type="button" class="chip ${String(v) === String(n) ? 'on' : ''}" data-chip="${n}">${n}</button>`).join('')}</div>`;
-    if (q.chipsOnly) { h += unit ? `<p class="tiny">${unit}</p>` : ''; return h }
-    h += '<p class="tiny chip-or">atau ketik angkanya:</p>';
-  }
-  h += `<div class="${numeric ? 'number-wrap' : ''}"><input class="text-input" id="answer" type="text" ${numeric ? `inputmode="${im}" autocomplete="off"` : 'maxlength="200"'} aria-labelledby="question-title" ${q.description ? 'aria-describedby="qhelp"' : ''} value="${esc(v)}" placeholder="${numeric ? '—' : /R09|P04/.test(q.id) ? 'Bulan dan tahun, atau Tidak ingat' : 'Jawaban Anda…'}">${unit ? `<span class="unit">${unit}</span>` : ''}</div>`;
-  if (numeric && !q.required) h += '<p class="tiny">Tidak tahu? Boleh dikosongkan. Kosong berbeda dengan 0.</p>';
-  return h;
-}
-function unitFor(q) { if (q.kind === 'money') return 'rupiah'; if (q.id === 'R10') return 'menit'; if (q.id === 'B01') return 'tahun'; if (q.id === 'R07') return 'hari / minggu'; if (q.id === 'R08') return 'perjalanan / minggu'; if (q.id === 'B07') return 'mobil'; if (q.id === 'B08') return 'sepeda motor'; return '' }
-function optionHTML(q, o, v) {
-  const multi = q.type === 'Kotak centang', checked = multi ? Array.isArray(v) && v.includes(o) : v === o;
-  const icon = q.id === 'B1' ? (o === 'Mobil' ? '🚘' : '🛵') : '';
-  return `<label class="option" data-value="${esc(o)}"><input type="${multi ? 'checkbox' : 'radio'}" name="answer" value="${esc(o)}" ${checked ? 'checked' : ''}><span>${esc(o)}</span>${icon ? `<span class="choice-icon" aria-hidden="true">${icon}</span>` : ''}</label>`;
-}
-function bindQuestion() {
-  const q = current();
-  $('#back').onclick = () => { capture(); if (history.length) { const prev = history.pop(); sid = prev.sid; qi = prev.qi; screen = 'question'; render() } else hero() };
-  $('#question-form').onsubmit = e => {
-    e.preventDefault(); capture();
-    const error = validate(q);
-    if (error) { $('#error').textContent = error; document.querySelectorAll('#answer,[data-field]').forEach(x => x.setAttribute('aria-invalid', 'true')); return }
-    next();
-  };
-  $('#question-form').addEventListener('input', () => { capture(); $('#error').textContent = ''; document.querySelectorAll('[aria-invalid]').forEach(x => x.removeAttribute('aria-invalid')) });
-  $('#question-form').addEventListener('change', () => { capture(); $('#error').textContent = ''; if (q.id === 'L03' || q.id === 'L04') $('#station-other').classList.toggle('hidden', answers[q.id] !== 'Stasiun tidak tercantum') });
-  const filterList = () => {
-    const box = $('#search'); if (!box) return;
-    const wil = q.pick === 'wilayah', text = box.value.trim().toLocaleLowerCase('id'), words = text.replace(/\bjak(sel|pus|bar|ut|tim)\b/g, (_, a) => 'jakarta ' + { sel: 'selatan', pus: 'pusat', bar: 'barat', ut: 'utara', tim: 'timur' }[a]).replace(/\btangsel\b/g, 'tangerang selatan').replace(/\bkabupaten\b/g, 'kab').split(/[\s,.]+/).filter(Boolean); let count = 0;
-    document.querySelectorAll('.station-list .option').forEach(el => {
-      const val = el.dataset.value, special = ['Stasiun tidak tercantum', 'Tidak tahu', WIL_OUT].includes(val), on = el.querySelector('input').checked;
-      const low = val.toLocaleLowerCase('id'), match = words.every(w => low.includes(w));
-      const hide = special ? false : wil && text.length < 2 ? !on : !match;
-      el.style.display = hide ? 'none' : ''; if (!hide && !special) count++;
-    });
-    $('#station-empty').hidden = count > 0 || (wil && text.length < 2);
-  };
-  $('#search')?.addEventListener('input', filterList); filterList();
-  document.querySelectorAll('[data-chip]').forEach(b => b.onclick = () => { $('#answer').value = b.dataset.chip; capture(); syncChips(); $('#error').textContent = ''; document.querySelectorAll('[aria-invalid]').forEach(x => x.removeAttribute('aria-invalid')) });
-  const syncChips = () => document.querySelectorAll('[data-chip]').forEach(x => x.classList.toggle('on', x.dataset.chip === ($('#answer')?.value || '').trim()));
-  $('#answer')?.addEventListener('input', syncChips);
-  if (q.type === 'Bulan tahun') {
-    $('#idk').addEventListener('change', e => { if (e.target.checked) { $('#mm').value = ''; $('#yy').value = '' } capture() });
-    ['#mm', '#yy'].forEach(id => $(id).addEventListener('change', () => { if ($(id).value) $('#idk').checked = false; capture() }));
-  }
-  $('#persist').onchange = e => { persist = e.target.checked; write() };
-  $('#clear').onclick = () => $('#confirm-reset').showModal();
-}
-function capture() {
-  if (screen !== 'question') return;
-  const q = current(), old = answers[q.id];
-  if (q.fields) { document.querySelectorAll('[data-field]').forEach(el => answers[el.dataset.field] = el.value) }
-  else if (q.subs) { q.subs.forEach(f => { answers[f.id] = document.querySelector(`input[name="${f.id}"]:checked`)?.value || '' }) }
-  else if (q.type === 'Bulan tahun') { const mm = $('#mm').value, yy = $('#yy').value; answers[q.id] = $('#idk').checked ? 'Tidak ingat' : mm && yy ? `${mm} ${yy}` : '' }
-  else if (q.options.length || isList(q) || q.chipsOnly) { const sel = [...document.querySelectorAll('input[name="answer"]:checked')].map(x => x.value); answers[q.id] = q.type === 'Kotak centang' ? sel : sel[0] || '' }
-  else answers[q.id] = $('#answer')?.value ?? '';
-  if (q.id === 'L03' || q.id === 'L04') answers[q.id + '_other'] = $('#other-text')?.value || '';
-  if (q.id === 'L02' && old && old !== answers.L02) { delete answers.L03; delete answers.L04; delete answers.L03_other; delete answers.L04_other }
-  write();
 }
 function validate(q) {
   if (q.fields) {
@@ -258,25 +221,7 @@ function validate(q) {
   if (q.id === 'B6' && Array.isArray(v) && v.includes('Tidak ada') && v.length > 1) return 'Pilih “Tidak ada” saja, atau hapus centangnya bila memakai moda lain.';
   return '';
 }
-function render() {
-  if (screen === 'home') { hero(); return } if (screen === 'review') { review(); return } if (screen === 'exit') { exit(); return } if (screen === 'done') { done(); return }
-  app.innerHTML = layout(); bindQuestion(); write(); window.scrollTo(0, 0); $('#question-title')?.focus({ preventScroll: true });
-}
 function display(id) { const v = answers[id]; return Array.isArray(v) ? v.join(', ') : (v === undefined || v === '' ? 'Tidak diisi' : String(v)) }
-function review() {
-  const path = activePath(); screen = 'review';
-  const rows = q => q.subs ? q.subs.map(f => `${esc(f.label)}: ${esc(display(f.id))} menit`).join('<br>') : q.fields ? q.fields.map(f => `${esc(f.label)}: ${esc(display(f.id))}${answers[f.id] ? ' ' + esc(f.unit) : ''}`).join('<br>') : esc(display(q.id)) + (answers[q.id + '_other'] ? ' · ' + esc(answers[q.id + '_other']) : '');
-  const label = q => /^S\d$/.test(q.id) ? `Kartu ${section('09').questions.indexOf(q) + 1}` : (q.titleIf && answers.C1 === 'Pernah' ? q.titleIf : q.title);
-  app.innerHTML = `<section class="end"><div class="eyebrow"><i class="dot"></i> Hampir selesai</div><h1>Terima kasih sudah<br><em>berbagi perjalanan.</em></h1><p>Periksa kembali jawaban Anda. Jika ada yang ingin diubah, buka bagian di bawah dan pilih “Ubah jawaban”. Jika sudah sesuai, tekan <b>Kirim jawaban</b>.</p>${ENDPOINT ? '' : '<div class="notice"><b>Mode pratinjau.</b> Alamat penyimpanan belum dipasang, jadi jawaban belum bisa dikirim. Anda tetap bisa mengunduh salinan untuk pemeriksaan.</div>'}<div class="summary-list">${[...new Set(path.map(x => section(x.sid).title))].map(t => { const xs = path.filter(x => section(x.sid).title === t); return `<details><summary>${esc(t)} · ${xs.length} pertanyaan</summary>${xs.map(x => `<div class="answer-row"><b>${esc(label(x.q))}</b><p>${rows(x.q)}</p><button class="quiet edit" data-sid="${x.sid}" data-id="${x.q.id}">Ubah jawaban →</button></div>`).join('')}</details>` }).join('')}</div><form id="send-form"><div class="hp" aria-hidden="true"><label>Website <input name="website" id="website" tabindex="-1" autocomplete="off"></label></div><div class="actions"><button class="primary" type="submit" id="send" ${ENDPOINT ? '' : 'disabled'}>Kirim jawaban <span>→</span></button><button class="secondary" type="button" id="download">Unduh salinan ↓</button></div><p class="error" id="send-error" role="alert"></p></form></section>`;
-  document.querySelectorAll('.edit').forEach(b => b.onclick = () => {
-    const p = path.findIndex(x => x.q.id === b.dataset.id);
-    history = path.slice(0, p).map(x => ({ sid: x.sid, qi: section(x.sid).questions.indexOf(x.q) }));
-    sid = b.dataset.sid; qi = section(sid).questions.findIndex(q => q.id === b.dataset.id); screen = 'question'; completed = false; render();
-  });
-  $('#download').onclick = download;
-  $('#send-form').onsubmit = e => { e.preventDefault(); submit('complete') };
-  window.scrollTo(0, 0);
-}
 function payload(status) {
   const path = activePath(), allowed = new Set(path.flatMap(x => fieldIds(x.q)));
   const clean = {};
@@ -316,23 +261,6 @@ async function sendPending(show) {
   const data = read(PENDING, localStorage); if (!data || !ENDPOINT) return;
   try { await post(data); store(PENDING, null); if (data.status === 'complete') store(SENT, { code: data.code, at: data.submittedAt }); if (show) hero() } catch { if (show) alert('Belum terkirim. Periksa koneksi lalu coba lagi.') }
 }
-function done() {
-  screen = 'done';
-  app.innerHTML = `<section class="end"><div class="eyebrow"><i class="dot"></i> Jawaban terkirim</div><h1>Terima kasih,<br><em>jawaban Anda sudah diterima.</em></h1><p>Kode jawaban Anda:</p><p class="code">${esc(meta.code)}</p><p class="tiny">Simpan kode ini bila ingin menanyakan atau menarik jawaban Anda kepada peneliti.</p><p>Bantu penelitian ini dengan membagikan tautan survei kepada pengguna mobil atau motor di sekitar koridor Velodrome–Manggarai.</p></section>`;
-  answers = {}; history = []; completed = false; store(SESSION, null, sessionStorage); store(KEY, null);
-  window.scrollTo(0, 0);
-}
-function download() {
-  const url = URL.createObjectURL(new Blob([JSON.stringify(payload('preview'), null, 2)], { type: 'application/json' }));
-  const a = document.createElement('a'); a.href = url; a.download = 'jawaban-rute-kita.json'; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
-}
-function exit() {
-  screen = 'exit';
-  app.innerHTML = `<section class="end"><div class="eyebrow">Terima kasih atas waktu Anda</div><h1>Perjalanan Anda<br><em>tetap berarti.</em></h1><p>${answers.A1 === 'Tidak' ? 'Anda memilih untuk tidak mengikuti survei. Tidak perlu melanjutkan pertanyaan.' : 'Terima kasih atas waktunya. Survei ini khusus pengguna mobil atau motor di sekitar jalur LRT Velodrome–Manggarai.'}</p><div class="actions"><button class="primary" id="return">← Ubah jawaban penyaringan</button><button class="secondary" id="clear">Selesai</button></div></section>`;
-  $('#return').onclick = () => { const p = history.pop(); sid = p?.sid || '01'; qi = p?.qi || 0; screen = 'question'; render() };
-  $('#clear').onclick = () => { if (ENDPOINT && meta.code && !meta.exitSent) { meta.exitSent = true; submit('screened_out') } reset() };
-  write();
-}
 function reset() { answers = {}; history = []; persist = false; completed = false; sid = '01'; qi = 0; screen = 'home'; meta = { code: '', startedAt: '', spOrder: null, src: meta.src }; store(KEY, null); store(SESSION, null, sessionStorage); hero() }
 
 $('#privacy').onclick = () => $('#info').showModal(); $('#info .close').onclick = () => $('#info').close();
@@ -346,11 +274,303 @@ document.body.append(confirmDialog);
 $('#cancel-reset').onclick = () => confirmDialog.close();
 $('#do-reset').onclick = () => { confirmDialog.close(); reset(); begin() };
 if (!ENDPOINT) { const b = $('#mode-badge'); if (b) b.innerHTML = '<i></i> Pratinjau · jawaban belum dikirim' }
+
+// ---------- dunia: digambar di canvas, bergerak saat responden menjawab ----------
+const STEP = 270, cv = $('#world'), cx = cv.getContext('2d');
+const acak = n => { const v = Math.sin(n * 127.1 + 11.7) * 43758.5453; return v - Math.floor(v) };
+const dunia = { cam: 0, dari: 0, ke: 0, t0: 0, dur: 950, keluar: 0, keluarKe: 0, lampu: 0, miring: 0, putar: 0, warna: '#ffb629', moda: '', tujuan: '', ujung: 0, w: 0, h: 0 };
+const WARNA = ['#ffb629', '#e2483d', '#2f7fd1', '#f4f6f5', '#3b474c'];
+const halus = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+function kotak(c, x, y, w, h, r, f) { c.fillStyle = f; c.beginPath(); c.roundRect(x, y, w, h, r); c.fill() }
+function bulat(c, x, y, r, f) { c.fillStyle = f; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill() }
+function roda(c, x, r, rot) {
+  bulat(c, x, -r, r, '#182326'); bulat(c, x, -r, r * .56, '#d5dfe0');
+  c.strokeStyle = '#7b8a8e'; c.lineWidth = r * .16; c.beginPath();
+  for (let i = 0; i < 3; i++) { const a = rot + i * Math.PI / 3; c.moveTo(x - Math.cos(a) * r * .5, -r - Math.sin(a) * r * .5); c.lineTo(x + Math.cos(a) * r * .5, -r + Math.sin(a) * r * .5) } c.stroke();
+  bulat(c, x, -r, r * .16, '#182326');
+}
+function gambarMobil(c, warna, rot = 0, tilt = 0) {
+  c.fillStyle = '#0003'; c.beginPath(); c.ellipse(0, 0, 58, 5, 0, 0, 7); c.fill();
+  c.save(); c.translate(0, -12); c.rotate(tilt); c.translate(0, 12);
+  c.fillStyle = warna; c.beginPath(); c.moveTo(-54, -13); c.lineTo(-55, -33); c.quadraticCurveTo(-55, -37, -50, -38); c.lineTo(-45, -55); c.quadraticCurveTo(-43, -61, -37, -61); c.lineTo(10, -61); c.quadraticCurveTo(17, -61, 21, -56); c.lineTo(34, -39); c.lineTo(49, -35); c.quadraticCurveTo(56, -33, 56, -26); c.lineTo(56, -13); c.closePath(); c.fill();
+  c.fillStyle = '#0000001f'; c.fillRect(-54, -20, 110, 7);
+  c.fillStyle = '#27434c'; c.beginPath(); c.moveTo(-41, -40); c.lineTo(-37, -54); c.lineTo(-17, -54); c.lineTo(-17, -40); c.closePath(); c.fill();
+  c.beginPath(); c.moveTo(-12, -40); c.lineTo(-12, -54); c.lineTo(9, -54); c.quadraticCurveTo(13, -54, 16, -50); c.lineTo(25, -40); c.closePath(); c.fill();
+  c.strokeStyle = '#0000002e'; c.lineWidth = 1.5; c.beginPath(); c.moveTo(-14.5, -38); c.lineTo(-14.5, -15); c.moveTo(22, -37); c.lineTo(20, -15); c.stroke();
+  kotak(c, -8, -34, 9, 3, 1.5, '#0000004d'); kotak(c, -36, -34, 9, 3, 1.5, '#0000004d');
+  kotak(c, 48, -33, 8, 8, 3, '#fff3c4'); kotak(c, -55, -34, 5, 9, 2, '#c22f26'); kotak(c, -57, -16, 115, 5, 2.5, '#182326');
+  c.restore(); roda(c, -32, 11, rot); roda(c, 33, 11, rot);
+}
+function gambarMotor(c, warna, rot = 0, tilt = 0) {
+  c.fillStyle = '#0003'; c.beginPath(); c.ellipse(0, 0, 42, 4.5, 0, 0, 7); c.fill();
+  roda(c, -27, 11, rot); roda(c, 29, 11, rot);
+  c.save(); c.translate(-27, -11); c.rotate(tilt * 1.6); c.translate(27, 11);
+  c.strokeStyle = '#4c5a5f'; c.lineWidth = 4; c.lineCap = 'round'; c.beginPath(); c.moveTo(29, -11); c.lineTo(20, -42); c.stroke();
+  c.fillStyle = warna; c.beginPath(); c.moveTo(-40, -30); c.quadraticCurveTo(-38, -36, -28, -36); c.lineTo(-4, -33); c.lineTo(0, -17); c.lineTo(12, -15); c.lineTo(17, -43); c.lineTo(23, -43); c.quadraticCurveTo(29, -27, 24, -13); c.quadraticCurveTo(20, -7, 8, -8); c.lineTo(-14, -9); c.quadraticCurveTo(-18, -22, -30, -23); c.closePath(); c.fill();
+  kotak(c, -35, -40, 34, 6, 3, '#182326'); kotak(c, 20, -42, 7, 7, 3, '#fff3c4'); kotak(c, -43, -33, 5, 5, 2, '#c22f26');
+  c.strokeStyle = '#182326'; c.lineWidth = 3.5; c.beginPath(); c.moveTo(19, -43); c.lineTo(12, -48); c.stroke();
+  c.strokeStyle = '#33505c'; c.lineWidth = 9; c.lineJoin = 'round'; c.beginPath(); c.moveTo(-16, -42); c.lineTo(2, -38); c.lineTo(5, -19); c.stroke();
+  kotak(c, 0, -19, 15, 6, 3, '#182326');
+  c.strokeStyle = '#f7f9f8'; c.lineWidth = 15; c.beginPath(); c.moveTo(-15, -47); c.lineTo(-9, -62); c.stroke();
+  c.strokeStyle = '#dfe7e6'; c.lineWidth = 6; c.beginPath(); c.moveTo(-8, -63); c.lineTo(0, -52); c.lineTo(12, -49); c.stroke();
+  bulat(c, -4, -78, 11.5, warna); c.fillStyle = '#27434c'; c.beginPath(); c.roundRect(-1, -83, 10, 9, 3); c.fill();
+  c.restore();
+}
+const gambarKendaraan = (c, moda, warna, rot, tilt) => (moda === 'Motor' ? gambarMotor : gambarMobil)(c, warna, rot, tilt);
+function gambarKereta(c) {
+  for (let i = 0; i < 3; i++) {
+    const x = i * 92; c.fillStyle = '#fbfdfc'; c.beginPath(); i === 2 ? c.roundRect(x, -27, 92, 27, [3, 20, 4, 3]) : c.roundRect(x, -27, 89, 27, i ? 3 : [12, 3, 3, 3]); c.fill();
+    c.fillStyle = '#e8622c'; c.fillRect(x + 1, -9, i === 2 ? 89 : 87, 4);
+    for (let k = 0; k < 4; k++) kotak(c, x + 8 + k * 20, -21, 14, 9, 2, '#27434c');
+  }
+}
+function jendela(c, x, y, w, h, kol, f, s) { for (let r = 0; r * 13 + 12 < h; r++) for (let k = 0; k < kol; k++) { if (acak(s + r * 9 + k) < .2) continue; c.fillStyle = f; c.fillRect(x + 6 + k * ((w - 12) / kol), y + 7 + r * 13, (w - 12) / kol - 4, 7) } }
+function gambarTujuan(c, jenis) {
+  if (jenis === 'Sekolah atau kuliah') {
+    kotak(c, -80, -62, 160, 62, 2, '#f7e3b5'); c.fillStyle = '#b5452f'; c.beginPath(); c.moveTo(-90, -62); c.lineTo(0, -94); c.lineTo(90, -62); c.closePath(); c.fill(); jendela(c, -76, -56, 62, 40, 3, '#3b6471', 3); jendela(c, 14, -56, 62, 40, 3, '#3b6471', 8); kotak(c, -13, -34, 26, 34, 2, '#6b4630');
+    c.fillStyle = '#7b8a8e'; c.fillRect(-1.5, -122, 3, 30); c.fillStyle = '#d8352b'; c.fillRect(1.5, -122, 24, 8); c.fillStyle = '#fff'; c.fillRect(1.5, -114, 24, 8);
+  } else if (jenis === 'Urusan bisnis') {
+    ['#e98b6d', '#f6f1e2', '#6fae9f'].forEach((f, i) => { const x = -84 + i * 57; kotak(c, x, -88, 55, 88, 2, f); jendela(c, x, -84, 55, 42, 3, '#3b6471', i * 5); c.fillStyle = i % 2 ? '#0d6b4b' : '#ffb629'; c.fillRect(x, -36, 55, 9); kotak(c, x + 8, -26, 39, 26, 1, '#33505c') });
+  } else if (jenis && jenis.startsWith('Lainnya')) {
+    kotak(c, -92, -58, 184, 58, 4, '#f6f1e2'); kotak(c, -34, -80, 68, 80, 6, '#e8622c'); kotak(c, -24, -30, 48, 30, 2, '#27434c'); for (let i = 0; i < 3; i++) { kotak(c, -84 + i * 17, -40, 13, 26, 2, '#7dbac0'); kotak(c, 38 + i * 17, -40, 13, 26, 2, '#7dbac0') } kotak(c, -18, -68, 36, 22, 4, '#fff'); c.strokeStyle = '#e8622c'; c.lineWidth = 3; c.beginPath(); c.arc(0, -60, 7, 0, Math.PI); c.stroke();
+  } else {
+    kotak(c, -66, -112, 62, 112, 3, '#4f8f9b'); jendela(c, -66, -110, 62, 104, 4, '#cdeaec', 2); kotak(c, 0, -84, 66, 84, 3, '#f6f1e2'); jendela(c, 0, -82, 66, 60, 4, '#3b6471', 6); kotak(c, 18, -22, 30, 22, 2, '#27434c');
+  }
+}
+function gambarRumah(c, pintu) {
+  kotak(c, -72, -92, 262, 92, 3, '#f7ead0'); c.fillStyle = '#c2543a'; c.beginPath(); c.moveTo(-86, -90); c.lineTo(-60, -120); c.lineTo(176, -120); c.lineTo(204, -90); c.closePath(); c.fill();
+  kotak(c, -62, -84, 242, 84, 2, '#4b5d63'); c.fillStyle = '#3c4c52'; c.fillRect(-62, -8, 242, 8);
+}
+function lampuJalan(c, n) {
+  c.fillStyle = '#55666b'; c.fillRect(-2.5, -66, 5, 66); kotak(c, -11, -112, 22, 52, 6, '#182326');
+  ['#e2483d', '#ffb629', '#38b46c'].forEach((f, i) => bulat(c, 0, -102 + i * 17, 6, (n === 0 && i === 0) || (n > 0 && n < 3 && i === 1) || (n >= 3 && i === 2) ? f : '#46565b'));
+}
+function pohon(c, s) { c.fillStyle = '#7a5a43'; c.fillRect(-3, -20, 6, 20); const f = s > .5 ? '#3e9465' : '#58aa66'; bulat(c, 0, -36, 18 + s * 5, f); bulat(c, -12, -27, 12, f); bulat(c, 13, -28, 12, f) }
+function ukur() { const r = $('#scene').getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2); dunia.w = r.width; dunia.h = r.height; const W = Math.round(r.width * d), H = Math.round(r.height * d); if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H } cx.setTransform(d, 0, 0, d, 0, 0) }
+const posisiX = () => Math.min(dunia.w * .3, 420);
+function gambar(t) {
+  const { w, h, cam } = dunia, c = cx, G = h - 30, vx = posisiX();
+  const lapis = (laju, lebar, fn) => { const o = cam * laju, a = Math.floor((o - lebar) / lebar), b = Math.ceil((o + w) / lebar); for (let i = a; i <= b; i++) { c.save(); fn(i, i * lebar - o); c.restore() } };
+  const g = c.createLinearGradient(0, 0, 0, G); g.addColorStop(0, '#a9dbe4'); g.addColorStop(1, '#eef6e6'); c.fillStyle = g; c.fillRect(0, 0, w, h);
+  bulat(c, w * .82 - cam * .01, 92, 30, '#ffd65c');
+  const geser = paused ? 0 : t * .006;
+  for (let i = 0; i < 6; i++) { const L = w + 260, x = ((i * 290 + acak(i) * 120 + geser - cam * .04) % L + L) % L - 130, y = 60 + acak(i + 4) * 70; c.fillStyle = '#ffffffd9'; c.beginPath(); c.roundRect(x, y, 92, 15, 8); c.roundRect(x + 20, y - 11, 44, 24, 12); c.fill() }
+  lapis(.12, 74, (i, x) => { const H = 60 + acak(i) * 78; kotak(c, x, G - 22 - H, 62, H + 22, 2, '#a3d0d4'); if (((i % 17) + 17) % 17 === 5) { c.fillStyle = '#8fc0c5'; c.beginPath(); c.moveTo(x + 64, G - 20); c.lineTo(x + 68, G - 150); c.lineTo(x + 74, G - 150); c.lineTo(x + 78, G - 20); c.fill(); c.beginPath(); c.moveTo(x + 58, G - 140); c.lineTo(x + 84, G - 140); c.lineTo(x + 77, G - 152); c.lineTo(x + 65, G - 152); c.fill(); bulat(c, x + 71, G - 158, 6, '#ffc83d') } });
+  // jalur layang dan kereta
+  const dek = G - 74; lapis(.55, 150, (i, x) => { c.fillStyle = '#93a5a9'; c.fillRect(x + 66, dek, 15, G - dek); c.beginPath(); c.moveTo(x + 46, dek + 8); c.lineTo(x + 101, dek + 8); c.lineTo(x + 82, dek + 22); c.lineTo(x + 65, dek + 22); c.fill() });
+  const PJ = Math.max(w + 900, 1500), kx = ((paused ? w * .5 : t * .085) - cam * .15) % PJ; c.save(); c.translate((kx + PJ) % PJ - 320, dek - 1); gambarKereta(c); c.restore();
+  c.fillStyle = '#a9babd'; c.fillRect(0, dek, w, 9); c.fillStyle = '#8799a0'; c.fillRect(0, dek + 7, w, 3);
+  // ruko
+  lapis(.78, 96, (i, x) => { if (x + cam * .78 < 250 - cam * .0 && cam < 60) { /* ruang untuk rumah */ } const s = acak(i + 50); if (s < .34) return; const H = 34 + s * 26, f = ['#f2b880', '#f6f1e2', '#e98b6d', '#85bfae'][Math.floor(acak(i + 9) * 4)]; kotak(c, x, G - 8 - H, 86, H + 8, 2, f); jendela(c, x, G - 8 - H, 86, H - 18, 4, '#33505c', i); c.fillStyle = s > .7 ? '#0d6b4b' : '#c2543a'; c.fillRect(x - 2, G - 30, 90, 7); kotak(c, x + 10, G - 23, 28, 23, 1, '#33505c'); kotak(c, x + 46, G - 23, 28, 17, 1, '#cfe6e6') });
+  // trotoar
+  c.fillStyle = '#c9d3cf'; c.fillRect(0, G - 9, w, 10); c.fillStyle = '#a9b6b2'; c.fillRect(0, G, w, 2);
+  lapis(1, 135, (i, x) => { const wx = i * 135; if (wx < vx + 330 || Math.abs(wx - dunia.ujung - vx - 150) < 180) return; c.translate(x, G - 7); const s = acak(i + 80); if (s < .62) pohon(c, s); else if (s < .85) { c.fillStyle = '#55666b'; c.fillRect(-2, -88, 4, 88); c.fillRect(-2, -88, 24, 3); kotak(c, 12, -87, 15, 5, 2, '#ffe9a8') } else { kotak(c, -24, -30, 48, 22, 3, '#e8622c'); c.fillStyle = '#27434c'; c.fillRect(-20, -26, 40, 9); c.fillStyle = '#fff'; c.beginPath(); c.moveTo(-32, -46); c.lineTo(32, -46); c.lineTo(26, -34); c.lineTo(-26, -34); c.fill(); c.fillStyle = '#55666b'; c.fillRect(-22, -36, 2, 8); c.fillRect(20, -36, 2, 8); bulat(c, -14, -5, 6, '#182326'); bulat(c, 14, -5, 6, '#182326') } });
+  if (vx - cam > -330) { c.save(); c.translate(vx - cam, G - 4); gambarRumah(c); c.restore(); c.save(); c.translate(vx + 222 - cam, G - 4); lampuJalan(c, dunia.lampu); c.restore() }
+  if (dunia.ujung > 0 && dunia.ujung - cam < w) { c.save(); c.translate(vx + dunia.ujung - cam + 165, G - 6); gambarTujuan(c, dunia.tujuan); c.restore() }
+  // aspal dan patok
+  c.fillStyle = '#2b383d'; c.fillRect(0, G + 2, w, h - G); c.fillStyle = '#dfe7e6'; lapis(1, 74, (i, x) => c.fillRect(x, G + 20, 36, 3));
+  const A = Math.max(0, Math.floor((cam - vx - 60) / STEP)); for (let k = Math.max(1, A); k * STEP < cam + w && k * STEP < dunia.ujung; k++) { const x = vx + k * STEP + 92 - cam; kotak(c, x - 9, G - 25, 18, 23, [7, 7, 1, 1], '#fff'); c.fillStyle = '#e2483d'; c.beginPath(); c.roundRect(x - 9, G - 25, 18, 7, [7, 7, 0, 0]); c.fill(); c.fillStyle = '#182326'; c.font = '800 10px Overpass, sans-serif'; c.textAlign = 'center'; c.fillText(k, x, G - 8) }
+  // kendaraan
+  const out = dunia.keluar, slot = { Mobil: 0, Motor: 118 };
+  for (const m of ['Mobil', 'Motor']) { const milik = m === dunia.moda; if (milik && (out > 0 || cam > 0)) continue; const x = vx + slot[m] - cam; if (x < -120) continue; c.save(); c.translate(x, G - 5); gambarKendaraan(c, m, milik || !dunia.moda ? dunia.warna : '#b9c5c7', 0, 0); c.restore() }
+  if (dunia.moda && (out > 0 || cam > 0)) { const x = vx + slot[dunia.moda] * (1 - out), goyang = paused ? 0 : Math.sin(t * .012) * .5; c.save(); c.translate(x, G - 5 + 13 * out + goyang * .6); c.scale(1 + .1 * out, 1 + .1 * out); gambarKendaraan(c, dunia.moda, dunia.warna, dunia.putar, dunia.miring); c.restore() }
+}
+let terakhir = 0;
+function bingkai(t) {
+  const d = dunia, dt = Math.min(50, t - terakhir); terakhir = t;
+  if (!document.hidden) {
+    const lama = d.cam;
+    if (paused) { d.cam = d.ke; d.keluar = d.keluarKe }
+    else { const p = Math.min(1, (t - d.t0) / d.dur); d.cam = d.dari + (d.ke - d.dari) * halus(p); d.keluar += (d.keluarKe - d.keluar) * Math.min(1, dt * .008); if (Math.abs(d.keluarKe - d.keluar) < .004) d.keluar = d.keluarKe }
+    const v = d.cam - lama; d.putar += v / 12; const akh = Math.max(-.05, Math.min(.05, ((d.v || 0) - v) * .012)); d.miring += (akh - d.miring) * .2; d.v = v;
+    ukur(); gambar(t);
+  }
+  requestAnimationFrame(bingkai);
+}
+function maju(ke, dur = 950) { const d = dunia; if (ke === d.ke) return; d.dari = d.cam; d.ke = ke; d.t0 = performance.now(); d.dur = dur }
+function arahkan() {
+  const d = dunia; d.moda = answers.B1 || ''; d.tujuan = answers.B2 || ''; d.warna = meta.warna || d.warna;
+  document.body.classList.toggle('awal', screen === 'home'); document.body.classList.toggle('sp', screen === 'question' && /^S\d$/.test(current().id));
+  if (!schema || screen === 'home' || screen === 'exit') { d.keluarKe = 0; d.lampu = 0; if (screen === 'home') d.moda = ''; maju(0, 700); return }
+  const path = activePath(), b = path.findIndex(x => x.q.id === 'B1'), n = path.length; d.ujung = Math.max(1, n - b) * STEP;
+  if (screen === 'question') { const i = path.findIndex(x => x.q.id === current().id); d.lampu = Math.min(3, i); d.keluarKe = i > b && b >= 0 ? 1 : 0; maju(b >= 0 ? Math.max(0, i - b) * STEP : 0) } else { d.lampu = 3; d.keluarKe = 1; maju(d.ujung, 1500) }
+}
+
+// ---------- tampilan permainan (mesin survei, data, dan kiriman tidak berubah) ----------
+const NAMA_BAGIAN = { '01': 'Berangkat', '02': 'Berangkat', '03': 'Berangkat', '04': 'Perjalanan Anda', '05': 'LRT dan stasiun', '06': 'Tentang Anda', '09': 'Sembilan kondisi LRT', '10': 'Hampir sampai' };
+let sibuk = false, tampilSejak = 0, posLama = -1;
+const lamaAnim = ms => paused ? 0 : ms;
+function rambu(tab, judul, panjang, dir) {
+  const s = $('#scene'), lama = s.querySelector('.gantry:not(.keluar)');
+  s.querySelectorAll('.gantry.keluar').forEach(x => x.remove());
+  if (lama) { if (dir && !paused) { lama.className = 'gantry keluar' + (dir < 0 ? ' balik' : ''); lama.removeAttribute('aria-live'); lama.setAttribute('aria-hidden', 'true'); lama.querySelector('#question-title')?.removeAttribute('id'); setTimeout(() => lama.remove(), 520) } else lama.remove() }
+  const g = document.createElement('div'); g.className = 'gantry' + (dir ? ' masuk' + (dir < 0 ? ' balik' : '') : '');
+  g.innerHTML = `${tab ? `<div class="tab"><span>${tab}</span></div>` : ''}<div class="board ${panjang ? 'long' : ''}" ${tab ? '' : 'style="border-radius:10px"'}><h2 id="question-title" tabindex="-1">${judul}</h2></div>`;
+  s.append(g);
+}
+const bar = p => { $('#maju i').style.width = Math.round(p * 100) + '%' };
+function hero() {
+  screen = 'home'; posLama = -1; sibuk = false;
+  const sent = read(SENT, localStorage), pending = read(PENDING, localStorage), lanjut = !sent && Object.keys(answers).length > 0;
+  rambu('', 'Perjalanan Anda hari ini', false, 0); bar(0);
+  app.innerHTML = `${sent ? `<div class="kotakinfo">Jawaban dari perangkat ini sudah terkirim. Kode Anda <span class="kode">${esc(sent.code)}</span>.<br><button class="ghost" id="again">Isi untuk orang lain</button></div>` : ''}${pending ? '<div class="kotakinfo">Ada jawaban yang belum terkirim. <button class="ghost" id="retry-pending">Kirim sekarang</button></div>' : ''}
+  <p class="lead">Halo, saya Khoirul, mahasiswa Teknik Sipil Universitas Mercu Buana. Jalankan kendaraan Anda dari rumah sampai tujuan sambil menjawab pertanyaan untuk skripsi saya. Sekitar 5 menit, dan ada kartu perjalanan untuk Anda di akhir.</p>
+  <div class="${sent ? 'hidden' : ''}">${lanjut ? '<button class="go penuh" id="resume">Lanjutkan perjalanan</button><button class="ghost" id="start">Mulai dari awal</button>' : '<button class="go penuh" id="start">Berangkat</button>'}</div>
+  <p class="syarat">Untuk pengguna mobil atau motor yang rutin lewat atau dekat jalur LRT Velodrome–Manggarai, termasuk yang sekarang sudah naik LRT. Tanpa nama dan nomor HP. Tidak ada jawaban benar atau salah.</p>`;
+  $('#start').onclick = () => { if (Object.keys(answers).length) $('#confirm-reset').showModal(); else begin() };
+  $('#resume')?.addEventListener('click', () => { screen = completed ? 'review' : sid === '11' ? 'exit' : 'question'; render() });
+  $('#again')?.addEventListener('click', () => { store(SENT, null); reset() });
+  $('#retry-pending')?.addEventListener('click', () => sendPending(true));
+  arahkan(); window.scrollTo(0, 0);
+}
+const plat = (o, i, v, isi = '', kls = '') => `<button type="button" class="opt ${kls} ${v === o ? 'on' : ''}" style="--i:${i}" data-v="${esc(o)}" aria-pressed="${v === o}">${isi || esc(o)}</button>`;
+const pip = (isi, bisa = 0) => `<span class="hari" aria-hidden="true">${[0,1,2,3,4,5,6].map(k => `<i class="${k < isi ? 'isi' : k < isi + bisa ? 'bisa' : ''}"></i>`).join('')}</span>`;
+const HARI = { 'Baru mencoba': [0, 0], '1–2 hari': [1, 1], '3–4 hari': [3, 1], '5 hari atau lebih': [5, 2] };
+const KURSI = [['D1', 'Usia'], ['D2', 'Kelamin'], ['D3', 'Pendidikan'], ['D4', 'Pekerjaan'], ['D5', 'Pendapatan'], ['D6', 'Tinggal'], ['D7', 'Mobil'], ['D8', 'Motor']];
+const ringkas = s => String(s).replace(' atau mahasiswa', '/mahasiswa').replace('ASN, BUMN, atau BUMD', 'ASN/BUMN/D').replace('Kurang dari ', '< ').replace(' atau lebih', '+').replace('Lebih dari 3', '> 3').replace(' tahun', '').replace('SMP atau SMA', 'SMP/SMA').replace('S2 atau S3', 'S2/S3').replace('Jakarta lainnya', 'Jakarta lain');
+function isiSoal(q) {
+  const v = answers[q.id], ops = optionsOf(q), biasa = k => `<div class="opts ${k || ''}" role="group" aria-labelledby="question-title">${ops.map((o, i) => plat(o, i, v)).join('')}</div>`;
+  if (/^A\d$/.test(q.id) || q.id === 'C1') return `<div class="opts dua" role="group" aria-labelledby="question-title">${ops.map((o, i) => plat(o, i, v, '', 'tengah')).join('')}</div>`;
+  if (q.id === 'B1') return `<div class="opts dua" role="group" aria-labelledby="question-title">${ops.map((o, i) => plat(o, i, v, `<canvas data-moda="${o}"></canvas><span>${o}</span>`, 'gambar')).join('')}</div><div class="swatch"><span>Warna kendaraan, bebas pilih</span>${WARNA.map((w, i) => `<button type="button" data-warna="${w}" style="--c:${w}" class="${dunia.warna === w ? 'on' : ''}" aria-label="Warna ${['kuning','merah','biru','putih','hitam'][i]}"></button>`).join('')}</div>`;
+  if (q.id === 'B2') return `<div class="opts dua" role="group" aria-labelledby="question-title">${ops.map((o, i) => plat(o, i, v, `<canvas data-tujuan="${esc(o)}"></canvas><span>${esc(o)}</span>`, 'gambar')).join('')}</div>`;
+  if (q.id === 'B3' || q.id === 'C7') return `<div class="opts" role="group" aria-labelledby="question-title">${ops.map((o, i) => plat(o, i, v, `<span>${esc(o)}</span>${pip(...(HARI[o] || [0, 0]))}`)).join('')}</div>`;
+  if (q.id === 'B4') return `<div class="dasbor"><svg viewBox="0 0 150 88" aria-hidden="true"><path d="M12 80a63 63 0 0 1 126 0" fill="none" stroke="#46565b" stroke-width="10" stroke-linecap="round"/>${ops.map((o, i) => { const a = Math.PI * (1 - i / (ops.length - 1)); return `<circle cx="${75 + Math.cos(a) * 63}" cy="${80 - Math.sin(a) * 63}" r="3.2" fill="#fff"/>` }).join('')}<g class="jarum"><path d="M72 80 75 26l3 54z" fill="#ffb629"/></g><circle cx="75" cy="80" r="8" fill="#fff"/></svg><div class="angka"><span id="angka">…</span><small>sekali jalan</small></div></div><div class="opts dua rapat" role="group" aria-labelledby="question-title">${ops.map((o, i) => plat(o, i, v, '', 'tengah')).join('')}</div>`;
+  if (q.id === 'B5') return `<div class="dasbor"><div class="angka" style="text-align:center"><span id="angka">Rp…</span><small>bensin dan parkir, sekali jalan</small></div></div><div class="opts dua rapat" role="group" aria-labelledby="question-title">${ops.map((o, i) => plat(o, i, v, '', 'tengah' + (i === ops.length - 1 && ops.length % 2 ? ' lebar' : ''))).join('')}</div>`;
+  if (q.id === 'B6') return `<div class="opts" role="group" aria-labelledby="question-title">${ops.map((o, i) => { const on = Array.isArray(v) && v.includes(o); return `<button type="button" class="opt ${on ? 'on' : ''}" style="--i:${i}" data-v="${esc(o)}" aria-pressed="${on}"><span class="kotak" aria-hidden="true">${on ? '✓' : ''}</span>${esc(o)}</button>` }).join('')}</div>`;
+  if (q.id === 'C2' || q.id === 'C4') { const N = 'Tidak ada yang dekat', st = ops.filter(o => o !== N), bnyk = st.map((_, i) => i ? 1 : 5); return `<div class="jalur" role="group" aria-labelledby="question-title">${st.map((o, i) => plat(o, i, v, `<span class="rel" aria-hidden="true">${Array.from({ length: bnyk[i] }, (_, k) => { const n = bnyk[i], u = i === 0 ? k / n * 100 : i === st.length - 1 ? 100 : 50; return `<b class="${i ? '' : 'kecil'}" style="top:${u}%"></b>` }).join('')}</span>${esc(o)}`, i === st.length - 1 ? 'ujung' : '')).join('')}</div>${ops.includes(N) ? `<div class="opts" style="margin-top:12px">${plat(N, 4, v, '', 'redup tengah')}</div>` : ''}` }
+  if (q.id === 'C3' || q.id === 'C5') return `<div class="opts" role="group" aria-labelledby="question-title">${ops.map((o, i) => plat(o, i, v, `<span>${esc(o)}</span><span class="jarak" aria-hidden="true" style="--w:${[14, 38, 68, 100][i]}%"><i></i></span>`)).join('')}</div>`;
+  if (q.subs) return q.subs.map(f => `<fieldset class="baris"><legend>${esc(f.label)} (menit)</legend><div class="opts">${f.options.map((o, i) => `<button type="button" class="opt ${answers[f.id] === o ? 'on' : ''}" style="--i:${i}" data-sub="${f.id}" data-v="${esc(o)}" aria-pressed="${answers[f.id] === o}">${esc(o).replace('Lebih dari', 'Lebih')}</button>`).join('')}</div></fieldset>`).join('');
+  if (/^D\d$/.test(q.id)) return `<div class="penumpang" aria-hidden="true">${KURSI.map(([id, l]) => `<div data-k="${id}"><span>${l}</span><b>${answers[id] ? esc(ringkas(answers[id])) : ''}</b></div>`).join('')}</div>${biasa('rapat ' + (q.id === 'D7' || q.id === 'D8' ? 'tiga angka' : q.id === 'D2' ? 'dua' : ''))}`;
+  if (q.type === 'Paragraf') return `<textarea id="answer" aria-labelledby="question-title" maxlength="1000" placeholder="Tulis jika ada">${esc(v || '')}</textarea>`;
+  return biasa();
+}
+function isiKartu(q) {
+  const [x1, x2, x3] = scenarios[Number(q.id.slice(1)) - 1], cards = section('09').questions, pos = cards.indexOf(q), m = answers.B1 || 'Kendaraan', v = answers[q.id], sisa = 8 - pos;
+  return `<p class="petunjuk">Kartu ${pos + 1} dari 9, kondisi pengandaian. Geser kartunya atau ketuk jawaban.</p>
+  <div class="dek ${sisa === 0 ? 'sisa0' : sisa === 1 ? 'sisa1' : ''}"><div class="kartu" id="kartu">
+  <section class="sisi pribadi"><canvas data-sisi="${m}" aria-hidden="true"></canvas><h3>${m} Anda<small>dari jawaban tadi</small></h3><dl><div><dt>Waktu sekali jalan</dt><dd>${esc(answers.B4 || '')}</dd></div><div><dt>Bensin dan parkir</dt><dd>${esc(answers.B5 || '')}</dd></div></dl><span class="cap tidak" aria-hidden="true">Tidak</span></section>
+  <section class="sisi lrt"><canvas data-sisi="LRT" aria-hidden="true"></canvas><h3>LRT<small>kondisi kartu ini</small></h3><dl><div><dt>Dari asal ke stasiun</dt><dd>${x3} menit</dd></div><div><dt>Di dalam kereta</dt><dd>${x1} menit</dd></div><div><dt>Tarif satu perjalanan</dt><dd>Rp${money(x2)}</dd></div><div><dt>Kereta datang tiap</dt><dd>${HEADWAY} menit</dd></div></dl><span class="cap ya" aria-hidden="true">Ya</span></section></div></div>
+  <div class="putus" role="group" aria-labelledby="question-title"><button type="button" class="opt pribadi ${v === 'Tidak' ? 'on' : ''}" data-v="Tidak" aria-pressed="${v === 'Tidak'}">Tidak<small>tetap ${m.toLowerCase()}</small></button><button type="button" class="opt lrt ${v === 'Ya' ? 'on' : ''}" data-v="Ya" aria-pressed="${v === 'Ya'}">Ya<small>naik LRT</small></button></div>
+  <p class="petunjuk" style="margin:12px 0 0">Bagian perjalanan lain dianggap sama.</p>`;
+}
+function render() {
+  if (screen === 'home') { hero(); return } if (screen === 'review') { review(); return } if (screen === 'exit') { exit(); return } if (screen === 'done') { done(); return }
+  const q = current(), path = activePath(), pos = path.findIndex(x => x.q.id === q.id), sp = /^S\d$/.test(q.id), dir = posLama < 0 ? 1 : Math.sign(pos - posLama); posLama = pos; sibuk = false; tampilSejak = performance.now();
+  const judul = q.titleIf && answers.C1 === 'Pernah' ? q.titleIf : q.title, v = answers[q.id], manual = !!q.subs || q.type === 'Kotak centang' || q.type === 'Paragraf';
+  const terjawab = !manual && v !== undefined && v !== '', ket = qi === 0 ? (sid === '01' ? section().description.replace(/^Halo, saya Khoirul Anam.*?Buana\. /, '') : section().description) : '';
+  rambu(`${NAMA_BAGIAN[sid]}, ${pos + 1} dari ${path.length}`, esc(judul), judul.length > 44, dir); bar((pos + 1) / path.length);
+  app.innerHTML = `<form id="question-form" novalidate>${ket ? `<p class="note">${esc(ket)}</p>` : ''}${q.description && !sp ? `<p class="note">${esc(q.description)}</p>` : ''}${sp ? isiKartu(q) : isiSoal(q)}<p class="err" id="error" role="alert"></p>
+  <nav aria-label="Navigasi pertanyaan"><button class="ghost" type="button" id="back">Kembali</button>${manual || terjawab ? `<button class="go" type="submit">${q.type === 'Paragraf' ? 'Sampai tujuan' : 'Lanjut'}</button>` : ''}</nav></form>
+  <div class="kecil"><label><input type="checkbox" id="persist" ${persist ? 'checked' : ''}> Simpan di perangkat ini</label><button class="ghost" id="clear">Mulai ulang</button></div>`;
+  arahkan(); pasang(q, sp); write(); window.scrollTo(0, 0); $('#scene .gantry:not(.keluar) #question-title')?.focus({ preventScroll: true });
+}
+function lanjut(q) { const e = validate(q); if (e) { sibuk = false; $('#error').textContent = e; return } next() }
+function pilih(q, o, el, jeda) {
+  if (sibuk) return; sibuk = true; answers[q.id] = o; write(); navigator.vibrate?.(12);
+  app.querySelectorAll('[data-v]').forEach(b => { const on = b === el; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on) });
+  if (q.id === 'B1') { dunia.moda = o; } if (q.id === 'B2') dunia.tujuan = o;
+  if (q.id === 'B4' || q.id === 'B5') ukurDasbor(q, o, true);
+  const k = app.querySelector(`[data-k="${q.id}"]`); if (k) { k.classList.add('baru'); k.querySelector('b').textContent = ringkas(o) }
+  setTimeout(() => lanjut(q), lamaAnim(jeda));
+}
+function ukurDasbor(q, o, anim) {
+  const el = $('#angka'); if (!el || !o) return; const i = q.options.indexOf(o), jr = app.querySelector('.jarum'); if (jr) jr.style.setProperty('--a', (-90 + 180 * i / (q.options.length - 1)) + 'deg');
+  const akhir = Number(o.replace(/\D/g, '')), rp = q.id === 'B5', tulis = n => el.textContent = rp ? (o.startsWith('Lebih') && n === akhir ? '> ' : '') + 'Rp' + money(n) : (o.startsWith('Lebih') && n === akhir ? '> ' : '') + n + ' menit';
+  if (!anim || paused) { tulis(akhir); return } const t0 = performance.now(); (function f(t) { const p = Math.min(1, Math.max(0, (t - t0) / 450)), s = rp ? 1000 : 1; tulis(p === 1 ? akhir : Math.round(akhir * p / s) * s); if (p < 1 && el.isConnected) requestAnimationFrame(f) })(t0);
+}
+function kanvasKecil() {
+  app.querySelectorAll('canvas[data-moda],canvas[data-tujuan]').forEach(k => { const r = k.parentElement.clientWidth - 16, d = Math.min(devicePixelRatio || 1, 2); k.width = r * d; k.height = 84 * d; const c = k.getContext('2d'); c.scale(d, d); c.translate(r / 2, 80); if (k.dataset.moda) { c.scale(.88, .88); gambarKendaraan(c, k.dataset.moda, dunia.warna, .4, 0) } else { c.scale(.66, .66); gambarTujuan(c, k.dataset.tujuan) } });
+}
+function kanvasSisi() {
+  app.querySelectorAll('canvas[data-sisi]').forEach(k => { const w = k.clientWidth, h = k.clientHeight, d = Math.min(devicePixelRatio || 1, 2); k.width = w * d; k.height = h * d; const c = k.getContext('2d'); c.scale(d, d); c.save(); c.translate(w / 2, h - 7);
+    if (k.dataset.sisi === 'LRT') { c.fillStyle = '#93a5a9'; c.fillRect(-w, -4, w * 2, 5); c.translate(-92 * 1.55 - 24, -4); c.scale(1.55, 1.55); gambarKereta(c) } else { c.fillStyle = '#2b383d'; c.fillRect(-w, -3, w * 2, 10); const z = k.dataset.sisi === 'Motor' ? Math.min(.6, (h - 10) / 92) : Math.min(.86, (h - 10) / 64); c.scale(z, z); gambarKendaraan(c, k.dataset.sisi, dunia.warna, .4, 0) } c.restore() });
+}
+function pasang(q, sp) {
+  $('#back').onclick = () => { if (sibuk) return; capture(); if (history.length) { const p = history.pop(); sid = p.sid; qi = p.qi; screen = 'question'; render() } else hero() };
+  $('#question-form').onsubmit = e => { e.preventDefault(); if (sibuk) return; capture(); lanjut(q) };
+  $('#persist').onchange = e => { persist = e.target.checked; write() }; $('#clear').onclick = () => $('#confirm-reset').showModal();
+  kanvasKecil();
+  app.querySelectorAll('[data-warna]').forEach(b => b.onclick = () => { dunia.warna = meta.warna = b.dataset.warna; app.querySelectorAll('[data-warna]').forEach(x => x.classList.toggle('on', x === b)); kanvasKecil(); write() });
+  if (q.id === 'B4' || q.id === 'B5') ukurDasbor(q, answers[q.id], false);
+  if (sp) { kanvasSisi(); geserKartu(q); return }
+  app.querySelectorAll('[data-v]').forEach(b => b.onclick = () => {
+    const o = b.dataset.v;
+    if (b.dataset.sub) { answers[b.dataset.sub] = o; app.querySelectorAll(`[data-sub="${b.dataset.sub}"]`).forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b) }); $('#error').textContent = ''; write(); return }
+    if (q.type === 'Kotak centang') {
+      let a = Array.isArray(answers[q.id]) ? answers[q.id].slice() : []; const N = 'Tidak ada';
+      if (a.includes(o)) a = a.filter(x => x !== o); else a = o === N ? [N] : [...a.filter(x => x !== N), o];
+      answers[q.id] = q.options.filter(x => a.includes(x)); app.querySelectorAll('[data-v]').forEach(x => { const on = a.includes(x.dataset.v); x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); x.querySelector('.kotak').textContent = on ? '✓' : '' }); $('#error').textContent = ''; write(); return
+    }
+    pilih(q, o, b, q.id === 'B4' || q.id === 'B5' ? 750 : q.id === 'B1' ? 420 : /^D/.test(q.id) ? 420 : 280);
+  });
+}
+function geserKartu(q) {
+  const k = $('#kartu'), btn = o => app.querySelector(`.putus [data-v="${o}"]`); let x0 = null, dx = 0;
+  const atur = d => { k.style.setProperty('--dx', d + 'px'); k.style.setProperty('--r', d / 26 + 'deg'); k.style.setProperty('--ya', Math.max(0, Math.min(1, d / 80))); k.style.setProperty('--td', Math.max(0, Math.min(1, -d / 80))); btn('Ya').classList.toggle('arah', d > 85); btn('Tidak').classList.toggle('arah', d < -85) };
+  const jawab = o => { if (sibuk || performance.now() - tampilSejak < 500) { atur(0); return } k.classList.add('lepas'); atur((o === 'Ya' ? 1 : -1) * (innerWidth * .6 + 240)); pilih(q, o, btn(o), 330) };
+  k.onpointerdown = e => { if (sibuk) return; x0 = e.clientX; dx = 0; k.classList.remove('kembali'); k.setPointerCapture(e.pointerId) };
+  k.onpointermove = e => { if (x0 === null) return; dx = e.clientX - x0; atur(dx) };
+  k.onpointerup = k.onpointercancel = e => { if (x0 === null) return; x0 = null; if (e.type === 'pointerup' && Math.abs(dx) > 85) jawab(dx > 0 ? 'Ya' : 'Tidak'); if (!sibuk) { k.classList.add('kembali'); atur(0) } };
+  ['Ya', 'Tidak'].forEach(o => btn(o).onclick = () => jawab(o));
+}
+function capture() { if (screen === 'question' && current().type === 'Paragraf') { answers[current().id] = $('#answer')?.value ?? ''; } if (screen === 'question') write() }
+function review() {
+  const path = activePath(); screen = 'review'; sibuk = false; posLama = path.length;
+  const rows = q => q.subs ? q.subs.map(f => `${esc(f.label)}: ${esc(display(f.id))} menit`).join('<br>') : esc(display(q.id)), label = q => /^S\d$/.test(q.id) ? `Kartu ${section('09').questions.indexOf(q) + 1}` : (q.titleIf && answers.C1 === 'Pernah' ? q.titleIf : q.title);
+  rambu('Tujuan', 'Anda sudah sampai', false, 1); bar(1); arahkan();
+  app.innerHTML = `<p class="lead">Terima kasih. Tekan Kirim supaya jawaban Anda masuk ke penelitian, lalu kartu perjalanan Anda dicetak.</p><form id="send-form"><div class="hp" aria-hidden="true"><label>Website <input name="website" id="website" tabindex="-1" autocomplete="off"></label></div><button class="go penuh" type="submit" id="send">Kirim jawaban</button><p class="err" id="send-error" role="alert"></p></form>
+  <h2 style="font-size:18px;margin:26px 0 10px">Periksa jawaban</h2>${[...new Set(path.map(x => section(x.sid).title))].map(t => { const xs = path.filter(x => section(x.sid).title === t); return `<details><summary>${esc(t)} (${xs.length})</summary>${xs.map(x => `<div class="jawab"><span>${esc(label(x.q))}</span><b>${rows(x.q)}</b><button type="button" class="edit" data-sid="${x.sid}" data-id="${x.q.id}">Ubah</button></div>`).join('')}</details>` }).join('')}`;
+  document.querySelectorAll('.edit').forEach(b => b.onclick = () => { const p = path.findIndex(x => x.q.id === b.dataset.id); history = path.slice(0, p).map(x => ({ sid: x.sid, qi: section(x.sid).questions.indexOf(x.q) })); sid = b.dataset.sid; qi = section(sid).questions.findIndex(q => q.id === b.dataset.id); screen = 'question'; completed = false; render() });
+  $('#send-form').onsubmit = e => { e.preventDefault(); if (!ENDPOINT) { window.kirimanContoh = payload('complete'); screen = 'done'; render() } else submit('complete') };
+  window.scrollTo(0, 0);
+}
+function exit() {
+  screen = 'exit'; posLama = -1; rambu('', answers.A1 === 'Tidak' ? 'Tidak apa-apa, terima kasih' : 'Terima kasih sudah mampir', false, 1); bar(0); arahkan();
+  app.innerHTML = `<p class="lead">${answers.A1 === 'Tidak' ? 'Anda memilih untuk tidak mengikuti survei.' : 'Survei ini khusus pengguna mobil atau motor di sekitar jalur LRT Velodrome–Manggarai.'}</p><button class="go penuh" id="clear">Selesai</button><button class="ghost" id="return">Ubah jawaban tadi</button>`;
+  $('#return').onclick = () => { const p = history.pop(); sid = p?.sid || '01'; qi = p?.qi || 0; screen = 'question'; render() };
+  $('#clear').onclick = () => { if (ENDPOINT && meta.code && !meta.exitSent) { meta.exitSent = true; submit('screened_out') } reset() }; write();
+}
+// ---------- kartu perjalanan: hanya dari data perjalanan (B1–B4), tidak dari jawaban kartu LRT ----------
+function julukan(a) {
+  const t = a.B4 === 'Lebih dari 60 menit' ? 90 : parseInt(a.B4) || 30, j = t <= 20 ? 0 : t <= 45 ? 1 : 2, f = ['1–2 hari', '3–4 hari', '5 hari atau lebih'].indexOf(a.B3);
+  const nama = [['Si Mampir Sebentar', 'Si Gesit', 'Penguasa Rute Pendek'], ['Si Jalan Santai', 'Langganan Jalan Raya', 'Pejuang Harian'], ['Penjelajah Kota', 'Si Napas Panjang', 'Legenda Jarak Jauh']][j][Math.max(0, f)];
+  return { nama, lagu: t === 90 ? 'lebih dari 15 lagu' : `kira-kira ${Math.round(t / 4)} lagu` };
+}
+function kartuPerjalanan(a) {
+  const k = document.createElement('canvas'), W = k.width = 1080, H = k.height = 1440, c = k.getContext('2d'), { nama, lagu } = julukan(a), F = (b, s) => `${b} ${s}px Overpass, sans-serif`;
+  c.fillStyle = '#fff'; c.beginPath(); c.moveTo(0, 0); c.lineTo(W, 0); c.lineTo(W, 1140); c.arc(W, 1180, 38, -Math.PI / 2, Math.PI / 2, true); c.lineTo(W, H); for (let x = W; x > 0; x -= 54) { c.lineTo(x - 27, H - 26); c.lineTo(x - 54, H) } c.lineTo(0, 1218); c.arc(0, 1180, 38, Math.PI / 2, -Math.PI / 2, true); c.closePath(); c.save(); c.clip(); c.fill();
+  const g = c.createLinearGradient(0, 0, 0, 560); g.addColorStop(0, '#a9dbe4'); g.addColorStop(1, '#eef6e6'); c.fillStyle = g; c.fillRect(0, 0, W, 600); bulat(c, 860, 150, 74, '#ffd65c');
+  for (let i = 0; i < 12; i++) { const h = 150 + acak(i + 3) * 210; c.fillStyle = '#a3d0d4'; c.fillRect(i * 94, 540 - h, 80, h) }
+  c.save(); c.translate(830, 540); c.scale(2.1, 2.1); gambarTujuan(c, a.B2); c.restore(); c.fillStyle = '#c9d3cf'; c.fillRect(0, 528, W, 22); c.fillStyle = '#2b383d'; c.fillRect(0, 548, W, 92); c.fillStyle = '#dfe7e6'; for (let x = 20; x < W; x += 150) c.fillRect(x, 606, 80, 8);
+  c.save(); c.translate(330, 590); c.scale(4, 4); gambarKendaraan(c, a.B1, dunia.warna, .5, 0); c.restore();
+  c.fillStyle = '#55666b'; c.font = F(700, 36); c.fillText('Kartu perjalanan', 64, 724); let s = 100; c.font = F(900, s); while (c.measureText(nama).width > W - 128) c.font = F(900, s -= 4); c.fillStyle = '#182326'; c.fillText(nama, 60, 826);
+  const isi = [['Kendaraan', a.B1], ['Sekali jalan', a.B4], ['Dalam seminggu', a.B3], ['Tujuan', String(a.B2 || '').replace(/ \(.*/, '')]];
+  isi.forEach(([l, v], i) => { const x = 64 + (i % 2) * 500, y = 910 + Math.floor(i / 2) * 128; c.fillStyle = '#55666b'; c.font = F(600, 34); c.fillText(l, x, y); c.fillStyle = '#182326'; let z = 50; c.font = F(800, z); while (c.measureText(v).width > 455) c.font = F(800, z -= 2); c.fillText(v, x, y + 54) });
+  c.strokeStyle = '#b9c5c7'; c.lineWidth = 5; c.setLineDash([18, 16]); c.beginPath(); c.moveTo(60, 1180); c.lineTo(W - 60, 1180); c.stroke(); c.setLineDash([]);
+  c.fillStyle = '#182326'; c.font = F(700, 40); c.fillText(`Sekali jalan cukup untuk ${lagu}.`, 64, 1270); c.fillStyle = '#0d6b4b'; c.font = F(800, 38); c.fillText('khoirul024.github.io/rute-kita', 64, 1334); c.restore();
+  return k;
+}
+async function done() {
+  const a = { ...answers }, kode = meta.code; screen = 'done'; rambu('Tujuan', 'Kartu Anda sedang dicetak', false, 1); dunia.ke = dunia.ke; bar(1);
+  app.innerHTML = `${ENDPOINT ? '' : '<p class="contoh">Ini contoh. Jawaban tidak dikirim ke mana pun.</p>'}<div class="mesin"><div class="celah"></div><div class="lubang"></div></div><div class="aksi"><button class="go penuh" id="bagikan">Bagikan kartu</button><button class="ghost" id="simpan">Simpan gambar</button></div><p class="note" style="margin-top:14px">Jawaban Anda sudah diterima. Kode: <span class="kode">${esc(kode)}</span>. Simpan kode ini bila ingin menanyakan atau menarik jawaban. Kartu ini hanya untuk seru-seruan dan tidak memuat jawaban survei yang lain.</p>`;
+  window.scrollTo(0, 0); answers = {}; history = []; completed = false; store(SESSION, null, sessionStorage); store(KEY, null);
+  try { await Promise.all([document.fonts.load('900 40px Overpass'), document.fonts.load('700 40px Overpass')]) } catch {}
+  const k = kartuPerjalanan(a), n = julukan(a).nama; k.setAttribute('role', 'img'); k.setAttribute('aria-label', `Kartu perjalanan: ${n}. ${a.B1}, ${a.B4} sekali jalan, ${a.B3} seminggu.`); $('.lubang').append(k);
+  setTimeout(() => { if (screen === 'done') $('#scene .gantry:not(.keluar) h2').textContent = n }, lamaAnim(2600));
+  const berkas = () => new Promise(r => k.toBlob(b => r(new File([b], 'kartu-perjalanan.png', { type: 'image/png' })), 'image/png'));
+  const simpan = async () => { const u = URL.createObjectURL(await berkas()), l = document.createElement('a'); l.href = u; l.download = 'kartu-perjalanan.png'; l.click(); setTimeout(() => URL.revokeObjectURL(u), 1000) };
+  $('#simpan').onclick = simpan;
+  $('#bagikan').onclick = async () => { const f = await berkas(), d = { files: [f], text: `Kartu perjalanan saya: ${n}. Coba punyamu, sekalian bantu skripsi: https://khoirul024.github.io/rute-kita/?src=kartu` }; if (navigator.canShare?.(d)) { try { await navigator.share(d) } catch {} } else simpan() };
+}
+$('.brand').onclick = e => { e.preventDefault(); if (screen === 'done') { reset(); return } capture(); hero() };
+addEventListener('resize', () => { kanvasKecil(); kanvasSisi() });
+requestAnimationFrame(bingkai);
+
 try {
   schema = JSON.parse(document.getElementById('survey-data').textContent);
   const src = new URLSearchParams(location.search).get('src'); meta.src = src ? src.slice(0, 30) : '';
   const saved = read(SESSION, sessionStorage) || read(KEY, localStorage);
-  if (saved?.version === 3 && saved.answers && (section(saved.sid) || saved.completed)) {
+  if (saved?.version === 4 && saved.answers && (section(saved.sid) || saved.completed)) {
     answers = saved.answers; sid = saved.sid; history = saved.history || []; persist = !!saved.persist; completed = !!saved.completed;
     meta = Object.assign(meta, saved.meta || {}); if (src) meta.src = src.slice(0, 30);
     if (meta.code) applySpOrder();
